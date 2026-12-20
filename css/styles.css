@@ -231,3 +231,90 @@ main { flex: 1 0 auto; }
 .form-status.success { color: #6fdc8c; }
 .form-status.error { color: #ff8a7a; }
 .form-note { margin: 0; color: var(--muted); font-size: .85rem; }
+
+/* ============================================================
+   Entrance and scroll reveals (js/motion.js)
+   Nothing here hides content unless <html> has class "motion",
+   which only JavaScript adds, and only when the visitor has not
+   asked for reduced motion. Without JavaScript the page is unchanged.
+   ============================================================ */
+html.motion {
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-soft: cubic-bezier(.16, 1, .3, 1);
+}
+
+/* Header: a quiet fade so the page settles in */
+html.motion .site-header { animation: tideFade .9s var(--ease-out) both; }
+
+/* Home hero: the photo settles from a gentle zoom while the words rise in */
+html.motion .hero-bg img {
+  animation: tideHeroSettle 2.2s var(--ease-soft) both;
+  transform-origin: 50% 40%;
+}
+html.motion .hero-inner > * {
+  animation: tideRise 1.05s var(--ease-out) both;
+}
+html.motion .hero-inner > :nth-child(1) { animation-delay: .35s; }
+html.motion .hero-inner > :nth-child(2) { animation-delay: .5s; }
+html.motion .hero-inner > :nth-child(3) { animation-delay: .68s; }
+html.motion .hero-inner > :nth-child(4) { animation-delay: .82s; }
+
+/* Inner pages: the heading block reveals on load with the same stagger */
+html.motion .page-head > * { animation: tideRise .95s var(--ease-out) both; }
+html.motion .page-head > :nth-child(1) { animation-delay: .08s; }
+html.motion .page-head > :nth-child(2) { animation-delay: .18s; }
+html.motion .page-head > :nth-child(3) { animation-delay: .32s; }
+
+/* Scroll reveals */
+html.motion [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity .85s var(--ease-out) var(--d, 0ms),
+    transform .95s var(--ease-out) var(--d, 0ms);
+}
+html.motion [data-reveal="rise"] {
+  transform: translate3d(0, 36px, 0) scale(.985);
+  transition:
+    opacity .95s var(--ease-out) var(--d, 0ms),
+    transform 1.05s var(--ease-out) var(--d, 0ms);
+}
+html.motion [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+/* Once revealed, hand transitions back to the element's own hover styles.
+   (Low-specificity :where keeps each element's original hover transition.) */
+html.motion :where([data-reveal].is-done) { transition: revert; }
+
+@keyframes tideFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes tideRise {
+  from { opacity: 0; transform: translate3d(0, 26px, 0); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes tideHeroSettle {
+  from { opacity: .001; transform: scale(1.06); }
+  35% { opacity: 1; }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 560px) {
+  /* Slightly shorter travel on phones keeps everything calm and in frame */
+  html.motion [data-reveal] { transform: translate3d(0, 22px, 0); }
+  html.motion [data-reveal="rise"] { transform: translate3d(0, 28px, 0) scale(.99); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.motion .site-header,
+  html.motion .hero-bg img,
+  html.motion .hero-inner > *,
+  html.motion .page-head > * { animation: none !important; opacity: 1 !important; transform: none !important; }
+  html.motion [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+
+/* Desktop: the hero photo fills the first screen, so the words below it
+   reveal on scroll instead of finishing their load animation unseen. */
+html.motion .hero.hero-scroll .hero-inner > * { animation: none; }
