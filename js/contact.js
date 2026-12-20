@@ -4,6 +4,11 @@
 
   var form = document.getElementById("contact-form");
   if (!form) return;
+
+  if (new URLSearchParams(location.search).get("ad") === "site") {
+    var siteAds = document.getElementById("cf-site-ads");
+    if (siteAds) siteAds.checked = true;
+  }
   var status = document.getElementById("cf-status");
   var button = document.getElementById("cf-submit");
   var PLACEHOLDER = "YOUR_ACCESS_KEY_HERE";

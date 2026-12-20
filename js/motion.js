@@ -87,6 +87,7 @@
     prepareAll(document.querySelectorAll(".link-list > li"), { step: 70 });
     prepareAll(document.querySelectorAll(".links > .support"));
     prepareAll(document.querySelectorAll(".teaser-card"), { kind: "rise" });
+    prepareAll(document.querySelectorAll(".ad-card"), { kind: "rise" });
   } else {
     prepareAll(document.querySelectorAll(".video-toolbar, .video-more"));
     prepareAll(document.querySelectorAll(".upcoming > .section-title, .gallery-section > .section-title, .gallery-hint"));
