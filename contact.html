@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | TideInTheCity</title>
+  <meta name="description" content="Contact TideInTheCity. Fans, riders and potential sponsors can send a message with this short form.">
+  <meta name="theme-color" content="#0d0d0f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="TideInTheCity home"><span class="brand-mark" aria-hidden="true"></span>Tide<span class="brand-accent">InTheCity</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="rideouts.html">Rideouts</a>
+        <a href="videos.html">Recent Videos</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-head">
+      <p class="eyebrow">Say hello</p>
+      <h1 class="page-title">Contact Me</h1>
+      <p class="page-sub">Are you a fan, a fellow rider, or a brand interested in sponsoring? Send a message below and I'll get back to you by email. <span class="accent">#ridesafe</span> &middot; All PEVs welcome.</p>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="visually-hidden">Contact form</h2>
+
+      <!-- ============================================================
+           CONTACT FORM SETUP
+           Submissions are emailed by Web3Forms (free plan, 250 per month).
+           Before this form can deliver email:
+             1. Go to https://web3forms.com and enter the business email
+                (tideinthecity@gmail.com). Web3Forms emails an access key.
+             2. Replace YOUR_ACCESS_KEY_HERE below with that key.
+           The access key is public by design; it only points to the inbox.
+           Until the key is added, the form shows a "not set up yet" note
+           instead of pretending to send.
+           ============================================================ -->
+      <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+        <input type="hidden" name="subject" value="New message from TideInTheCity.com">
+        <input type="hidden" name="from_name" value="TideInTheCity website">
+        <!-- Spam trap: people never see this box, bots fill it in. -->
+        <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+        </div>
+
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+        </div>
+
+        <fieldset class="field">
+          <legend>I'm reaching out as a...</legend>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="reaching_out_as" value="Fan" required checked> <span>Fan or rider</span></label>
+            <label class="choice"><input type="radio" name="reaching_out_as" value="Sponsor"> <span>Potential sponsor</span></label>
+            <label class="choice"><input type="radio" name="reaching_out_as" value="Other"> <span>Something else</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="cf-company">Brand or company <span class="optional">(optional, for sponsors)</span></label>
+          <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="120">
+        </div>
+
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="6" maxlength="3000" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" id="cf-submit">Send message</button>
+        <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+        <p class="form-note">Please don't include sensitive personal information. Your email is only used to reply to you.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-tag"><span class="accent">#ridesafe</span> &middot; All PEVs welcome</p>
+      <p class="footer-small">&copy; <span id="year">2026</span> TideInTheCity &middot; Portland, Oregon</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

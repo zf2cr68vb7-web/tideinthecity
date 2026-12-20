@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recent Videos | TideInTheCity</title>
+  <meta name="description" content="Watch the latest TideInTheCity videos and YouTube Shorts: Portland e-bike, e-moto and PEV rides, commutes and livestreams. #ridesafe, all PEVs welcome.">
+  <meta name="theme-color" content="#0d0d0f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="videos">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="TideInTheCity home"><span class="brand-mark" aria-hidden="true"></span>Tide<span class="brand-accent">InTheCity</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="rideouts.html">Rideouts</a>
+        <a href="videos.html" aria-current="page">Recent Videos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-head">
+      <p class="eyebrow">From the YouTube channel</p>
+      <h1 class="page-title">Recent Videos</h1>
+      <p class="page-sub">The latest Shorts and videos from TideInTheCity, updated automatically from YouTube. <span class="accent">#ridesafe</span> &middot; All PEVs welcome.</p>
+    </section>
+
+    <!-- ============================================================
+         VIDEO CATALOG
+         The list comes from data/videos.json. That file is refreshed
+         automatically from the channel's public YouTube feeds by the
+         GitHub Action in .github/workflows/update-videos.yml, so new
+         uploads appear here without editing the site.
+         ============================================================ -->
+    <section class="videos-section" aria-labelledby="videos-heading">
+      <h2 id="videos-heading" class="visually-hidden">Video catalog</h2>
+      <div class="video-toolbar">
+        <div class="video-filters" role="group" aria-label="Filter videos">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="short" aria-pressed="false">Shorts</button>
+          <button type="button" class="filter-btn" data-filter="video" aria-pressed="false">Videos</button>
+        </div>
+        <p class="video-updated" id="video-updated"></p>
+      </div>
+      <div id="video-grid" class="video-grid" aria-live="polite">
+        <noscript>
+          <p class="video-fallback">Turn on JavaScript to see the video list here, or <a href="https://www.youtube.com/@TideInTheCity/videos" target="_blank" rel="noopener noreferrer">watch on YouTube</a>.</p>
+        </noscript>
+      </div>
+      <p class="video-more"><a class="btn-outline" href="https://www.youtube.com/@TideInTheCity" target="_blank" rel="noopener noreferrer">See the full channel on YouTube <span aria-hidden="true">&rarr;</span></a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-tag"><span class="accent">#ridesafe</span> &middot; All PEVs welcome</p>
+      <p class="footer-small">&copy; <span id="year">2026</span> TideInTheCity &middot; Portland, Oregon</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/videos.js" defer></script>
+</body>
+</html>
