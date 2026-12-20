@@ -1,0 +1,145 @@
+{
+  "_comment": "Gallery order for rideouts.html. Add a photo or video by copying an entry. width/height are the pixel size, used to keep vertical and landscape items in the right shape. Captions are optional.",
+  "items": [
+    {
+      "type": "photo",
+      "src": "assets/img/photo-orange-ebike-downtown-night.jpg",
+      "webp": "assets/img/photo-orange-ebike-downtown-night.webp",
+      "thumb": "assets/img/photo-orange-ebike-downtown-night-800.webp",
+      "alt": "Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights",
+      "caption": "Downtown at night",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-1.mp4",
+      "poster": "assets/img/video-1-poster.jpg",
+      "posterWebp": "assets/img/video-1-poster.webp",
+      "alt": "Ride clip 1",
+      "caption": "Clip 1",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-waterfront-sunset.jpg",
+      "webp": "assets/img/photo-waterfront-sunset.webp",
+      "thumb": "assets/img/photo-waterfront-sunset-800.webp",
+      "alt": "Black e-moto parked by the waterfront railing at sunset, with the Portland skyline behind it",
+      "caption": "Waterfront sunset",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-3.mp4",
+      "poster": "assets/img/video-3-poster.jpg",
+      "posterWebp": "assets/img/video-3-poster.webp",
+      "alt": "Ride clip 3",
+      "caption": "Clip 3",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-orange-ebike-trees-day.jpg",
+      "webp": "assets/img/photo-orange-ebike-trees-day.webp",
+      "thumb": "assets/img/photo-orange-ebike-trees-day-800.webp",
+      "alt": "Orange e-bike parked on a sidewalk beside trees during the day",
+      "caption": "Parked by the trees",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-2.mp4",
+      "poster": "assets/img/video-2-poster.jpg",
+      "posterWebp": "assets/img/video-2-poster.webp",
+      "alt": "Ride clip 2",
+      "caption": "Clip 2",
+      "width": 1080,
+      "height": 1444
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-tide-standing-orange-ebike-bridge.jpg",
+      "webp": "assets/img/photo-tide-standing-orange-ebike-bridge.webp",
+      "thumb": "assets/img/photo-tide-standing-orange-ebike-bridge-800.webp",
+      "alt": "Tide standing next to his orange e-bike on a bridge under a cloudy sky",
+      "caption": "On the bridge",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-5.mp4",
+      "poster": "assets/img/video-5-poster.jpg",
+      "posterWebp": "assets/img/video-5-poster.webp",
+      "alt": "Ride clip 5",
+      "caption": "Clip 5",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-orange-ebike-field-sunset.jpg",
+      "webp": "assets/img/photo-orange-ebike-field-sunset.webp",
+      "thumb": "assets/img/photo-orange-ebike-field-sunset-800.webp",
+      "alt": "Orange e-bike on a path beside a field at sunset",
+      "caption": "Field at sunset",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-6.mp4",
+      "poster": "assets/img/video-6-poster.jpg",
+      "posterWebp": "assets/img/video-6-poster.webp",
+      "alt": "Ride clip 6",
+      "caption": "Clip 6",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-4.mp4",
+      "poster": "assets/img/video-4-poster.jpg",
+      "posterWebp": "assets/img/video-4-poster.webp",
+      "alt": "Ride clip 4",
+      "caption": "Clip 4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-orange-ebike-concrete-park.jpg",
+      "webp": "assets/img/photo-orange-ebike-concrete-park.webp",
+      "thumb": "assets/img/photo-orange-ebike-concrete-park-800.webp",
+      "alt": "Orange e-bike parked beside a concrete sculpture in a park",
+      "caption": "Park stop",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-8.mp4",
+      "poster": "assets/img/video-8-poster.jpg",
+      "posterWebp": "assets/img/video-8-poster.webp",
+      "alt": "Ride clip 8",
+      "caption": "Clip 8",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-7.mp4",
+      "poster": "assets/img/video-7-poster.jpg",
+      "posterWebp": "assets/img/video-7-poster.webp",
+      "alt": "Ride clip 7",
+      "caption": "Clip 7",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}
