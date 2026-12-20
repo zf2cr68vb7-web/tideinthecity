@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-20T11:13:18Z",
+  "updated": "2026-12-20T13:16:39Z",
   "videos": [
+    {
+      "id": "wab12LcXgho",
+      "title": "Site live now",
+      "published": "2026-12-20T12:25:00+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/wab12LcXgho"
+    },
     {
       "id": "WGukD9FDtJc",
       "title": "Transit Christmas Ride Shout-Out + Beaverton Lights 🎄🚲",
@@ -107,13 +114,6 @@
       "published": "2026-12-15T21:30:08+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/OkkSoIj0cSY"
-    },
-    {
-      "id": "4odwdua2mlo",
-      "title": "thats one hell of a way to place an explosive #gta6 #gtavi #rockstargames #gaming #live",
-      "published": "2026-12-14T23:19:33+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/4odwdua2mlo"
     },
     {
       "id": "3IfcPjfekqA",
