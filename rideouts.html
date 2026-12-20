@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rideouts | TideInTheCity</title>
+  <meta name="description" content="TideInTheCity rideouts in Portland: photos, clips and upcoming rideout details. #ridesafe, all PEVs welcome.">
+  <meta name="theme-color" content="#0d0d0f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="rideouts">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="TideInTheCity home"><span class="brand-mark" aria-hidden="true"></span>Tide<span class="brand-accent">InTheCity</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="rideouts.html" aria-current="page">Rideouts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-head">
+      <p class="eyebrow">Portland, Oregon</p>
+      <h1 class="page-title">Rideouts</h1>
+      <p class="page-sub">Group rides around Portland with the PEV community. <span class="accent">#ridesafe</span> &middot; All PEVs welcome.</p>
+    </section>
+
+    <!-- ============================================================
+         UPCOMING RIDEOUT INFO
+         The easiest way to update this section is to edit
+         data/rideouts.json. When that file has rideouts listed, they
+         replace the "coming soon" message below.
+         If the page is opened straight from a file (not a web server),
+         the browser cannot load the JSON file, so the message below
+         is shown instead. You can also edit the message below directly.
+         ============================================================ -->
+    <section class="upcoming" aria-labelledby="upcoming-heading">
+      <h2 id="upcoming-heading" class="section-title">Upcoming rideout</h2>
+      <div id="rideout-list" class="rideout-list">
+        <div class="rideout-empty">
+          <p class="rideout-empty-title">Rideout details coming soon.</p>
+          <p>Follow along on <a href="https://www.tiktok.com/@tideinthecity" target="_blank" rel="noopener noreferrer">TikTok</a> or <a href="https://www.instagram.com/tideinthecity/" target="_blank" rel="noopener noreferrer">Instagram</a> for the announcement.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GALLERY
+         Items are listed in data/gallery.json and shown in that order.
+         To add a photo or clip, put the web-sized file in assets/ and
+         add an entry to that file. If the JSON cannot load, the
+         fallback gallery inside the noscript block below is shown instead.
+         Tap any photo or clip to open it larger.
+         ============================================================ -->
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading" class="section-title">From the rides</h2>
+      <p class="gallery-hint">Tap a photo or clip to open it larger. Clips start muted; use the sound button to hear the audio.</p>
+      <div id="gallery" class="gallery">
+        <noscript>
+          <div class="gallery-noscript">
+            <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="1200" height="1600" loading="lazy">
+            <video src="assets/video/video-1.mp4" poster="assets/img/video-1-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1920" aria-label="Ride clip 1"></video>
+            <img src="assets/img/photo-waterfront-sunset.jpg" alt="Black e-moto parked by the waterfront railing at sunset, with the Portland skyline behind it" width="1200" height="1600" loading="lazy">
+            <video src="assets/video/video-3.mp4" poster="assets/img/video-3-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1920" aria-label="Ride clip 3"></video>
+            <img src="assets/img/photo-orange-ebike-trees-day.jpg" alt="Orange e-bike parked on a sidewalk beside trees during the day" width="1600" height="1200" loading="lazy">
+            <video src="assets/video/video-2.mp4" poster="assets/img/video-2-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1444" aria-label="Ride clip 2"></video>
+            <img src="assets/img/photo-tide-standing-orange-ebike-bridge.jpg" alt="Tide standing next to his orange e-bike on a bridge under a cloudy sky" width="1200" height="1600" loading="lazy">
+            <video src="assets/video/video-5.mp4" poster="assets/img/video-5-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1920" aria-label="Ride clip 5"></video>
+            <img src="assets/img/photo-orange-ebike-field-sunset.jpg" alt="Orange e-bike on a path beside a field at sunset" width="1200" height="1600" loading="lazy">
+            <video src="assets/video/video-6.mp4" poster="assets/img/video-6-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1920" aria-label="Ride clip 6"></video>
+            <video src="assets/video/video-4.mp4" poster="assets/img/video-4-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1920" aria-label="Ride clip 4"></video>
+            <img src="assets/img/photo-orange-ebike-concrete-park.jpg" alt="Orange e-bike parked beside a concrete sculpture in a park" width="1200" height="1600" loading="lazy">
+            <video src="assets/video/video-8.mp4" poster="assets/img/video-8-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1920" aria-label="Ride clip 8"></video>
+            <video src="assets/video/video-7.mp4" poster="assets/img/video-7-poster.jpg" controls muted playsinline preload="metadata" width="1080" height="1920" aria-label="Ride clip 7"></video>
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-tag"><span class="accent">#ridesafe</span> &middot; All PEVs welcome</p>
+      <p class="footer-small">&copy; <span id="year">2026</span> TideInTheCity &middot; Portland, Oregon</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Media viewer">
+    <button class="lb-close" type="button" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" type="button" aria-label="Previous">&lsaquo;</button>
+    <div class="lb-stage" id="lb-stage"></div>
+    <button class="lb-nav lb-next" type="button" aria-label="Next">&rsaquo;</button>
+    <p class="lb-caption" id="lb-caption"></p>
+  </dialog>
+  <script src="js/main.js" defer></script>
+  <script src="js/rideouts.js" defer></script>
+</body>
+</html>
