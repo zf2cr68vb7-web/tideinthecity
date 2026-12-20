@@ -318,3 +318,31 @@ html.motion :where([data-reveal].is-done) { transition: revert; }
 /* Desktop: the hero photo fills the first screen, so the words below it
    reveal on scroll instead of finishing their load animation unseen. */
 html.motion .hero.hero-scroll .hero-inner > * { animation: none; }
+
+/* Homepage ad spot: an outlined offer until a sponsor books it */
+.ad-slot { padding: 0 0 40px; }
+.ad-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 132px;
+  padding: 22px 18px;
+  border: 1.5px dashed rgba(232, 69, 10, .7);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  text-align: center;
+  text-decoration: none;
+}
+.ad-card:hover { border-color: var(--orange-bright); background: rgba(232, 69, 10, .06); }
+.ad-kicker {
+  color: var(--orange-bright);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.ad-offer { font-size: 1.15rem; font-weight: 700; }
+.ad-cta { color: var(--muted); font-size: .92rem; font-weight: 600; }
