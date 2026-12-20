@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-20T13:16:39Z",
+  "updated": "2026-12-20T19:09:19Z",
   "videos": [
+    {
+      "id": "XuBKube0wDY",
+      "title": "Cold Weather Battery Routine Before I Roll 🔋🚲",
+      "published": "2026-12-20T17:30:37+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/XuBKube0wDY"
+    },
     {
       "id": "wab12LcXgho",
       "title": "Site live now",
@@ -107,13 +114,6 @@
       "published": "2026-12-16T02:30:33+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/tr8y88Fytgo"
-    },
-    {
-      "id": "OkkSoIj0cSY",
-      "title": "The Storm Is GONE… Portland's Roads Are Ours Again 😳",
-      "published": "2026-12-15T21:30:08+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/OkkSoIj0cSY"
     },
     {
       "id": "3IfcPjfekqA",
