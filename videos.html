@@ -9,6 +9,7 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
+  <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="videos">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -65,6 +66,7 @@
   </footer>
 
   <script src="js/main.js" defer></script>
+  <script src="js/motion.js" defer></script>
   <script src="js/videos.js" defer></script>
 </body>
 </html>
