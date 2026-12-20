@@ -1,0 +1,38 @@
+# Keeps data/videos.json (the Recent Videos page) in sync with the YouTube channel.
+# Free on public repositories. Not published yet: this file only takes effect once it is pushed to GitHub.
+name: Update Recent Videos
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"   # about every 3 hours (GitHub may start scheduled runs late)
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+  push:
+    paths:
+      - scripts/update_videos.py
+      - .github/workflows/update-videos.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-videos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest videos from YouTube
+        run: python3 scripts/update_videos.py
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet -- data/videos.json; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/videos.json
+          git commit -m "Update Recent Videos from YouTube"
+          git push
