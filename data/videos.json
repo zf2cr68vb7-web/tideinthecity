@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-21T10:20:18Z",
+  "updated": "2026-12-21T19:13:56Z",
   "videos": [
+    {
+      "id": "556NiKgBAn8",
+      "title": "Shortest Day of the Year, and Most of My Ride Is in the Dark 🚲💡",
+      "published": "2026-12-21T17:30:22+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/556NiKgBAn8"
+    },
     {
       "id": "3GSV4bT0Tx4",
       "title": "Snow Watch for Rideout 3 at Bethany Lake Park ❄️🚲",
@@ -107,13 +114,6 @@
       "published": "2026-12-17T02:30:05+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/JqLIIusr-xM"
-    },
-    {
-      "id": "QecOa2_kRB0",
-      "title": "Grocery Run on an E-Bike… Better Than Driving? 😳",
-      "published": "2026-12-16T21:30:04+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/QecOa2_kRB0"
     },
     {
       "id": "3IfcPjfekqA",
