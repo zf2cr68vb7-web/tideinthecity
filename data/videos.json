@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-20T19:09:19Z",
+  "updated": "2026-12-21T10:20:18Z",
   "videos": [
+    {
+      "id": "3GSV4bT0Tx4",
+      "title": "Snow Watch for Rideout 3 at Bethany Lake Park ❄️🚲",
+      "published": "2026-12-21T02:30:34+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/3GSV4bT0Tx4"
+    },
     {
       "id": "XuBKube0wDY",
       "title": "Cold Weather Battery Routine Before I Roll 🔋🚲",
@@ -107,13 +114,6 @@
       "published": "2026-12-16T21:30:04+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/QecOa2_kRB0"
-    },
-    {
-      "id": "tr8y88Fytgo",
-      "title": "1 AM In Portland Hits Different On Two Wheels 🌙",
-      "published": "2026-12-16T02:30:33+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/tr8y88Fytgo"
     },
     {
       "id": "3IfcPjfekqA",
