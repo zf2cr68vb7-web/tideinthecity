@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-22T10:10:56Z",
+  "updated": "2026-12-22T19:19:10Z",
   "videos": [
+    {
+      "id": "44EUZyXPnt4",
+      "title": "Black Ice Patrol… The 3 Spots I Watch Most on My E-Bike ❄️🚲",
+      "published": "2026-12-22T17:30:09+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/44EUZyXPnt4"
+    },
     {
       "id": "JeTPn0zBwwE",
       "title": "Solstice Night Had Snow in the Forecast… Did Portland Get Any? ❄️",
@@ -107,13 +114,6 @@
       "published": "2026-12-17T21:30:18+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/Mwsc_U79xbM"
-    },
-    {
-      "id": "wjaGiqBY0LU",
-      "title": "2,600 Miles On My E-Bike… And I'm Still Not Over It 😳",
-      "published": "2026-12-17T17:30:20+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/wjaGiqBY0LU"
     },
     {
       "id": "3IfcPjfekqA",
