@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-22T19:19:10Z",
+  "updated": "2026-12-22T21:58:13Z",
   "videos": [
+    {
+      "id": "JRSbsIKhLd0",
+      "title": "Thank You for an Unforgettable 2026 ❤️⚡ Portland E-Bike & PEV Community",
+      "published": "2026-12-22T21:06:25+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/JRSbsIKhLd0"
+    },
     {
       "id": "44EUZyXPnt4",
       "title": "Black Ice Patrol… The 3 Spots I Watch Most on My E-Bike ❄️🚲",
@@ -107,13 +114,6 @@
       "published": "2026-12-18T02:30:01+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/x_5KV4PULdY"
-    },
-    {
-      "id": "Mwsc_U79xbM",
-      "title": "The AI Was Driving… And Crashed For NO Reason 💀",
-      "published": "2026-12-17T21:30:18+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/Mwsc_U79xbM"
     },
     {
       "id": "3IfcPjfekqA",
