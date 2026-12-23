@@ -1,8 +1,22 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-23T01:32:04Z",
+  "updated": "2026-12-23T10:11:07Z",
   "videos": [
+    {
+      "id": "wp_Zv9mJNjg",
+      "title": "Scoped In On The Jungle In GTA 6… Look At That! 🎯",
+      "published": "2026-12-23T03:00:17+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/wp_Zv9mJNjg"
+    },
+    {
+      "id": "oVQV83_Vrg4",
+      "title": "GTA 6 Won Game of the Year… Rating My Real E-Bike Commute Like a Mission 🎮🚲",
+      "published": "2026-12-23T02:30:08+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/oVQV83_Vrg4"
+    },
     {
       "id": "HI-cdocSt6g",
       "title": "Gosh, The Flying In GTA 6 Is SO Good 🚁 Vice City From Above",
@@ -93,20 +107,6 @@
       "published": "2026-12-19T02:30:17+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/VUnpLUb53Zs"
-    },
-    {
-      "id": "G3G8ubP-TK0",
-      "title": "I'm At $1,999,990… And The ATM Only Let Me Deposit $10 😭",
-      "published": "2026-12-18T21:30:17+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/G3G8ubP-TK0"
-    },
-    {
-      "id": "jzxqLBfL8E0",
-      "title": "Why I Still Ride My E-Bike In The Rain 🌧️",
-      "published": "2026-12-18T17:30:16+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/jzxqLBfL8E0"
     },
     {
       "id": "3IfcPjfekqA",
