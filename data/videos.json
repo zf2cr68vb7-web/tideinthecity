@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-22T21:58:13Z",
+  "updated": "2026-12-23T01:32:04Z",
   "videos": [
+    {
+      "id": "HI-cdocSt6g",
+      "title": "Gosh, The Flying In GTA 6 Is SO Good 🚁 Vice City From Above",
+      "published": "2026-12-22T23:00:15+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/HI-cdocSt6g"
+    },
     {
       "id": "JRSbsIKhLd0",
       "title": "Thank You for an Unforgettable 2026 ❤️⚡ Portland E-Bike & PEV Community",
@@ -100,20 +107,6 @@
       "published": "2026-12-18T17:30:16+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/jzxqLBfL8E0"
-    },
-    {
-      "id": "ulGfgt6T2vs",
-      "title": "SURPRISE GTA 6 LIVE! Late-Night Chaos Before Shift | Come Chill",
-      "published": "2026-12-18T16:48:54+00:00",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=ulGfgt6T2vs"
-    },
-    {
-      "id": "x_5KV4PULdY",
-      "title": "Which Budget E-Bike Should I Review Next? YOU Pick 👀",
-      "published": "2026-12-18T02:30:01+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/x_5KV4PULdY"
     },
     {
       "id": "3IfcPjfekqA",
