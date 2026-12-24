@@ -1,8 +1,22 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-23T21:58:36Z",
+  "updated": "2026-12-24T10:11:02Z",
   "videos": [
+    {
+      "id": "ICbShT1pdhI",
+      "title": "New Vietnamese tofu spot off TV Highway 🥢 Bui's Natural Tofu in Aloha",
+      "published": "2026-12-24T02:30:02+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/ICbShT1pdhI"
+    },
+    {
+      "id": "bR7t2uQv87k",
+      "title": "We Just Can't Drive This Boat 😭 Come On, Jason!",
+      "published": "2026-12-24T02:00:05+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/bR7t2uQv87k"
+    },
     {
       "id": "ad3nHvRWQqY",
       "title": "The SMOOTHEST Helicopter Landing In GTA 6? 🚁",
@@ -93,20 +107,6 @@
       "published": "2026-12-19T21:30:00+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/3YfYEC1Ya1A"
-    },
-    {
-      "id": "3VXA3rTUVSo",
-      "title": "Riding the Tail of the Atmospheric River 🌧️🚲",
-      "published": "2026-12-19T17:30:07+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/3VXA3rTUVSo"
-    },
-    {
-      "id": "evuinL3-EXs",
-      "title": "Christmas Shopping POV on Meta Glasses (Bus, MAX & WinCo Sub) 🎄🕶️",
-      "published": "2026-12-19T05:30:30+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/evuinL3-EXs"
     },
     {
       "id": "3IfcPjfekqA",
