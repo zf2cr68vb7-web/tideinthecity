@@ -85,6 +85,7 @@
   if (page === "home") {
     prepareAll(document.querySelectorAll(".links > .section-title"));
     prepareAll(document.querySelectorAll(".link-list > li"), { step: 70 });
+    prepareAll(document.querySelectorAll(".links > .shop-merch"));
     prepareAll(document.querySelectorAll(".links > .support"));
     prepareAll(document.querySelectorAll(".teaser-card"), { kind: "rise" });
     prepareAll(document.querySelectorAll(".ad-card"), { kind: "rise" });
@@ -93,6 +94,8 @@
     prepareAll(document.querySelectorAll(".upcoming > .section-title, .gallery-section > .section-title, .gallery-hint"));
     prepareAll(document.querySelectorAll("#rideout-list"));
     prepareAll(document.querySelectorAll(".contact-form"), { kind: "rise" });
+    prepareAll(document.querySelectorAll(".merch-hero-cta"));
+    prepareAll(document.querySelectorAll(".merch-card"), { kind: "rise", step: 70 });
   }
   prepareAll(document.querySelectorAll(".site-footer .footer-inner"));
 
