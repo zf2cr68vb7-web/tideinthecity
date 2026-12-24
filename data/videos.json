@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-24T10:11:02Z",
+  "updated": "2026-12-24T19:13:12Z",
   "videos": [
+    {
+      "id": "U949_oofs_Q",
+      "title": "Christmas Eve Ride to Work: Did the City Slow Down? 🎄🚲",
+      "published": "2026-12-24T17:30:36+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/U949_oofs_Q"
+    },
     {
       "id": "ICbShT1pdhI",
       "title": "New Vietnamese tofu spot off TV Highway 🥢 Bui's Natural Tofu in Aloha",
@@ -100,13 +107,6 @@
       "published": "2026-12-20T02:30:08+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/WGukD9FDtJc"
-    },
-    {
-      "id": "3YfYEC1Ya1A",
-      "title": "\"Don't Worry About The Front Of The Car\" 😅",
-      "published": "2026-12-19T21:30:00+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/3YfYEC1Ya1A"
     },
     {
       "id": "3IfcPjfekqA",
