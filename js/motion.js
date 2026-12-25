@@ -95,6 +95,7 @@
     prepareAll(document.querySelectorAll("#rideout-list"));
     prepareAll(document.querySelectorAll(".contact-form"), { kind: "rise" });
     prepareAll(document.querySelectorAll(".merch-card"), { kind: "rise", step: 80 });
+    prepareAll(document.querySelectorAll(".gear-card"), { kind: "rise", step: 80 });
   }
   prepareAll(document.querySelectorAll(".site-footer .footer-inner"));
 
