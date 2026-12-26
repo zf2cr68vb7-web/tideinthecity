@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-25T10:07:56Z",
+  "updated": "2026-12-26T01:28:49Z",
   "videos": [
+    {
+      "id": "NyDqfgH2ufY",
+      "title": "Christmas Ride With My Dad, Part 1",
+      "published": "2026-12-25T22:00:59+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/NyDqfgH2ufY"
+    },
     {
       "id": "clqFjFJqYw0",
       "title": "Gear I Ride With: TST E-Bike (Code TIDE for $100 Off), UNTRXR Lights and Maintebike",
@@ -100,13 +107,6 @@
       "published": "2026-12-22T17:30:09+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/44EUZyXPnt4"
-    },
-    {
-      "id": "JeTPn0zBwwE",
-      "title": "Solstice Night Had Snow in the Forecast… Did Portland Get Any? ❄️",
-      "published": "2026-12-22T02:30:22+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/JeTPn0zBwwE"
     },
     {
       "id": "3IfcPjfekqA",
