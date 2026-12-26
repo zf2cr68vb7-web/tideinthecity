@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-26T01:28:49Z",
+  "updated": "2026-12-26T09:57:15Z",
   "videos": [
+    {
+      "id": "Ms85jWszpig",
+      "title": "GTA 6 Into E-Bike Reactions | Surprise Christmas Night Stream",
+      "published": "2026-12-26T06:08:35+00:00",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Ms85jWszpig"
+    },
     {
       "id": "NyDqfgH2ufY",
       "title": "Christmas Ride With My Dad, Part 1",
