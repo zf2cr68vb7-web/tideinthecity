@@ -26,7 +26,9 @@
         if (r.date) meta += "<li><strong>When:</strong> " + esc(r.date) + "</li>";
         if (r.time) meta += "<li><strong>Time:</strong> " + esc(r.time) + "</li>";
         if (r.location) meta += "<li><strong>Meet-up:</strong> " + esc(r.location) + "</li>";
-        var link = r.link ? '<p><a href="' + esc(r.link) + '" target="_blank" rel="noopener noreferrer">More info</a></p>' : "";
+        var internal = r.link && !/^https?:/i.test(r.link);
+        var linkLabel = r.linkLabel || (internal ? "Rideout details" : "More info");
+        var link = r.link ? '<p><a href="' + esc(r.link) + '"' + (internal ? "" : ' target="_blank" rel="noopener noreferrer"') + ">" + esc(linkLabel) + "</a></p>" : "";
         return '<article class="rideout-poster"><p class="eyebrow">Upcoming rideout</p>' +
           '<h2 class="poster-title">' + esc(r.title || "Rideout") + "</h2>" +
           (meta ? '<ul class="poster-meta">' + meta + "</ul>" : "") +

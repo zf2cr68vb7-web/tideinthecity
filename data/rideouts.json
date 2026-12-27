@@ -1,6 +1,16 @@
 {
-  "_comment": "Upcoming rideout info for rideouts.html. Leave \"upcoming\" empty to show the bold Coming Soon poster. To announce a rideout, copy the object from \"example\" into \"upcoming\". Delete any field you don't need. The page reads title, date, time, location, details, and link.",
-  "upcoming": [],
+  "_comment": "Edit this file to update public rideout and Kago series copy. kago-rideout.html, the homepage banner, and the rideouts.html upcoming poster all read from here. Episode links can be added later in kago.series.episodes[].link. Leave upcoming empty to show the Coming Soon poster.",
+  "upcoming": [
+    {
+      "title": "Jasion Kago Finale Rideout",
+      "date": "Saturday, January 16, 2027",
+      "time": "Meet 12:30 PM PT · Roll out 1:00 PM PT · Back around 3:00 PM PT",
+      "location": "Bethany Lake Park, 5061 NW 185th Ave, Portland",
+      "details": "Free 14.67-mile loop. All respectful PEVs welcome. Helmets required. Up to 40 riders.",
+      "link": "kago-rideout.html",
+      "linkLabel": "Series and rideout details"
+    }
+  ],
   "example": {
     "title": "Rideout #3",
     "date": "First Snow Day",
@@ -8,5 +18,95 @@
     "location": "Bethany Lake Park",
     "details": "All PEVs welcome. Ride safe, wear a helmet, and follow local laws.",
     "link": ""
+  },
+  "kago": {
+    "banner": {
+      "kicker": "Jasion Kago series",
+      "title": "First rideout · Sat Jan 16",
+      "meta": "Meet 12:30 PM PT at Bethany Lake Park",
+      "cta": "See the series and rideout →",
+      "href": "kago-rideout.html"
+    },
+    "page": {
+      "title": "Jasion Kago Series and Finale Rideout | TideInTheCity",
+      "description": "TideInTheCity's Jasion Kago e-bike series, plus the first rideout on Saturday, January 16, 2027 at Bethany Lake Park. Meet 12:30 PM PT. All PEVs welcome. #ridesafe.",
+      "ogTitle": "Jasion Kago Series and Finale Rideout",
+      "ogDescription": "The Jasion Kago series is coming up, and the first rideout is Saturday, January 16, 2027. Meet at Bethany Lake Park at 12:30 PM PT."
+    },
+    "series": {
+      "eyebrow": "Coming up",
+      "title": "Jasion Kago series",
+      "intro": "TideInTheCity is starting a Jasion Kago e-bike series. The Kago carries a 2,080Wh dual battery. The episodes below are the set we're putting together, and the first rideout is the live event you can join.",
+      "specLabel": "The one spec",
+      "spec": "2,080Wh dual battery",
+      "photo": {
+        "src": "assets/kago-photo-placeholder.svg",
+        "alt": "Jasion Kago photo coming soon"
+      },
+      "episodes": [
+        { "id": "first-rideout", "title": "First rideout", "note": "Live event · Sat Jan 16", "link": "#rideout", "live": true },
+        { "id": "build", "title": "Build", "note": "Coming up", "link": "" },
+        { "id": "first-ride", "title": "First ride", "note": "Coming up", "link": "" },
+        { "id": "commuter-mods", "title": "Commuter mods", "note": "Coming up", "link": "" },
+        { "id": "range-test", "title": "Range test", "note": "Coming up", "link": "" },
+        { "id": "hundred-mile", "title": "100-mile check-in", "note": "Coming up", "link": "" },
+        { "id": "tst-vs-kago", "title": "TST vs Kago", "note": "Coming up", "link": "" }
+      ]
+    },
+    "rideout": {
+      "name": "Jasion Kago Finale Rideout",
+      "date": "Saturday, January 16, 2027",
+      "meetup": "12:30 PM PT",
+      "rollout": "1:00 PM PT",
+      "return": "About 3:00 PM PT",
+      "place": "Bethany Lake Park, 5061 NW 185th Ave, Portland",
+      "route": "14.67-mile loop, roughly 2 hours at a relaxed pace",
+      "cost": "Free",
+      "who": "All respectful PEVs welcome: e-bikes, e-motos, OneWheels, and scooters. Limited to 40 riders. Minors must ride with a parent or guardian.",
+      "discord": "https://discord.gg/GndEv7JguU",
+      "website": "https://tideinthecity.com",
+      "blurb": "Come ride with us! TideInTheCity is hosting its first rideout on the Jasion Kago on Saturday, January 16, 2027. Meet at Bethany Lake Park at 12:30 PM PT and roll out at 1:00 PM PT for a free, relaxed 14.67-mile loop through Hillsboro. We'll stop for photos at the Dawson Creek tunnel and grab coffee in Orenco before getting back around 3:00 PM PT. All respectful PEVs are welcome! Bring your helmet and lights, and start with a full battery.",
+      "meet": "Meet at the edge of the Bethany Lake Park parking lot, near the parking lot entrance on NW 185th Ave. Park cars in regular spaces and stage rides along the edge of the lot, keeping the entrance, drive aisles, accessible spaces, and sidewalks clear. We'll do a quick bike check and safety talk before rolling out at 1:00 PM PT, and we'll finish at the same spot.",
+      "emoto": "You're welcome on the ride. Bethany Lake Park is run by Tualatin Hills Park & Recreation District (THPRD), and e-motos aren't allowed on THPRD property, so please meet us on the public street just outside the NW 185th Ave entrance, without blocking the entrance or sidewalk. A ride leader will come over to include you in the safety talk.",
+      "filming": "The ride may be filmed. If you'd rather not appear in the video, let a ride leader know at the meetup.",
+      "map": {
+        "src": "assets/kago-rideout-map.svg",
+        "alt": "Map of the 14.67-mile Jasion Kago Finale Rideout loop from Bethany Lake Park past Dawson Creek Park tunnel, AVA Roasteria at Orenco Station, and Amberglen Park. © OpenStreetMap contributors."
+      },
+      "stops": [
+        { "name": "Start: Bethany Lake Park", "mile": "0", "details": "Meet at the parking lot entrance on NW 185th Ave." },
+        { "name": "Dawson Creek Park tunnel, Hillsboro", "mile": "6.2", "details": "Quick, low-key photo stop, about 10 minutes. This is private HOA land. Keep voices down, take photos in small groups, don't block the path, and follow posted signs." },
+        { "name": "AVA Roasteria, Orenco Station, Hillsboro", "mile": "8.6", "details": "Coffee and warm-up break. Lock your ride and keep the sidewalk and entrances clear." },
+        { "name": "Amberglen Park, Hillsboro", "mile": "11.7", "details": "Short rest and battery check on the street beside the park." },
+        { "name": "Finish: Bethany Lake Park", "mile": "14.7", "details": "Final group photo at the same parking lot entrance." }
+      ],
+      "charging": "No charging stations are confirmed along the route, so start with a full battery.",
+      "bring": [
+        "Helmet (required).",
+        "Front and rear lights, turned on for the ride.",
+        "A fully charged battery, with enough range for about 15 miles plus your ride to and from the meetup. Cold weather reduces range.",
+        "Warm, waterproof layers and gloves.",
+        "Water and a snack.",
+        "A charged phone.",
+        "A lock if you want to stop for coffee.",
+        "Optional: a small repair kit, and a little cash or a card for coffee."
+      ],
+      "bringNote": "Check your brakes and tires before you leave.",
+      "rules": [
+        "Follow local laws and posted signs. Each rider is responsible for making sure their ride is legal where they're riding.",
+        "Ride single file on narrow roads and busy streets.",
+        "Stop at red lights and stop signs, and cross busy roads at signals.",
+        "No stunts or wheelies in traffic.",
+        "Keep a safe speed and ride at the pace of the group.",
+        "Regroup only at the planned stops or at spots the ride leaders point out, fully off the road.",
+        "Yield to pedestrians, and respect businesses and neighbors at every stop.",
+        "Stay off THPRD trails, including the trails through Bethany Lake Park. The group route stays on streets, apart from the short path to the tunnel.",
+        "Minors must ride with a parent or guardian."
+      ],
+      "weather": "If there's snow, ice, or steady rain, we'll postpone the ride to another day. We'll make the call by 9:00 AM PT on Saturday, January 16, 2027 and post it on Discord (https://discord.gg/GndEv7JguU) and https://tideinthecity.com. We'll announce the new date in both places.",
+      "weatherDrizzle": "If it's only light drizzle, we may switch to the shorter ~11-mile loop. Check Discord that morning.",
+      "bailout": "Anyone can split off at the Dawson Creek Park tunnel for a shorter loop of about 11.4 miles total back to Bethany Lake Park. Ride leaders will point out where to turn. You can also head home on your own from any stop. Just let your ride leader or the sweep rider know before you leave.",
+      "ics": "kago-rideout.ics"
+    }
   }
 }

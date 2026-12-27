@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="phTitle phDesc">
+  <title id="phTitle">Jasion Kago photo coming soon</title>
+  <desc id="phDesc">Branded placeholder for Tide's Jasion Kago photo. Swap this file when the photo is ready.</desc>
+  <rect width="800" height="800" fill="#0A0A0A"/>
+  <rect x="28" y="28" width="744" height="744" rx="18" fill="#111111" stroke="#2a2a2a" stroke-width="2"/>
+  <circle cx="400" cy="340" r="168" fill="#0A0A0A" stroke="#E8450A" stroke-width="10"/>
+  <circle cx="400" cy="340" r="148" fill="none" stroke="#FF6A2B" stroke-width="2"/>
+  <text x="400" y="328" text-anchor="middle" fill="#ffffff" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="54" font-weight="800" letter-spacing="2">KAGO</text>
+  <text x="400" y="372" text-anchor="middle" fill="#FF6A2B" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="28" font-weight="700" letter-spacing="3">SERIES</text>
+  <text x="400" y="560" text-anchor="middle" fill="#ffffff" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="42" font-weight="800" letter-spacing="1">PHOTO COMING SOON</text>
+  <text x="400" y="604" text-anchor="middle" fill="#c8c4be" font-family="system-ui, sans-serif" font-size="22">TideInTheCity · Jasion Kago</text>
+</svg>

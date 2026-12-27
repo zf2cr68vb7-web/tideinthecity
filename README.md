@@ -4,7 +4,7 @@ Static site for [tideinthecity.com](https://tideinthecity.com). GitHub Pages ser
 
 ## Announce a rideout
 
-`rideouts.html` reads `data/rideouts.json`.
+`rideouts.html` reads `data/rideouts.json`. The Jasion Kago series and rideout page is `kago-rideout.html` (`https://tideinthecity.com/kago-rideout.html`). Edit the `kago` object in `data/rideouts.json` to change series copy, episode links, rideout times, or the map/photo paths.
 
 - Leave `"upcoming": []` to keep the **Coming Soon** poster.
 - To announce Rideout #3, copy the object from `"example"` into `"upcoming"`:
