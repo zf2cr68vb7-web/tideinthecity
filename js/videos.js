@@ -1,12 +1,13 @@
-/* Recent Videos page: shows the catalog from data/videos.json.
-   That file is refreshed automatically from YouTube by a GitHub Action. */
+/* Recent Videos page and homepage latest uploads from data/videos.json. */
 (function () {
   "use strict";
 
   var grid = document.getElementById("video-grid");
-  if (!grid) return;
+  var home = document.getElementById("home-videos");
+  var featured = document.getElementById("video-featured");
+  if (!grid && !home) return;
   var updatedEl = document.getElementById("video-updated");
-  var filters = document.querySelectorAll(".filter-btn");
+  var filters = document.querySelectorAll(".filter-btn[data-filter]");
   var videos = [];
   var current = "all";
 
@@ -22,17 +23,20 @@
     return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
   }
 
+  function videoUrl(v) {
+    var short = v.type === "short";
+    return /^https:\/\/www\.youtube\.com\//.test(v.url || "") ? v.url
+      : (short ? "https://www.youtube.com/shorts/" : "https://www.youtube.com/watch?v=") + v.id;
+  }
+
   function card(v) {
     var short = v.type === "short";
     var id = esc(v.id);
-    // Shorts have a vertical thumbnail (oar2). Regular videos use the 16:9 thumbnail.
     var thumb = short
       ? "https://i.ytimg.com/vi/" + id + "/oar2.jpg"
-      : "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
+      : "https://i.ytimg.com/vi/" + id + "/mqdefault.jpg";
     var fallback = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
-    var url = /^https:\/\/www\.youtube\.com\//.test(v.url || "") ? v.url
-      : (short ? "https://www.youtube.com/shorts/" : "https://www.youtube.com/watch?v=") + v.id;
-    return '<a class="video-card ' + (short ? "is-short" : "is-video") + '" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+    return '<a class="video-card ' + (short ? "is-short" : "is-video") + '" href="' + esc(videoUrl(v)) + '" target="_blank" rel="noopener noreferrer">' +
       '<span class="video-thumb"><img src="' + thumb + '" data-fallback="' + fallback + '" alt="" loading="lazy" decoding="async" width="' + (short ? 1080 : 480) + '" height="' + (short ? 1920 : 360) + '">' +
       '<span class="video-play" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>' +
       '<span class="video-kind">' + (short ? "Short" : "Video") + "</span></span>" +
@@ -40,19 +44,42 @@
       '<span class="video-date">' + esc(formatDate(v.published)) + "</span></span></a>";
   }
 
+  function bindFallbacks(root) {
+    root.querySelectorAll("img[data-fallback]").forEach(function (img) {
+      img.addEventListener("error", function () {
+        if (img.src !== img.dataset.fallback) img.src = img.dataset.fallback;
+        img.classList.add("thumb-fallback");
+      });
+    });
+  }
+
+  function renderFeatured() {
+    if (!featured || !videos.length) return;
+    var v = videos[0];
+    var short = v.type === "short";
+    var thumb = short
+      ? "https://i.ytimg.com/vi/" + esc(v.id) + "/oar2.jpg"
+      : "https://i.ytimg.com/vi/" + esc(v.id) + "/mqdefault.jpg";
+    featured.innerHTML = '<a class="video-featured' + (short ? " is-short" : "") + '" href="' + esc(videoUrl(v)) + '" target="_blank" rel="noopener noreferrer">' +
+      '<img src="' + thumb + '" alt="" width="' + (short ? 720 : 480) + '" height="' + (short ? 1280 : 270) + '">' +
+      "<div><p class=\"eyebrow\">Newest upload</p><h2>" + esc(v.title) + "</h2><p class=\"video-date\">" + esc(formatDate(v.published)) + "</p></div></a>";
+  }
+
   function render() {
+    if (!grid) return;
     var list = videos.filter(function (v) { return current === "all" || v.type === current; });
     if (!list.length) {
       grid.innerHTML = '<p class="video-fallback">No ' + (current === "short" ? "Shorts" : "videos") + ' here yet. Check back soon.</p>';
       return;
     }
     grid.innerHTML = list.map(card).join("");
-    grid.querySelectorAll("img[data-fallback]").forEach(function (img) {
-      img.addEventListener("error", function () {
-        if (img.src !== img.dataset.fallback) img.src = img.dataset.fallback;
-        img.classList.add("thumb-fallback");
-      });
-    });
+    bindFallbacks(grid);
+  }
+
+  function renderHome() {
+    if (!home) return;
+    home.innerHTML = videos.slice(0, 4).map(card).join("");
+    bindFallbacks(home);
   }
 
   filters.forEach(function (btn) {
@@ -75,8 +102,12 @@
       var u = formatDate(data.updated);
       if (u) updatedEl.textContent = "List updated " + u;
     }
+    renderFeatured();
     render();
+    renderHome();
   }).catch(function () {
-    grid.innerHTML = '<p class="video-fallback">The video list could not load right now. <a href="https://www.youtube.com/@TideInTheCity/videos" target="_blank" rel="noopener noreferrer">Watch the latest videos on YouTube</a>.</p>';
+    var fallback = '<p class="video-fallback">The video list could not load right now. <a href="https://www.youtube.com/@TideInTheCity/videos" target="_blank" rel="noopener noreferrer">Watch the latest videos on YouTube</a>.</p>';
+    if (grid) grid.innerHTML = fallback;
+    if (home) home.innerHTML = fallback;
   });
 })();

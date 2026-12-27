@@ -18,8 +18,8 @@
       "posterWebp": "assets/img/video-1-poster.webp",
       "alt": "Ride clip 1",
       "caption": "Clip 1",
-      "width": 1080,
-      "height": 1920
+      "width": 506,
+      "height": 900
     },
     {
       "type": "photo",
@@ -38,8 +38,8 @@
       "posterWebp": "assets/img/video-3-poster.webp",
       "alt": "Ride clip 3",
       "caption": "Clip 3",
-      "width": 1080,
-      "height": 1920
+      "width": 506,
+      "height": 900
     },
     {
       "type": "photo",
@@ -58,8 +58,8 @@
       "posterWebp": "assets/img/video-2-poster.webp",
       "alt": "Ride clip 2",
       "caption": "Clip 2",
-      "width": 1080,
-      "height": 1444
+      "width": 673,
+      "height": 900
     },
     {
       "type": "photo",
@@ -78,8 +78,8 @@
       "posterWebp": "assets/img/video-5-poster.webp",
       "alt": "Ride clip 5",
       "caption": "Clip 5",
-      "width": 1080,
-      "height": 1920
+      "width": 506,
+      "height": 900
     },
     {
       "type": "photo",
@@ -98,8 +98,8 @@
       "posterWebp": "assets/img/video-6-poster.webp",
       "alt": "Ride clip 6",
       "caption": "Clip 6",
-      "width": 1080,
-      "height": 1920
+      "width": 506,
+      "height": 900
     },
     {
       "type": "video",
@@ -108,8 +108,8 @@
       "posterWebp": "assets/img/video-4-poster.webp",
       "alt": "Ride clip 4",
       "caption": "Clip 4",
-      "width": 1080,
-      "height": 1920
+      "width": 506,
+      "height": 900
     },
     {
       "type": "photo",
@@ -128,8 +128,8 @@
       "posterWebp": "assets/img/video-8-poster.webp",
       "alt": "Ride clip 8",
       "caption": "Clip 8",
-      "width": 1080,
-      "height": 1920
+      "width": 506,
+      "height": 900
     },
     {
       "type": "video",
@@ -138,8 +138,8 @@
       "posterWebp": "assets/img/video-7-poster.webp",
       "alt": "Ride clip 7",
       "caption": "Clip 7",
-      "width": 1080,
-      "height": 1920
+      "width": 506,
+      "height": 900
     }
   ]
 }

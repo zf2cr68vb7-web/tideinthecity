@@ -1,9 +1,9 @@
 {
-  "_comment": "Upcoming rideout info for rideouts.html. Leave \"upcoming\" empty to show the coming-soon message. To announce a rideout, add an entry like the example in \"example\". Delete any field you don't need.",
+  "_comment": "Upcoming rideout info for rideouts.html. Leave \"upcoming\" empty to show the bold Coming Soon poster. To announce a rideout, copy the object from \"example\" into \"upcoming\". Delete any field you don't need. The page reads title, date, time, location, details, and link.",
   "upcoming": [],
   "example": {
     "title": "Rideout #3",
-    "date": "First snow day (date announced when the snow hits)",
+    "date": "First Snow Day",
     "time": "Meet-up time goes here",
     "location": "Bethany Lake Park",
     "details": "All PEVs welcome. Ride safe, wear a helmet, and follow local laws.",
