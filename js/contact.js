@@ -19,8 +19,13 @@
   }
 
   function setStatus(msg, kind) {
-    status.textContent = msg;
     status.className = "form-status" + (kind ? " " + kind : "");
+    if (kind === "success") {
+      status.innerHTML = '<svg class="form-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7.5"/></svg><span></span>';
+      status.querySelector("span").textContent = msg;
+    } else {
+      status.textContent = msg;
+    }
   }
 
   function valid() {

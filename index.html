@@ -3,105 +3,307 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TideInTheCity | Portland E-Bike and PEV Rides</title>
-  <meta name="description" content="TideInTheCity: Portland e-bike, e-moto and PEV rides, rideouts and livestreams. Find every social link in one place.">
-  <meta name="theme-color" content="#0d0d0f">
+  <title>TideInTheCity | Rides, Games, and Good Vibes from Portland</title>
+  <meta name="description" content="TideInTheCity is a Portland variety creator: e-bike and PEV rides, gaming, livestreams, rideouts, merch, and good vibes. #ridesafe, all PEVs welcome.">
+  <meta name="theme-color" content="#080808">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/photo-tide-standing-orange-ebike-bridge-800.webp" type="image/webp" media="(max-width: 899px)">
+  <link rel="preload" as="image" href="assets/img/photo-tide-standing-orange-ebike-bridge.webp" type="image/webp" media="(min-width: 900px)">
+  <link rel="stylesheet" href="css/styles.css?v=20261227e">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html" aria-label="TideInTheCity home"><img class="brand-mark" src="assets/logo.png" alt="" width="40" height="40">Tide<span class="brand-accent">InTheCity</span></a>
+      <a class="brand" href="index.html" aria-label="TideInTheCity home">
+        <picture>
+          <source srcset="assets/logo-80.webp" type="image/webp">
+          <img class="brand-mark" src="assets/logo-80.png" alt="" width="40" height="40">
+        </picture>
+        <span class="brand-word">Tide<span class="brand-accent">InTheCity</span></span>
+      </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><span class="nav-toggle-bar" aria-hidden="true"></span><span class="nav-toggle-bar" aria-hidden="true"></span><span class="nav-toggle-bar" aria-hidden="true"></span></button>
       <nav class="site-nav" id="site-menu" aria-label="Main">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="rideouts.html">Rideouts</a>
-        <a href="videos.html">Recent Videos</a>
-        <a href="gear.html">Gear</a>
-        <a href="merch.html">Merch</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html" aria-current="page"><span class="nav-index" aria-hidden="true">01</span>Home</a>
+        <a href="rideouts.html"><span class="nav-index" aria-hidden="true">02</span>Rideouts</a>
+        <a href="videos.html"><span class="nav-index" aria-hidden="true">03</span>Recent Videos</a>
+        <a href="gear.html"><span class="nav-index" aria-hidden="true">04</span>Gear</a>
+        <a href="merch.html"><span class="nav-index" aria-hidden="true">05</span>Merch</a>
+        <a href="contact.html"><span class="nav-index" aria-hidden="true">06</span>Contact</a>
+        <div class="nav-extra">
+          <a href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a href="https://streamlabs.com/tideinthecity1/tip" target="_blank" rel="noopener noreferrer">Leave a tip</a>
+        </div>
       </nav>
     </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
   </header>
 
   <main id="main">
     <section class="hero">
-      <picture class="hero-bg" aria-hidden="true">
-        <source srcset="assets/img/photo-tide-standing-orange-ebike-bridge.webp" type="image/webp">
-        <img src="assets/img/photo-tide-standing-orange-ebike-bridge.jpg" alt="" width="1200" height="1600" fetchpriority="high">
-      </picture>
-      <div class="wrap hero-inner">
-        <p class="eyebrow">Portland, Oregon</p>
-        <h1 class="hero-title">Tide<span class="accent">InTheCity</span></h1>
-        <p class="hero-sub">Portland e-bike and PEV rides</p>
-        <p class="hero-note"><span class="accent">#ridesafe</span> &middot; All PEVs welcome</p>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Portland, Oregon</p>
+          <h1 class="hero-title">
+            <span class="hero-line"><span>Tide</span></span>
+            <span class="hero-line hero-line-accent"><span>In the City</span></span>
+          </h1>
+          <p class="hero-sub">Rides, games, and good vibes from Portland.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="videos.html">Watch the latest <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+            <a class="btn btn-ghost" href="rideouts.html">Join the rideouts <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+          <p class="hero-note"><span class="accent">#ridesafe</span> · All PEVs welcome</p>
+        </div>
+        <div class="hero-media">
+          <div class="hero-frame">
+            <picture>
+              <source srcset="assets/img/photo-tide-standing-orange-ebike-bridge-800.webp 800w, assets/img/photo-tide-standing-orange-ebike-bridge.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" type="image/webp">
+              <img src="assets/img/photo-tide-standing-orange-ebike-bridge.jpg" alt="Tide standing next to his orange e-bike on a bridge under a cloudy sky" width="1200" height="1600" fetchpriority="high">
+            </picture>
+            <div class="hero-wipe" aria-hidden="true"></div>
+          </div>
+          <picture>
+            <source srcset="assets/logo-160.webp" type="image/webp">
+            <img class="hero-badge" src="assets/logo-160.png" alt="" width="128" height="128">
+          </picture>
+        </div>
       </div>
     </section>
 
-    <section class="links wrap" aria-labelledby="links-heading">
-      <h2 id="links-heading" class="section-title">Follow the rides</h2>
-      <ul class="link-list">
-        <li><a class="link-btn" href="https://www.tiktok.com/@tideinthecity" target="_blank" rel="noopener noreferrer">
-          <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2.2 1.6 3.7 3.9 3.9v3c-1.4.1-2.7-.3-3.9-1.1v6.4a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 1 0 1.8 2.4V3h2.9z"/></svg></span>
-          <span class="link-text"><span class="link-name">TikTok</span><span class="link-handle">@tideinthecity</span></span><span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></li>
-        <li><a class="link-btn" href="https://www.youtube.com/@TideInTheCity" target="_blank" rel="noopener noreferrer">
-          <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></span>
-          <span class="link-text"><span class="link-name">YouTube</span><span class="link-handle">@TideInTheCity</span></span><span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></li>
-        <li><a class="link-btn" href="https://x.com/tideinthecityOR" target="_blank" rel="noopener noreferrer">
-          <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.2L5.6 21h-3l7.1-8.1L2.3 3h6.3l4.3 5.7L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></span>
-          <span class="link-text"><span class="link-name">X</span><span class="link-handle">@tideinthecityOR</span></span><span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></li>
-        <li><a class="link-btn" href="https://kick.com/tideinthecity" target="_blank" rel="noopener noreferrer">
-          <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3h5.5v5H12V5.5h2V3h6v6.5h-2V12h-2v2.5h2V17h2v4h-6v-2.5h-2V16H9.5v5H4V3z"/></svg></span>
-          <span class="link-text"><span class="link-name">Kick</span><span class="link-handle">tideinthecity &middot; live streams</span></span><span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></li>
-        <li><a class="link-btn" href="https://www.twitch.tv/tideinthecity" target="_blank" rel="noopener noreferrer">
-          <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 3 3 6.8v12.4h4.5V22h2.6l2.7-2.8h3.8L21 14.6V3H4.5zm14.7 10.8-2.6 2.6h-4.1l-2.7 2.7v-2.7H6.6V4.8h12.6v9zM16.4 8h-1.8v4.7h1.8V8zm-4.8 0H9.8v4.7h1.8V8z"/></svg></span>
-          <span class="link-text"><span class="link-name">Twitch</span><span class="link-handle">tideinthecity &middot; live streams</span></span><span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></li>
-        <li><a class="link-btn" href="https://www.instagram.com/tideinthecity/" target="_blank" rel="noopener noreferrer">
-          <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3zm0 1.8A2.7 2.7 0 0 0 4.8 7.5v9a2.7 2.7 0 0 0 2.7 2.7h9a2.7 2.7 0 0 0 2.7-2.7v-9a2.7 2.7 0 0 0-2.7-2.7h-9zM12 7.3a4.7 4.7 0 1 1 0 9.4 4.7 4.7 0 0 1 0-9.4zm0 1.8a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8zm5-2.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg></span>
-          <span class="link-text"><span class="link-name">Instagram</span><span class="link-handle">@tideinthecity</span></span><span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></li>
-        <li><a class="link-btn" href="https://www.facebook.com/1282443738291692" target="_blank" rel="noopener noreferrer">
-          <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 8.5V6.8c0-.7.5-1.1 1.2-1.1H17V3h-2.2C12.4 3 11 4.5 11 6.7v1.8H9v2.8h2V21h3.5v-9.7h2.4l.4-2.8h-2.8z"/></svg></span>
-          <span class="link-text"><span class="link-name">Facebook</span><span class="link-handle">Tideinthecity</span></span><span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></li>
-      </ul>
-      <p class="shop-merch"><a class="btn-outline" href="merch.html">Shop merch</a></p>
-      <p class="support">Want to support the rides? <a href="https://streamlabs.com/tideinthecity1/tip" target="_blank" rel="noopener noreferrer">Leave a tip</a></p>
+    <div class="marquee" data-marquee>
+      <div class="marquee-row" aria-hidden="true">
+        <span class="marquee-item">Ride <span class="marquee-dot"></span> Play <span class="marquee-dot"></span> Stream <span class="marquee-dot"></span> Stay Positive <span class="marquee-dot"></span> #Ridesafe <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Ride <span class="marquee-dot"></span> Play <span class="marquee-dot"></span> Stream <span class="marquee-dot"></span> Stay Positive <span class="marquee-dot"></span> #Ridesafe <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Ride <span class="marquee-dot"></span> Play <span class="marquee-dot"></span> Stream <span class="marquee-dot"></span> Stay Positive <span class="marquee-dot"></span> #Ridesafe <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Ride <span class="marquee-dot"></span> Play <span class="marquee-dot"></span> Stream <span class="marquee-dot"></span> Stay Positive <span class="marquee-dot"></span> #Ridesafe <span class="marquee-dot"></span></span>
+      </div>
+      <p class="visually-hidden">Ride, play, stream, stay positive, #ridesafe.</p>
+      <button class="marquee-pause" type="button" aria-pressed="false">Pause</button>
+    </div>
+
+    <section class="statement" aria-labelledby="statement-heading">
+      <div class="wrap">
+        <p class="eyebrow">01 / The feeling</p>
+        <h2 id="statement-heading" class="statement-title" data-reveal="mask">Good rides. Good games. Good people.</h2>
+        <div class="statement-rule" aria-hidden="true"></div>
+      </div>
     </section>
 
-    <section class="teaser wrap" aria-labelledby="teaser-heading">
-      <a class="teaser-card" href="rideouts.html">
+    <section class="chapters" aria-labelledby="chapters-heading">
+      <div class="wrap">
+        <p class="eyebrow">02 / Variety</p>
+        <h2 id="chapters-heading" class="section-title" data-reveal="mask">On the road, on stream, around town</h2>
+        <div class="chapter-board">
+          <a class="chapter" href="rideouts.html" data-reveal>
+            <picture>
+              <source srcset="assets/img/photo-orange-ebike-field-sunset-800.webp" type="image/webp">
+              <img src="assets/img/photo-orange-ebike-field-sunset.jpg" alt="Orange e-bike on a path beside a field at sunset" width="800" height="1067" loading="lazy">
+            </picture>
+            <span class="chapter-copy">
+              <span class="chapter-kicker">01 / On the road</span>
+              <span class="chapter-name">Rides</span>
+              <span class="chapter-desc">E-bikes, e-motos, and every PEV that wants to roll through Portland.</span>
+            </span>
+          </a>
+          <a class="chapter" href="videos.html" data-reveal>
+            <img src="https://i.ytimg.com/vi/Ms85jWszpig/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <span class="chapter-copy">
+              <span class="chapter-kicker">02 / After dark</span>
+              <span class="chapter-name">Gaming &amp; streams</span>
+              <span class="chapter-desc">Night streams, GTA chaos, and the same good energy as the rides.</span>
+            </span>
+          </a>
+          <a class="chapter" href="videos.html" data-reveal>
+            <picture>
+              <source srcset="assets/img/photo-waterfront-sunset-800.webp" type="image/webp">
+              <img src="assets/img/photo-waterfront-sunset.jpg" alt="E-moto parked by the waterfront railing at sunset, with the Portland skyline behind it" width="800" height="1067" loading="lazy">
+            </picture>
+            <span class="chapter-copy">
+              <span class="chapter-kicker">03 / Weekend life</span>
+              <span class="chapter-name">Life in Portland</span>
+              <span class="chapter-desc">Sunsets, city lights, food stops, and the people who make the rides worth it.</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="home-videos">
+          <div class="home-videos-head">
+            <h2 class="section-title">Latest uploads</h2>
+            <a class="btn btn-outline" href="videos.html">All videos <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+          <div id="home-videos" class="video-grid" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="route-story" aria-labelledby="route-heading" data-route>
+      <div class="wrap">
+        <p class="eyebrow">03 / Portland loop</p>
+        <h2 id="route-heading" class="section-title" data-reveal="mask">A tide line through the city</h2>
+        <div class="route-layout">
+          <div class="route-visual">
+            <div class="route-photo" aria-hidden="true">
+              <img class="is-active" data-route-photo="0" src="assets/img/photo-orange-ebike-downtown-night-800.webp" alt="" width="800" height="1067" loading="lazy">
+              <img data-route-photo="1" src="assets/img/photo-waterfront-sunset-800.webp" alt="" width="800" height="1067" loading="lazy">
+              <img data-route-photo="2" src="assets/img/photo-orange-ebike-field-sunset-800.webp" alt="" width="800" height="1067" loading="lazy">
+            </div>
+            <svg class="route-line" viewBox="0 0 400 84" aria-hidden="true">
+              <path pathLength="1" d="M8 58 C 60 10, 110 78, 160 42 S 250 8, 300 48 S 360 70, 392 28"></path>
+            </svg>
+            <div class="route-swipe">
+              <figure>
+                <img src="assets/img/photo-orange-ebike-downtown-night-800.webp" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="800" height="1067" loading="lazy">
+                <figcaption>Downtown at night</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/photo-waterfront-sunset-800.webp" alt="E-moto parked by the waterfront railing at sunset" width="800" height="1067" loading="lazy">
+                <figcaption>Waterfront sunset</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/photo-orange-ebike-field-sunset-800.webp" alt="Orange e-bike on a path beside a field at sunset" width="800" height="1067" loading="lazy">
+                <figcaption>Field at sunset</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="route-steps">
+            <article class="route-step is-active" data-route-step="0">
+              <p class="eyebrow">Stop 01</p>
+              <h3 class="route-step-title">Downtown at night</h3>
+              <p>String lights, brick sidewalks, and the orange bike waiting for the next roll-out.</p>
+            </article>
+            <article class="route-step" data-route-step="1">
+              <p class="eyebrow">Stop 02</p>
+              <h3 class="route-step-title">Waterfront sunset</h3>
+              <p>Skyline, river air, and a pause before the city lights come on.</p>
+            </article>
+            <article class="route-step" data-route-step="2">
+              <p class="eyebrow">Stop 03</p>
+              <h3 class="route-step-title">Field at sunset</h3>
+              <p>Open path, last gold light, and the ride home with the crew.</p>
+            </article>
+            <p><a class="btn btn-primary" href="rideouts.html">See the rideouts <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gear-home" aria-labelledby="gear-home-heading">
+      <div class="wrap gear-split">
         <picture>
-          <source srcset="assets/img/photo-orange-ebike-downtown-night.webp" type="image/webp">
-          <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="1200" height="1600" loading="lazy">
+          <source srcset="assets/img/photo-orange-ebike-downtown-night-800.webp" type="image/webp">
+          <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange TST-style fat-tire e-bike on a downtown sidewalk at night" width="800" height="1067" loading="lazy" data-reveal="wipe">
         </picture>
-        <span class="teaser-body">
-          <span class="eyebrow" id="teaser-heading">Rideouts</span>
-          <span class="teaser-title">Photos, clips and rideout info</span>
-          <span class="teaser-cta">See the rideouts <span aria-hidden="true">&rarr;</span></span>
-        </span>
-      </a>
+        <div class="gear-home-copy">
+          <p class="eyebrow">04 / The bike</p>
+          <h2 id="gear-home-heading" class="gear-display">TST R002</h2>
+          <p>The moped-style e-bike Tide takes around Portland. Code <strong>TIDE</strong> takes $100 off.</p>
+          <p><a class="btn btn-primary" href="gear.html">Gear I ride with <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
+        </div>
+      </div>
     </section>
 
-    <section class="ad-slot wrap" aria-labelledby="ad-slot-label">
-      <a class="ad-card" href="contact.html?ad=site">
-        <span class="ad-kicker">Site ad</span>
-        <span class="ad-offer" id="ad-slot-label">(Buy this ad for $199/mo)</span>
-        <span class="ad-cta">Contact to book this spot <span aria-hidden="true">&rarr;</span></span>
+    <section class="rep-ride" aria-labelledby="merch-home-heading">
+      <div class="wrap">
+        <p class="eyebrow">05 / Merch</p>
+        <h2 id="merch-home-heading" class="section-title">Rep the ride</h2>
+        <div class="rep-grid">
+          <a class="rep-card" href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker" rel="noopener">
+            <picture><source srcset="images/merch-badge-sticker.webp" type="image/webp"><img src="images/merch-badge-sticker.jpg" alt="Round TideInTheCity badge sticker" width="800" height="800" loading="lazy"></picture>
+            <strong>Badge sticker</strong><span>$5.29</span>
+          </a>
+          <a class="rep-card" href="https://tideinthecity-shop.fourthwall.com/products/tide-in-the-city-wordmark-tee" rel="noopener">
+            <picture><source srcset="images/merch-wordmark-tee.webp" type="image/webp"><img src="images/merch-wordmark-tee.jpg" alt="Black tee with the Tide in the City wordmark" width="800" height="800" loading="lazy"></picture>
+            <strong>Wordmark tee</strong><span>$28</span>
+          </a>
+          <a class="rep-card" href="https://tideinthecity-shop.fourthwall.com/products/ride-safe-hoodie" rel="noopener">
+            <picture><source srcset="images/merch-ride-safe-hoodie.webp" type="image/webp"><img src="images/merch-ride-safe-hoodie.jpg" alt="Black Ride Safe Hoodie with the TideInTheCity badge" width="800" height="800" loading="lazy"></picture>
+            <strong>Ride Safe hoodie</strong><span>$55</span>
+          </a>
+          <a class="rep-card" href="https://tideinthecity-shop.fourthwall.com/products/badge-beanie" rel="noopener">
+            <picture><source srcset="images/merch-badge-beanie.webp" type="image/webp"><img src="images/merch-badge-beanie.jpg" alt="Cuffed black Badge Beanie" width="800" height="800" loading="lazy"></picture>
+            <strong>Badge beanie</strong><span>$25</span>
+          </a>
+        </div>
+        <p style="margin-top:22px"><a class="btn btn-primary" href="merch.html">Shop merch <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
+      </div>
+    </section>
+
+    <section class="community" aria-labelledby="community-heading">
+      <div class="wrap">
+        <p class="eyebrow">06 / The crew</p>
+        <h2 id="community-heading" class="section-title">Pull up with us</h2>
+        <ul class="social-list">
+          <li><a href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer"><span class="social-name">Discord</span><span>Join the server</span></a></li>
+          <li><a href="https://www.tiktok.com/@tideinthecity" target="_blank" rel="noopener noreferrer"><span class="social-name">TikTok</span><span>@tideinthecity</span></a></li>
+          <li><a href="https://www.youtube.com/@TideInTheCity" target="_blank" rel="noopener noreferrer"><span class="social-name">YouTube</span><span>@TideInTheCity</span></a></li>
+          <li><a href="https://x.com/tideinthecityOR" target="_blank" rel="noopener noreferrer"><span class="social-name">X</span><span>@tideinthecityOR</span></a></li>
+          <li><a href="https://kick.com/tideinthecity" target="_blank" rel="noopener noreferrer"><span class="social-name">Kick</span><span>Live streams</span></a></li>
+          <li><a href="https://www.twitch.tv/tideinthecity" target="_blank" rel="noopener noreferrer"><span class="social-name">Twitch</span><span>Live streams</span></a></li>
+          <li><a href="https://www.instagram.com/tideinthecity/" target="_blank" rel="noopener noreferrer"><span class="social-name">Instagram</span><span>@tideinthecity</span></a></li>
+          <li><a href="https://www.facebook.com/1282443738291692" target="_blank" rel="noopener noreferrer"><span class="social-name">Facebook</span><span>Tideinthecity</span></a></li>
+        </ul>
+        <p class="support-line">Want to support the rides? <a href="https://streamlabs.com/tideinthecity1/tip" target="_blank" rel="noopener noreferrer">Leave a tip</a></p>
+      </div>
+    </section>
+
+    <section class="partner wrap" aria-labelledby="ad-slot-label">
+      <a class="partner-row" href="contact.html?ad=site">
+        <span>
+          <span class="partner-kicker">Partner with TideInTheCity</span>
+          <span class="partner-offer" id="ad-slot-label">Buy this ad for $199/mo</span>
+        </span>
+        <span class="partner-cta">Contact to book this spot →</span>
       </a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p class="footer-tag"><span class="accent">#ridesafe</span> &middot; All PEVs welcome</p>
-      <p class="footer-small">&copy; <span id="year">2026</span> TideInTheCity &middot; Portland, Oregon</p>
+    <div class="wrap">
+      <p class="footer-hello">See you out there.</p>
+      <div class="footer-grid">
+        <nav class="footer-links" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="rideouts.html">Rideouts</a>
+          <a href="videos.html">Recent Videos</a>
+          <a href="gear.html">Gear</a>
+          <a href="merch.html">Merch</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-socials" aria-label="Social">
+          <a href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a href="https://www.tiktok.com/@tideinthecity" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://www.youtube.com/@TideInTheCity" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://x.com/tideinthecityOR" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://kick.com/tideinthecity" target="_blank" rel="noopener noreferrer">Kick</a>
+          <a href="https://www.twitch.tv/tideinthecity" target="_blank" rel="noopener noreferrer">Twitch</a>
+          <a href="https://www.instagram.com/tideinthecity/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/1282443738291692" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://streamlabs.com/tideinthecity1/tip" target="_blank" rel="noopener noreferrer">Tip</a>
+        </nav>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">Tide in the City</p>
+      <div class="footer-bottom">
+        <p class="footer-small"><span class="accent">#ridesafe</span> · All PEVs welcome · © <span id="year">2026</span> TideInTheCity · Portland, Oregon</p>
+        <button class="footer-badge" type="button" aria-label="TideInTheCity badge">
+          <picture>
+            <source srcset="assets/logo-80.webp" type="image/webp">
+            <img src="assets/logo-80.png" alt="" width="56" height="56">
+          </picture>
+        </button>
+      </div>
+    </div>
+    <div class="tide-egg" aria-hidden="true">
+      <svg viewBox="0 0 400 80"><path d="M0 48 C 50 10, 90 70, 140 40 S 230 8, 280 46 S 350 70, 400 30"></path></svg>
+      <p class="tide-egg-msg">Ride safe out there.</p>
     </div>
   </footer>
 
-  <script src="js/main.js" defer></script>
-  <script src="js/motion.js" defer></script>
+  <script src="js/main.js?v=20261227e" defer></script>
+  <script src="js/motion.js?v=20261227e" defer></script>
+  <script src="js/videos.js?v=20261227e" defer></script>
 </body>
 </html>

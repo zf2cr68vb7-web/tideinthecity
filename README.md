@@ -1,0 +1,33 @@
+# TideInTheCity
+
+Static site for [tideinthecity.com](https://tideinthecity.com). GitHub Pages serves these files directly. No build step.
+
+## Announce a rideout
+
+`rideouts.html` reads `data/rideouts.json`.
+
+- Leave `"upcoming": []` to keep the **Coming Soon** poster.
+- To announce Rideout #3, copy the object from `"example"` into `"upcoming"`:
+
+```json
+"upcoming": [
+  {
+    "title": "Rideout #3",
+    "date": "First Snow Day",
+    "time": "Meet-up time goes here",
+    "location": "Bethany Lake Park",
+    "details": "All PEVs welcome. Ride safe, wear a helmet, and follow local laws.",
+    "link": ""
+  }
+]
+```
+
+Save the file and the poster updates on the next page load. Delete any field you do not need.
+
+## Videos
+
+`data/videos.json` is refreshed automatically by `.github/workflows/update-videos.yml`. Do not edit that file by hand.
+
+## Cache
+
+CSS and JS links use `?v=20261227e`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
