@@ -90,19 +90,11 @@
 
     if (ride.map) {
       document.querySelectorAll("[data-kago-map]").forEach(function (img) {
-        if (ride.map.src) img.setAttribute("src", ride.map.src);
         if (ride.map.alt) img.setAttribute("alt", ride.map.alt);
       });
     }
 
-    var stops = document.getElementById("kago-stops");
-    if (stops && Array.isArray(ride.stops)) {
-      stops.innerHTML = ride.stops.map(function (stop) {
-        return '<article class="kago-stop"><p class="kago-stop-mile">Mile ' + esc(stop.mile) + "</p>" +
-          '<h3 class="kago-stop-name">' + esc(stop.name) + "</h3>" +
-          "<p>" + esc(stop.details) + "</p></article>";
-      }).join("");
-    }
+    /* Stop cards stay in HTML so licensed photos and attribution are not wiped. */
 
     function fillList(id, items) {
       var el = document.getElementById(id);

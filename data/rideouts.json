@@ -40,8 +40,8 @@
       "specLabel": "The one spec",
       "spec": "2,080Wh dual battery",
       "photo": {
-        "src": "assets/kago-photo-placeholder.svg",
-        "alt": "Jasion Kago photo coming soon"
+        "src": "assets/kago/kago-photo.jpg",
+        "alt": "Official Jasion Kago product photo, shown until Tide's own bike photo is ready"
       },
       "episodes": [
         { "id": "first-rideout", "title": "First rideout", "note": "Live event · Sat Jan 16", "link": "#rideout", "live": true },
@@ -70,8 +70,8 @@
       "emoto": "You're welcome on the ride. Bethany Lake Park is run by Tualatin Hills Park & Recreation District (THPRD), and e-motos aren't allowed on THPRD property, so please meet us on the public street just outside the NW 185th Ave entrance, without blocking the entrance or sidewalk. A ride leader will come over to include you in the safety talk.",
       "filming": "The ride may be filmed. If you'd rather not appear in the video, let a ride leader know at the meetup.",
       "map": {
-        "src": "assets/kago-rideout-map.svg",
-        "alt": "Map of the 14.67-mile Jasion Kago Finale Rideout loop from Bethany Lake Park past Dawson Creek Park tunnel, AVA Roasteria at Orenco Station, and Amberglen Park. © OpenStreetMap contributors."
+        "src": "assets/kago/map-1600.jpg",
+        "alt": "Designer route map of the 14.67-mile Jasion Kago rideout loop from Bethany Lake Park past Dawson Creek tunnel, AVA Roasteria at Orenco, and Amberglen Park. © OpenStreetMap contributors."
       },
       "stops": [
         { "name": "Start: Bethany Lake Park", "mile": "0", "details": "Meet at the parking lot entrance on NW 185th Ave." },

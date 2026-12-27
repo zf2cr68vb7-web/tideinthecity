@@ -10,11 +10,19 @@
   <meta property="og:description" content="The Jasion Kago series is coming up, and the first rideout is Saturday, January 16, 2027. Meet at Bethany Lake Park at 12:30 PM PT.">
   <meta property="og:url" content="https://tideinthecity.com/kago-rideout.html">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://tideinthecity.com/assets/kago/banner-1280.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="Jasion Kago first rideout banner for Saturday, January 16, 2027.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tideinthecity.com/assets/kago/banner-1280.jpg">
   <link rel="canonical" href="https://tideinthecity.com/kago-rideout.html">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=20261227f">
+  <link rel="preload" as="image" href="assets/kago/cover-4x5-810.webp" type="image/webp" media="(min-width: 700px)">
+  <link rel="preload" as="image" href="assets/kago/cover-9x16-540.webp" type="image/webp" media="(max-width: 699px)">
+  <link rel="stylesheet" href="css/styles.css?v=20261227g">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="kago">
@@ -48,25 +56,48 @@
   <!-- Event copy lives in data/rideouts.json. The text below is the no-JS fallback and should stay in sync. -->
   <main id="main">
     <section class="kago-hero wrap">
-      <p class="eyebrow">Jasion Kago series</p>
-      <h1 class="page-title" data-kago-series-title>Jasion Kago series</h1>
-      <p class="kago-hero-lead" data-kago-series-intro>TideInTheCity is starting a Jasion Kago e-bike series. The Kago carries a 2,080Wh dual battery. The episodes below are the set we're putting together, and the first rideout is the live event you can join.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#rideout">Join the Jan 16 rideout <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
-        <a class="btn btn-ghost" href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer" data-kago-discord>Join Discord <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+      <div class="kago-hero-copy">
+        <p class="eyebrow">Jasion Kago series</p>
+        <h1 class="page-title" data-kago-series-title>Jasion Kago series</h1>
+        <p class="kago-hero-lead" data-kago-series-intro>TideInTheCity is starting a Jasion Kago e-bike series. The Kago carries a 2,080Wh dual battery. The episodes below are the set we're putting together, and the first rideout is the live event you can join.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rideout">Join the Jan 16 rideout <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          <a class="btn btn-ghost" href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer" data-kago-discord>Join Discord <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+        </div>
       </div>
+      <figure class="kago-art kago-hero-art">
+        <picture>
+          <source media="(max-width: 699px)" type="image/webp" srcset="assets/kago/cover-9x16-540.webp 540w, assets/kago/cover-9x16-810.webp 810w, assets/kago/cover-9x16-1080.webp 1080w" sizes="92vw">
+          <source media="(max-width: 699px)" srcset="assets/kago/cover-9x16-540.jpg 540w, assets/kago/cover-9x16-810.jpg 810w, assets/kago/cover-9x16-1080.jpg 1080w" sizes="92vw">
+          <source type="image/webp" srcset="assets/kago/cover-4x5-540.webp 540w, assets/kago/cover-4x5-810.webp 810w, assets/kago/cover-4x5-1080.webp 1080w" sizes="(min-width: 900px) 38vw, 92vw">
+          <img src="assets/kago/cover-4x5-810.jpg" srcset="assets/kago/cover-4x5-540.jpg 540w, assets/kago/cover-4x5-810.jpg 810w, assets/kago/cover-4x5-1080.jpg 1080w" sizes="(min-width: 900px) 38vw, 92vw" alt="Series cover for The Jasion Kago Series, with the 14.67-mile loop and the first rideout on Saturday, January 16, 2027." width="1080" height="1350">
+        </picture>
+      </figure>
     </section>
 
     <section class="kago-series wrap" aria-labelledby="series-heading">
       <div class="kago-series-grid">
         <figure class="kago-photo-slot">
-          <!-- Swap assets/kago-photo-placeholder.svg, or change kago.series.photo.src in data/rideouts.json, when Tide's Kago photo is ready. -->
-          <img data-kago-photo src="assets/kago-photo-placeholder.svg" alt="Jasion Kago photo coming soon" width="800" height="800">
+          <!-- KAGO PHOTO SLOT: replace assets/kago/kago-photo.webp and assets/kago/kago-photo.jpg, or change kago.series.photo.src in data/rideouts.json, when Tide's own Kago photo is ready. -->
+          <picture>
+            <source type="image/webp" srcset="assets/kago/kago-photo.webp">
+            <img data-kago-photo src="assets/kago/kago-photo.jpg" alt="Official Jasion Kago product photo, shown until Tide's own bike photo is ready" width="1200" height="900" loading="lazy">
+          </picture>
+          <figcaption>Product images: Jasion. This slot swaps to Tide's own Kago photo later.</figcaption>
         </figure>
         <div>
           <p class="eyebrow" data-kago-series-eyebrow>Coming up</p>
           <h2 id="series-heading" class="section-title">The lineup</h2>
-          <p class="kago-spec"><span data-kago-series-spec-label>The one spec</span> <strong data-kago-series-spec>2,080Wh dual battery</strong></p>
+          <div class="kago-meet">
+            <figure class="kago-product">
+              <picture>
+                <source type="image/webp" srcset="assets/kago/jasion-kago-side-600.webp 600w, assets/kago/jasion-kago-side-1200.webp 1200w" sizes="(min-width: 800px) 28vw, 92vw">
+                <img src="assets/kago/jasion-kago-side-1200.jpg" srcset="assets/kago/jasion-kago-side-600.jpg 600w, assets/kago/jasion-kago-side-1200.jpg 1200w" sizes="(min-width: 800px) 28vw, 92vw" alt="Official side view of the Jasion Kago e-bike" width="1200" height="900" loading="lazy">
+              </picture>
+              <figcaption>Product images: Jasion</figcaption>
+            </figure>
+            <p class="kago-spec"><span data-kago-series-spec-label>The one spec</span> <strong data-kago-series-spec>2,080Wh dual battery</strong></p>
+          </div>
           <div id="kago-episodes" class="kago-episodes">
             <a class="kago-episode is-live" href="#rideout"><p class="eyebrow">Live event · Sat Jan 16</p><h3 class="kago-episode-title">First rideout</h3></a>
             <article class="kago-episode"><p class="eyebrow">Coming up</p><h3 class="kago-episode-title">Build</h3></article>
@@ -77,6 +108,31 @@
             <article class="kago-episode"><p class="eyebrow">Coming up</p><h3 class="kago-episode-title">TST vs Kago</h3></article>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="kago-mood wrap" aria-labelledby="mood-heading">
+      <h2 id="mood-heading" class="kago-block-title">From the rides</h2>
+      <p class="kago-mood-note">Ride photos from Tide's archive. These are not photos of the Kago or of the rideout stops.</p>
+      <div class="kago-mood-strip">
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="assets/img/photo-orange-ebike-field-sunset-800.webp">
+            <img src="assets/img/photo-orange-ebike-field-sunset.jpg" alt="Orange e-bike parked on a path beside a field at sunset" width="800" height="1067" loading="lazy">
+          </picture>
+        </figure>
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="assets/img/photo-waterfront-sunset-800.webp">
+            <img src="assets/img/photo-waterfront-sunset.jpg" alt="E-moto parked by a waterfront railing at sunset, with the Portland skyline behind it" width="800" height="1067" loading="lazy">
+          </picture>
+        </figure>
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="assets/img/photo-orange-ebike-downtown-night-800.webp">
+            <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="800" height="1067" loading="lazy">
+          </picture>
+        </figure>
       </div>
     </section>
 
@@ -94,6 +150,16 @@
 
     <section class="kago-block wrap" aria-labelledby="glance-heading">
       <h2 id="glance-heading" class="kago-block-title">At a glance</h2>
+      <div class="kago-glance-layout">
+      <figure class="kago-art kago-flyer">
+        <picture>
+          <source media="(max-width: 699px)" type="image/webp" srcset="assets/kago/flyer-9x16-540.webp 540w, assets/kago/flyer-9x16-810.webp 810w, assets/kago/flyer-9x16-1080.webp 1080w" sizes="92vw">
+          <source media="(max-width: 699px)" srcset="assets/kago/flyer-9x16-540.jpg 540w, assets/kago/flyer-9x16-810.jpg 810w, assets/kago/flyer-9x16-1080.jpg 1080w" sizes="92vw">
+          <source type="image/webp" srcset="assets/kago/flyer-4x5-540.webp 540w, assets/kago/flyer-4x5-810.webp 810w, assets/kago/flyer-4x5-1080.webp 1080w" sizes="(min-width: 900px) 36vw, 92vw">
+          <img src="assets/kago/flyer-4x5-810.jpg" srcset="assets/kago/flyer-4x5-540.jpg 540w, assets/kago/flyer-4x5-810.jpg 810w, assets/kago/flyer-4x5-1080.jpg 1080w" sizes="(min-width: 900px) 36vw, 92vw" alt="Rideout flyer for the Jasion Kago first rideout on Saturday, January 16, 2027, meeting at Bethany Lake Park at 12:30 PM PT." width="1080" height="1350" loading="lazy">
+        </picture>
+        <figcaption><a href="assets/kago/flyer-4x5-1080.jpg" download="jasion-kago-rideout-flyer.jpg">Save the flyer</a></figcaption>
+      </figure>
       <dl class="kago-glance">
         <div><dt>Date</dt><dd data-kago-date>Saturday, January 16, 2027</dd></div>
         <div><dt>Meetup</dt><dd data-kago-meetup>12:30 PM PT</dd></div>
@@ -104,6 +170,7 @@
         <div><dt>Cost</dt><dd data-kago-cost>Free</dd></div>
         <div><dt>Who can ride</dt><dd data-kago-who>All respectful PEVs welcome: e-bikes, e-motos, OneWheels, and scooters. Limited to 40 riders. Minors must ride with a parent or guardian.</dd></div>
       </dl>
+      </div>
     </section>
 
     <section class="kago-block wrap" aria-labelledby="schedule-heading">
@@ -121,19 +188,51 @@
     <section class="kago-block wrap" aria-labelledby="map-heading">
       <h2 id="map-heading" class="kago-block-title">Route map</h2>
       <figure class="kago-map">
-        <!-- Single swappable map asset. Replace assets/kago-rideout-map.svg, or change kago.rideout.map.src in data/rideouts.json, when the designer map is ready. -->
-        <img data-kago-map src="assets/kago-rideout-map.svg" alt="Map of the 14.67-mile Jasion Kago Finale Rideout loop from Bethany Lake Park past Dawson Creek Park tunnel, AVA Roasteria at Orenco Station, and Amberglen Park. © OpenStreetMap contributors." width="920" height="720">
-        <figcaption>© OpenStreetMap contributors</figcaption>
+        <!-- MAP SLOT: replace the files in assets/kago/map-*.webp and map-*.jpg, or change kago.rideout.map.src in data/rideouts.json. -->
+        <a class="kago-map-link" href="assets/kago/map-1600.jpg" target="_blank" rel="noopener">
+          <picture>
+            <source type="image/webp" srcset="assets/kago/map-800.webp 800w, assets/kago/map-1200.webp 1200w, assets/kago/map-1600.webp 1600w" sizes="(min-width: 900px) 1100px, 92vw">
+            <img data-kago-map src="assets/kago/map-1200.jpg" srcset="assets/kago/map-800.jpg 800w, assets/kago/map-1200.jpg 1200w, assets/kago/map-1600.jpg 1600w" sizes="(min-width: 900px) 1100px, 92vw" alt="Designer route map of the 14.67-mile Jasion Kago rideout loop from Bethany Lake Park past Dawson Creek tunnel, AVA Roasteria at Orenco, and Amberglen Park. © OpenStreetMap contributors." width="1600" height="1467" loading="lazy">
+          </picture>
+        </a>
+        <figcaption>Tap or click the map to enlarge. © OpenStreetMap contributors</figcaption>
       </figure>
     </section>
 
     <section class="kago-block wrap" aria-labelledby="stops-heading">
       <h2 id="stops-heading" class="kago-block-title">Stops</h2>
       <div id="kago-stops" class="kago-stops">
-        <article class="kago-stop"><p class="kago-stop-mile">Mile 0</p><h3 class="kago-stop-name">Start: Bethany Lake Park</h3><p>Meet at the parking lot entrance on NW 185th Ave.</p></article>
-        <article class="kago-stop"><p class="kago-stop-mile">Mile 6.2</p><h3 class="kago-stop-name">Dawson Creek Park tunnel, Hillsboro</h3><p>Quick, low-key photo stop, about 10 minutes. This is private HOA land. Keep voices down, take photos in small groups, don't block the path, and follow posted signs.</p></article>
+        <article class="kago-stop">
+          <figure class="kago-stop-photo">
+            <picture>
+              <source type="image/webp" srcset="assets/kago/stop-bethany-640.webp 640w, assets/kago/stop-bethany-960.webp 960w, assets/kago/stop-bethany-1280.webp 1280w" sizes="(min-width: 800px) 46vw, 92vw">
+              <img src="assets/kago/stop-bethany-960.jpg" srcset="assets/kago/stop-bethany-640.jpg 640w, assets/kago/stop-bethany-960.jpg 960w, assets/kago/stop-bethany-1280.jpg 1280w" sizes="(min-width: 800px) 46vw, 92vw" alt="Sunset path beside Bethany Lake in Bethany, Oregon" width="1280" height="853" loading="lazy">
+            </picture>
+            <figcaption>Bethany Lake, Bethany, Oregon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sunset_Over_Bethany_Lake_(49578030451).jpg">Jared White</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Resized.</figcaption>
+          </figure>
+          <p class="kago-stop-mile">Mile 0</p><h3 class="kago-stop-name">Start: Bethany Lake Park</h3><p>Meet at the parking lot entrance on NW 185th Ave.</p>
+        </article>
+        <article class="kago-stop">
+          <figure class="kago-stop-photo">
+            <picture>
+              <source type="image/webp" srcset="assets/kago/stop-dawson-640.webp 640w, assets/kago/stop-dawson-960.webp 960w" sizes="(min-width: 800px) 46vw, 92vw">
+              <img src="assets/kago/stop-dawson-960.jpg" srcset="assets/kago/stop-dawson-640.jpg 640w, assets/kago/stop-dawson-960.jpg 960w" sizes="(min-width: 800px) 46vw, 92vw" alt="Fountain in the pond at Dawson Creek Park in Hillsboro, Oregon" width="1024" height="768" loading="lazy">
+            </picture>
+            <figcaption>Dawson Creek Park, Hillsboro. This photo shows the park, not the tunnel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dawson_Creek_Park.jpg">KaCey97078</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized.</figcaption>
+          </figure>
+          <p class="kago-stop-mile">Mile 6.2</p><h3 class="kago-stop-name">Dawson Creek Park tunnel, Hillsboro</h3><p>Quick, low-key photo stop, about 10 minutes. This is private HOA land. Keep voices down, take photos in small groups, don't block the path, and follow posted signs.</p>
+        </article>
         <article class="kago-stop"><p class="kago-stop-mile">Mile 8.6</p><h3 class="kago-stop-name">AVA Roasteria, Orenco Station, Hillsboro</h3><p>Coffee and warm-up break. Lock your ride and keep the sidewalk and entrances clear.</p></article>
-        <article class="kago-stop"><p class="kago-stop-mile">Mile 11.7</p><h3 class="kago-stop-name">Amberglen Park, Hillsboro</h3><p>Short rest and battery check on the street beside the park.</p></article>
+        <article class="kago-stop">
+          <figure class="kago-stop-photo">
+            <picture>
+              <source type="image/webp" srcset="assets/kago/stop-amberglen-640.webp 640w, assets/kago/stop-amberglen-960.webp 960w, assets/kago/stop-amberglen-1280.webp 1280w" sizes="(min-width: 800px) 46vw, 92vw">
+              <img src="assets/kago/stop-amberglen-960.jpg" srcset="assets/kago/stop-amberglen-640.jpg 640w, assets/kago/stop-amberglen-960.jpg 960w, assets/kago/stop-amberglen-1280.jpg 1280w" sizes="(min-width: 800px) 46vw, 92vw" alt="Pond, bridge, and fountain at dusk in the park at AmberGlen, Hillsboro, Oregon" width="1280" height="722" loading="lazy">
+            </picture>
+            <figcaption>Park pond at AmberGlen, Hillsboro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duck_pond_at_park_at_AmberGlen_-_Hillsboro,_Oregon.jpg">M.O. Stevens</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Resized.</figcaption>
+          </figure>
+          <p class="kago-stop-mile">Mile 11.7</p><h3 class="kago-stop-name">Amberglen Park, Hillsboro</h3><p>Short rest and battery check on the street beside the park.</p>
+        </article>
         <article class="kago-stop"><p class="kago-stop-mile">Mile 14.7</p><h3 class="kago-stop-name">Finish: Bethany Lake Park</h3><p>Final group photo at the same parking lot entrance.</p></article>
       </div>
       <p data-kago-charging>No charging stations are confirmed along the route, so start with a full battery.</p>
@@ -182,6 +281,12 @@
 
     <section class="kago-cta wrap" aria-labelledby="discord-heading">
       <h2 id="discord-heading" class="section-title">See you on the 16th</h2>
+      <figure class="kago-art kago-share-card">
+        <picture>
+          <source type="image/webp" srcset="assets/kago/square-540.webp 540w, assets/kago/square-800.webp 800w, assets/kago/square-1080.webp 1080w" sizes="(min-width: 700px) 420px, 92vw">
+          <img src="assets/kago/square-800.jpg" srcset="assets/kago/square-540.jpg 540w, assets/kago/square-800.jpg 800w, assets/kago/square-1080.jpg 1080w" sizes="(min-width: 700px) 420px, 92vw" alt="Square share card for the Jasion Kago first rideout on Saturday, January 16, 2027, with the route map and stop list." width="1080" height="1080" loading="lazy">
+        </picture>
+      </figure>
       <p>Day-of updates, the weather call, and rideout notes go out on Discord.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer" data-kago-discord>Join Discord <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
@@ -234,6 +339,6 @@
 
   <script src="js/main.js?v=20261227e" defer></script>
   <script src="js/motion.js?v=20261227e" defer></script>
-  <script src="js/kago-rideout.js?v=20261227f" defer></script>
+  <script src="js/kago-rideout.js?v=20261227g" defer></script>
 </body>
 </html>
