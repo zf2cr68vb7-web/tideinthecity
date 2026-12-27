@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-27T19:07:55Z",
+  "updated": "2026-12-27T21:54:29Z",
   "videos": [
+    {
+      "id": "yUqSFCje5Z0",
+      "title": "TST R002 E-Bike Review After 3,000 Miles (Not Sponsored) #shorts",
+      "published": "2026-12-27T20:00:03+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/yUqSFCje5Z0"
+    },
     {
       "id": "fKU1JRmlOrE",
       "title": "Burnt Bridge Creek Trail in Vancouver, WA: 8 Paved Miles You Should Know About #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-24T02:00:05+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/bR7t2uQv87k"
-    },
-    {
-      "id": "ad3nHvRWQqY",
-      "title": "The SMOOTHEST Helicopter Landing In GTA 6? 🚁",
-      "published": "2026-12-23T20:30:23+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/ad3nHvRWQqY"
     },
     {
       "id": "3IfcPjfekqA",
