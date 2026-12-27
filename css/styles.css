@@ -559,7 +559,7 @@ main { flex: 1 0 auto; }
 .merch-catalog { background: var(--white); color: var(--ink); padding: 28px 0 48px; }
 .merch-catalog a { color: var(--ink); }
 .merch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
-.merch-card { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.merch-card { display: grid; grid-template-rows: auto auto auto 1fr auto; gap: 8px; align-content: stretch; min-width: 0; height: 100%; }
 .merch-card-media { display: block; }
 .merch-card img, .rep-card img, .gear-merch-row img { height: auto; }
 .merch-card img {
@@ -581,7 +581,7 @@ main { flex: 1 0 auto; }
 }
 .merch-price { margin: 0; font-weight: 800; font-size: 1.15rem; }
 .merch-desc { margin: 0; max-width: 42ch; color: #333; }
-.merch-card .btn { justify-self: start; margin-top: 4px; }
+.merch-card .btn { justify-self: start; align-self: end; margin-top: 4px; }
 .merch-store { margin-top: 28px; }
 @media (hover: hover) and (pointer: fine) {
   .merch-card:hover img, .merch-card-media:focus-visible img { transform: scale(1.03); }
