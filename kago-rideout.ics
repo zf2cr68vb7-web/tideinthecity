@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//TideInTheCity//Jasion Kago Finale Rideout//EN
+PRODID:-//TideInTheCity//Jasion Kago Rideout//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VTIMEZONE
@@ -19,11 +19,11 @@ TZNAME:PDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:jasion-kago-finale-rideout-20270116@tideinthecity.com
+UID:jasion-kago-rideout-20270116@tideinthecity.com
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/Los_Angeles:20270116T123000
 DTEND;TZID=America/Los_Angeles:20270116T150000
-SUMMARY:Jasion Kago Finale Rideout
+SUMMARY:Jasion Kago Rideout
 LOCATION:Bethany Lake Park\, 5061 NW 185th Ave\, Portland\, OR
 DESCRIPTION:Meet at 12:30 PM PT and roll out at 1:00 PM PT. Free 14.67-mile loop\, back around 3:00 PM PT. All respectful PEVs welcome. Details: https://tideinthecity.com/kago-rideout.html Discord: https://discord.gg/GndEv7JguU
 URL:https://tideinthecity.com/kago-rideout.html

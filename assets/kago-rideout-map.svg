@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 720" role="img" aria-labelledby="mapTitle mapDesc">
-  <title id="mapTitle">Jasion Kago Finale Rideout route map</title>
+  <title id="mapTitle">Jasion Kago Rideout route map</title>
   <desc id="mapDesc">14.67-mile loop starting and finishing at Bethany Lake Park, with stops at Dawson Creek Park tunnel, AVA Roasteria at Orenco Station, and Amberglen Park. Copyright OpenStreetMap contributors.</desc>
   <rect width="920" height="720" fill="#0A0A0A"/>
   <rect x="16" y="16" width="888" height="688" rx="10" fill="#111111" stroke="#2a2a2a"/>
-  <text x="36" y="48" fill="#ffffff" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="28" font-weight="800" letter-spacing="1">JASION KAGO FINALE RIDEOUT</text>
+  <text x="36" y="48" fill="#ffffff" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="28" font-weight="800" letter-spacing="1">JASION KAGO RIDEOUT</text>
   <text x="36" y="70" fill="#FF6A2B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Bethany and Hillsboro loop · 14.67 miles · TideInTheCity</text>
   <rect x="28" y="78" width="864" height="548" rx="8" fill="#161616"/>
 

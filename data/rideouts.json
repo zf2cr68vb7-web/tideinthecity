@@ -2,7 +2,7 @@
   "_comment": "Edit this file to update public rideout and Kago series copy. kago-rideout.html, the homepage banner, and the rideouts.html upcoming poster all read from here. Episode links can be added later in kago.series.episodes[].link. Leave upcoming empty to show the Coming Soon poster.",
   "upcoming": [
     {
-      "title": "Jasion Kago Finale Rideout",
+      "title": "Jasion Kago Rideout",
       "date": "Saturday, January 16, 2027",
       "time": "Meet 12:30 PM PT · Roll out 1:00 PM PT · Back around 3:00 PM PT",
       "location": "Bethany Lake Park, 5061 NW 185th Ave, Portland",
@@ -28,9 +28,9 @@
       "href": "kago-rideout.html"
     },
     "page": {
-      "title": "Jasion Kago Series and Finale Rideout | TideInTheCity",
+      "title": "Jasion Kago Series and Rideout | TideInTheCity",
       "description": "TideInTheCity's Jasion Kago e-bike series, plus the first rideout on Saturday, January 16, 2027 at Bethany Lake Park. Meet 12:30 PM PT. All PEVs welcome. #ridesafe.",
-      "ogTitle": "Jasion Kago Series and Finale Rideout",
+      "ogTitle": "Jasion Kago Series and Rideout",
       "ogDescription": "The Jasion Kago series is coming up, and the first rideout is Saturday, January 16, 2027. Meet at Bethany Lake Park at 12:30 PM PT."
     },
     "series": {
@@ -54,7 +54,7 @@
       ]
     },
     "rideout": {
-      "name": "Jasion Kago Finale Rideout",
+      "name": "Jasion Kago Rideout",
       "date": "Saturday, January 16, 2027",
       "meetup": "12:30 PM PT",
       "rollout": "1:00 PM PT",
