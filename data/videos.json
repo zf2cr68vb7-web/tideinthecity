@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-27T09:59:18Z",
+  "updated": "2026-12-27T19:07:55Z",
   "videos": [
+    {
+      "id": "fKU1JRmlOrE",
+      "title": "Burnt Bridge Creek Trail in Vancouver, WA: 8 Paved Miles You Should Know About #shorts",
+      "published": "2026-12-27T17:30:19+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/fKU1JRmlOrE"
+    },
     {
       "id": "6msCQdUQbRM",
       "title": "Next Rideout Secret? Wait Till After Jan 5th #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-23T20:30:23+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/ad3nHvRWQqY"
-    },
-    {
-      "id": "wp_Zv9mJNjg",
-      "title": "Scoped In On The Jungle In GTA 6… Look At That! 🎯",
-      "published": "2026-12-23T03:00:17+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/wp_Zv9mJNjg"
     },
     {
       "id": "3IfcPjfekqA",
