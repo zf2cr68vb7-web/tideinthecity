@@ -973,7 +973,7 @@ html.motion :where([data-reveal].is-done) { transition: revert; }
 .kago-hero .page-title { margin: 0 0 16px; }
 .kago-hero-lead, .kago-blurb { max-width: 62ch; color: var(--muted); }
 .kago-art { margin: 0; }
-.kago-art img, .kago-map img, .kago-stop-photo img, .kago-mood-strip img, .kago-photo-slot img {
+.kago-art img, .kago-map img, .kago-stop-photo img, .kago-mood-strip img {
   width: 100%;
   height: auto;
   display: block;
@@ -1000,11 +1000,40 @@ html.motion :where([data-reveal].is-done) { transition: revert; }
 .kago-stop-photo { margin: 0 0 12px; }
 .kago-hero-art img, .kago-flyer img { object-fit: contain; background: #0A0A0A; }
 .kago-stop-photo img { height: auto; }
-.kago-spec { margin: 0 0 18px; color: var(--muted); }
-.kago-spec strong { color: var(--orange-bright); }
+.kago-spec {
+  margin: 0;
+  color: var(--white);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.kago-spec strong {
+  display: block;
+  margin-top: 6px;
+  color: var(--orange-bright);
+  font-family: var(--display);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 800;
+  line-height: .9;
+  letter-spacing: .01em;
+}
 .kago-meet { display: grid; gap: 14px; margin: 0 0 18px; align-items: center; }
-.kago-product { margin: 0; }
-.kago-product img, .kago-photo-slot img { width: 100%; height: auto; object-fit: contain; background: #0A0A0A; }
+.kago-product, .kago-photo-slot { margin: 0; }
+.kago-product picture, .kago-photo-slot picture {
+  display: block;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+}
+.kago-product img, .kago-photo-slot img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 0;
+}
 .kago-product figcaption, .kago-photo-slot figcaption { margin-top: 8px; color: var(--muted); font-size: .88rem; }
 @media (min-width: 800px) {
   .kago-meet { grid-template-columns: 1.1fr .9fr; }
@@ -1029,8 +1058,15 @@ html.motion :where([data-reveal].is-done) { transition: revert; }
   line-height: .9;
   text-transform: uppercase;
 }
-.kago-episode.is-live { background: var(--orange); color: var(--ink); border-color: var(--orange); }
+.kago-episode.is-live {
+  grid-column: 1 / -1;
+  background: var(--orange);
+  color: var(--ink);
+  border-color: var(--orange);
+  min-height: 112px;
+}
 .kago-episode.is-live .eyebrow { color: var(--ink); }
+.kago-episode.is-live .kago-episode-title { font-size: clamp(2rem, 5vw, 3rem); }
 .kago-rideout { background: var(--white); color: var(--ink); padding: 56px 0; }
 .kago-rideout .eyebrow { color: var(--ink); }
 .kago-rideout .section-title { color: var(--ink); }

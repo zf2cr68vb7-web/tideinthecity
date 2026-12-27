@@ -44,13 +44,13 @@
         "alt": "Official Jasion Kago product photo, shown until Tide's own bike photo is ready"
       },
       "episodes": [
-        { "id": "first-rideout", "title": "First rideout", "note": "Live event · Sat Jan 16", "link": "#rideout", "live": true },
         { "id": "build", "title": "Build", "note": "Coming up", "link": "" },
         { "id": "first-ride", "title": "First ride", "note": "Coming up", "link": "" },
         { "id": "commuter-mods", "title": "Commuter mods", "note": "Coming up", "link": "" },
         { "id": "range-test", "title": "Range test", "note": "Coming up", "link": "" },
         { "id": "hundred-mile", "title": "100-mile check-in", "note": "Coming up", "link": "" },
-        { "id": "tst-vs-kago", "title": "TST vs Kago", "note": "Coming up", "link": "" }
+        { "id": "tst-vs-kago", "title": "TST vs Kago", "note": "Coming up", "link": "" },
+        { "id": "first-rideout", "title": "First rideout", "note": "Live event · Sat Jan 16", "link": "#rideout", "live": true }
       ]
     },
     "rideout": {
