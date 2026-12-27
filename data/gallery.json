@@ -1,6 +1,124 @@
 {
-  "_comment": "Gallery order for rideouts.html. Add a photo or video by copying an entry. width/height are the pixel size, used to keep vertical and landscape items in the right shape. Captions are optional.",
+  "_comment": "Gallery order for rideouts.html. Add a photo or video by copying an entry. width/height are the pixel size, used to keep vertical and landscape items in the right shape. Captions are optional. Group rideout stills use srcset with 800w and 1600w WebP files.",
   "items": [
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-street-pack.jpg",
+      "webp": "assets/img/photo-group-street-pack-1600.webp",
+      "thumb": "assets/img/photo-group-street-pack-800.webp",
+      "srcset": "assets/img/photo-group-street-pack-800.webp 800w, assets/img/photo-group-street-pack-1600.webp 1600w",
+      "alt": "Group of riders on e-bikes and e-motos taking a tree-lined Portland street",
+      "caption": "Street pack",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-meetup-crowd.jpg",
+      "webp": "assets/img/photo-group-meetup-crowd-1600.webp",
+      "thumb": "assets/img/photo-group-meetup-crowd-800.webp",
+      "srcset": "assets/img/photo-group-meetup-crowd-800.webp 800w, assets/img/photo-group-meetup-crowd-1600.webp 1600w",
+      "alt": "Riders gathered with e-bikes and e-motos on a dry field before a Portland rideout",
+      "caption": "Meetup on the field",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-1.mp4",
+      "poster": "assets/img/video-1-poster.jpg",
+      "posterWebp": "assets/img/video-1-poster.webp",
+      "alt": "Riders gathered with e-bikes and fat-tire bikes on a field before rolling out",
+      "caption": "Meetup clip",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-path-pack.jpg",
+      "webp": "assets/img/photo-group-path-pack-1600.webp",
+      "thumb": "assets/img/photo-group-path-pack-800.webp",
+      "srcset": "assets/img/photo-group-path-pack-800.webp 800w, assets/img/photo-group-path-pack-1600.webp 1600w",
+      "alt": "Pack of riders on e-bikes and PEVs rolling down a paved park path",
+      "caption": "Pack on the path",
+      "width": 1080,
+      "height": 1444
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-3.mp4",
+      "poster": "assets/img/video-3-poster.jpg",
+      "posterWebp": "assets/img/video-3-poster.webp",
+      "alt": "Group of riders taking a tree-lined Portland street together",
+      "caption": "Street clip",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-street-roll.jpg",
+      "webp": "assets/img/photo-group-street-roll-1600.webp",
+      "thumb": "assets/img/photo-group-street-roll-800.webp",
+      "srcset": "assets/img/photo-group-street-roll-800.webp 800w, assets/img/photo-group-street-roll-1600.webp 1600w",
+      "alt": "Crew of riders rolling together down a shaded neighborhood street",
+      "caption": "Street roll",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "video",
+      "src": "assets/video/video-2.mp4",
+      "poster": "assets/img/video-2-poster.jpg",
+      "posterWebp": "assets/img/video-2-poster.webp",
+      "alt": "Pack of riders on a paved park path, including a wheelie",
+      "caption": "Path clip",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-meetup-rollout.jpg",
+      "webp": "assets/img/photo-group-meetup-rollout-1600.webp",
+      "thumb": "assets/img/photo-group-meetup-rollout-800.webp",
+      "srcset": "assets/img/photo-group-meetup-rollout-800.webp 800w, assets/img/photo-group-meetup-rollout-1600.webp 1600w",
+      "alt": "Group of riders on e-bikes and fat-tire bikes lining up on a field",
+      "caption": "Lining up to roll",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-path-wheelie.jpg",
+      "webp": "assets/img/photo-group-path-wheelie-1600.webp",
+      "thumb": "assets/img/photo-group-path-wheelie-800.webp",
+      "srcset": "assets/img/photo-group-path-wheelie-800.webp 800w, assets/img/photo-group-path-wheelie-1600.webp 1600w",
+      "alt": "Riders on a park path, one popping a wheelie, with the group following behind",
+      "caption": "The group follows",
+      "width": 1080,
+      "height": 1444
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-tunnel-crew.jpg",
+      "webp": "assets/img/photo-group-tunnel-crew-1600.webp",
+      "thumb": "assets/img/photo-group-tunnel-crew-800.webp",
+      "srcset": "assets/img/photo-group-tunnel-crew-800.webp 800w, assets/img/photo-group-tunnel-crew-1600.webp 1600w",
+      "alt": "Group of riders and bikes gathered at the mouth of a graffiti-lined underpass",
+      "caption": "Underpass stop",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "type": "photo",
+      "src": "assets/img/photo-group-tunnel-silhouettes.jpg",
+      "webp": "assets/img/photo-group-tunnel-silhouettes-1600.webp",
+      "thumb": "assets/img/photo-group-tunnel-silhouettes-800.webp",
+      "srcset": "assets/img/photo-group-tunnel-silhouettes-800.webp 800w, assets/img/photo-group-tunnel-silhouettes-1600.webp 1600w",
+      "alt": "Helmeted riders standing together in silhouette at a tunnel exit",
+      "caption": "Tunnel exit",
+      "width": 1080,
+      "height": 1920
+    },
     {
       "type": "photo",
       "src": "assets/img/photo-orange-ebike-downtown-night.jpg",
@@ -10,16 +128,6 @@
       "caption": "Downtown at night",
       "width": 1200,
       "height": 1600
-    },
-    {
-      "type": "video",
-      "src": "assets/video/video-1.mp4",
-      "poster": "assets/img/video-1-poster.jpg",
-      "posterWebp": "assets/img/video-1-poster.webp",
-      "alt": "Ride clip 1",
-      "caption": "Clip 1",
-      "width": 506,
-      "height": 900
     },
     {
       "type": "photo",
@@ -32,16 +140,6 @@
       "height": 1600
     },
     {
-      "type": "video",
-      "src": "assets/video/video-3.mp4",
-      "poster": "assets/img/video-3-poster.jpg",
-      "posterWebp": "assets/img/video-3-poster.webp",
-      "alt": "Ride clip 3",
-      "caption": "Clip 3",
-      "width": 506,
-      "height": 900
-    },
-    {
       "type": "photo",
       "src": "assets/img/photo-orange-ebike-trees-day.jpg",
       "webp": "assets/img/photo-orange-ebike-trees-day.webp",
@@ -50,16 +148,6 @@
       "caption": "Parked by the trees",
       "width": 1600,
       "height": 1200
-    },
-    {
-      "type": "video",
-      "src": "assets/video/video-2.mp4",
-      "poster": "assets/img/video-2-poster.jpg",
-      "posterWebp": "assets/img/video-2-poster.webp",
-      "alt": "Ride clip 2",
-      "caption": "Clip 2",
-      "width": 673,
-      "height": 900
     },
     {
       "type": "photo",

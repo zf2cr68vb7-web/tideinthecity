@@ -30,4 +30,8 @@ Save the file and the poster updates on the next page load. Delete any field you
 
 ## Cache
 
-CSS and JS links use `?v=20261227f`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
+CSS and JS links use `?v=20261227f` or `?v=20261227g`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
+
+## Rideout gallery
+
+`rideouts.html` reads `data/gallery.json`. Group rideout stills live in `assets/img/photo-group-*` with 800w and 1600w WebP files. The muted loops are `assets/video/group-street-loop.mp4` and `assets/video/group-meetup-loop.mp4`.

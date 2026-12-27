@@ -11,7 +11,7 @@
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/img/photo-tide-standing-orange-ebike-bridge-800.webp" type="image/webp" media="(max-width: 899px)">
   <link rel="preload" as="image" href="assets/img/photo-tide-standing-orange-ebike-bridge.webp" type="image/webp" media="(min-width: 900px)">
-  <link rel="stylesheet" href="css/styles.css?v=20261227f">
+  <link rel="stylesheet" href="css/styles.css?v=20261227g">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="home">
@@ -99,14 +99,17 @@
         <h2 id="chapters-heading" class="section-title" data-reveal="mask">On the road, on stream, around town</h2>
         <div class="chapter-board">
           <a class="chapter" href="rideouts.html" data-reveal>
-            <picture>
-              <source srcset="assets/img/photo-orange-ebike-field-sunset-800.webp" type="image/webp">
-              <img src="assets/img/photo-orange-ebike-field-sunset.jpg" alt="Orange e-bike on a path beside a field at sunset" width="800" height="1067" loading="lazy">
+            <video class="group-loop" autoplay muted loop playsinline preload="metadata" poster="assets/img/group-meetup-loop-poster.jpg" width="720" height="1280" aria-hidden="true">
+              <source src="assets/video/group-meetup-loop.mp4" type="video/mp4">
+            </video>
+            <picture class="group-loop-still">
+              <source srcset="assets/img/photo-group-meetup-crowd-800.webp 800w, assets/img/photo-group-meetup-crowd-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 33vw" type="image/webp">
+              <img src="assets/img/photo-group-meetup-crowd.jpg" alt="Riders gathered with e-bikes and e-motos on a dry field before a Portland rideout" width="1080" height="1920" loading="lazy">
             </picture>
             <span class="chapter-copy">
               <span class="chapter-kicker">01 / On the road</span>
               <span class="chapter-name">Rides</span>
-              <span class="chapter-desc">E-bikes, e-motos, and every PEV that wants to roll through Portland.</span>
+              <span class="chapter-desc">Group rideouts through Portland. E-bikes, e-motos, and every PEV that wants to roll with the crew.</span>
             </span>
           </a>
           <a class="chapter" href="videos.html" data-reveal>
@@ -149,7 +152,7 @@
             <div class="route-photo" aria-hidden="true">
               <img class="is-active" data-route-photo="0" src="assets/img/photo-orange-ebike-downtown-night-800.webp" alt="" width="800" height="1067" loading="lazy">
               <img data-route-photo="1" src="assets/img/photo-waterfront-sunset-800.webp" alt="" width="800" height="1067" loading="lazy">
-              <img data-route-photo="2" src="assets/img/photo-orange-ebike-field-sunset-800.webp" alt="" width="800" height="1067" loading="lazy">
+              <img data-route-photo="2" src="assets/img/photo-group-path-pack-800.webp" alt="" width="800" height="1070" loading="lazy">
             </div>
             <svg class="route-line" viewBox="0 0 400 84" aria-hidden="true">
               <path pathLength="1" d="M8 58 C 60 10, 110 78, 160 42 S 250 8, 300 48 S 360 70, 392 28"></path>
@@ -164,8 +167,8 @@
                 <figcaption>Waterfront sunset</figcaption>
               </figure>
               <figure>
-                <img src="assets/img/photo-orange-ebike-field-sunset-800.webp" alt="Orange e-bike on a path beside a field at sunset" width="800" height="1067" loading="lazy">
-                <figcaption>Field at sunset</figcaption>
+                <img src="assets/img/photo-group-path-pack-800.webp" alt="Pack of riders on e-bikes and PEVs rolling down a paved park path" width="800" height="1070" loading="lazy">
+                <figcaption>Ride home with the crew</figcaption>
               </figure>
             </div>
           </div>
@@ -182,8 +185,8 @@
             </article>
             <article class="route-step" data-route-step="2">
               <p class="eyebrow">Stop 03</p>
-              <h3 class="route-step-title">Field at sunset</h3>
-              <p>Open path, last gold light, and the ride home with the crew.</p>
+              <h3 class="route-step-title">Ride home with the crew</h3>
+              <p>Open path, last gold light, and the pack rolling home together.</p>
             </article>
             <p><a class="btn btn-primary" href="rideouts.html">See the rideouts <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
           </div>
@@ -305,5 +308,6 @@
   <script src="js/main.js?v=20261227f" defer></script>
   <script src="js/motion.js?v=20261227f" defer></script>
   <script src="js/videos.js?v=20261227f" defer></script>
+  <script src="js/rideout-loops.js?v=20261227g" defer></script>
 </body>
 </html>

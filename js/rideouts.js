@@ -62,8 +62,10 @@
           '<img src="' + esc(it.poster) + '" alt="" width="' + esc(it.width) + '" height="' + esc(it.height) + '" loading="lazy" decoding="async"></picture>' +
           playIcon + clipBadge;
       } else {
-        pic = '<picture>' + (it.thumb || it.webp ? '<source srcset="' + esc(it.thumb || it.webp) + '" type="image/webp">' : "") +
-          '<img src="' + esc(it.src) + '" alt="" width="' + esc(it.width) + '" height="' + esc(it.height) + '" loading="lazy" decoding="async"></picture>';
+        var srcset = it.srcset || it.thumb || it.webp || "";
+        var sizes = it.srcset ? ' sizes="(max-width: 639px) 46vw, (max-width: 959px) 31vw, 23vw"' : "";
+        pic = '<picture>' + (srcset ? '<source srcset="' + esc(srcset) + '"' + sizes + ' type="image/webp">' : "") +
+          '<img src="' + esc(it.src) + '" alt="' + esc(it.alt || "") + '" width="' + esc(it.width) + '" height="' + esc(it.height) + '" loading="lazy" decoding="async"></picture>';
       }
       return '<button type="button" class="tile ' + esc(it.type) + land + '" data-index="' + i + '" aria-label="' + esc(label) + '">' + pic +
         '<span class="tile-label" aria-hidden="true">' + action + "</span></button>";
