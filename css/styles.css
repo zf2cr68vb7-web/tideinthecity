@@ -128,7 +128,7 @@ main { flex: 1 0 auto; }
   font-weight: 800;
   color: var(--orange-bright);
 }
-.section-title, .page-title, .hero-title, .statement-title, .footer-hello, .footer-wordmark, .poster-title, .gear-display, .merch-word {
+.section-title, .page-title, .hero-title, .statement-title, .footer-hello, .footer-wordmark, .poster-title, .gear-display {
   font-family: var(--display);
   font-weight: 800;
   text-transform: uppercase;
@@ -179,7 +179,7 @@ main { flex: 1 0 auto; }
 .btn-arrow span { position: absolute; inset: 0; transition: transform .35s var(--ease), opacity .35s var(--ease); }
 .btn-arrow span:last-child { transform: translate(-80%, 80%); opacity: 0; }
 .theme-light .btn-ghost, .theme-light .btn-outline,
-.merch-stage .btn-ghost, .merch-stage .btn-outline { color: var(--ink); border-color: var(--ink); }
+.merch-catalog .btn-ghost, .merch-catalog .btn-outline { color: var(--ink); border-color: var(--ink); }
 .theme-orange .btn-primary { background: var(--ink); color: var(--white); }
 .theme-orange .btn-ghost { color: var(--ink); border-color: var(--ink); }
 
@@ -556,33 +556,39 @@ main { flex: 1 0 auto; }
 }
 
 /* Merch page */
-.merch-stage { background: var(--white); color: var(--ink); padding: 28px 0 48px; }
-.merch-stage a { color: var(--ink); }
-.merch-word {
-  margin: 0 0 8px;
-  font-size: clamp(3.4rem, 12vw, 7.5rem);
-  line-height: .8;
-  color: var(--ink);
+.merch-catalog { background: var(--white); color: var(--ink); padding: 28px 0 48px; }
+.merch-catalog a { color: var(--ink); }
+.merch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
+.merch-card { display: grid; grid-template-rows: auto auto auto 1fr auto; gap: 8px; align-content: stretch; min-width: 0; height: 100%; }
+.merch-card-media { display: block; }
+.merch-card img, .rep-card img, .gear-merch-row img { height: auto; }
+.merch-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: var(--radius);
+  transition: transform .35s var(--ease);
 }
-.merch-stage-grid { display: grid; gap: 18px; }
-.merch-feature img { width: min(100%, 340px); height: auto; aspect-ratio: 1; object-fit: contain; background: #fff; }
-.merch-thumb img, .rep-card img, .gear-merch-row img { height: auto; }
-.merch-feature h2, .merch-price, .merch-desc { color: var(--ink); }
-.merch-feature h2 { margin: 8px 0 0; font-family: var(--display); font-size: clamp(2rem, 4vw, 3.2rem); text-transform: uppercase; }
-.merch-price { margin: 4px 0; font-weight: 800; font-size: 1.2rem; }
-.merch-desc { margin: 0 0 14px; max-width: 42ch; }
-.merch-thumbs { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
-.merch-thumb {
-  flex: 0 0 84px; scroll-snap-align: start;
-  border: 2px solid transparent; background: #fff; padding: 4px; cursor: pointer; border-radius: var(--radius);
+.merch-card h2, .merch-price, .merch-desc { color: var(--ink); }
+.merch-card h2 {
+  margin: 4px 0 0;
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 4.2vw, 2rem);
+  line-height: .95;
+  text-transform: uppercase;
 }
-.merch-thumb[aria-selected="true"] { border-color: var(--orange); }
-.merch-thumb img { width: 100%; aspect-ratio: 1; object-fit: contain; }
-.merch-nav { display: flex; gap: 8px; margin-top: 12px; }
-.merch-nav button { min-width: 48px; min-height: 48px; border: 1px solid var(--ink); background: #fff; color: var(--ink); font-size: 1.4rem; cursor: pointer; border-radius: var(--radius); }
-.merch-store { margin-top: 18px; }
+.merch-price { margin: 0; font-weight: 800; font-size: 1.15rem; }
+.merch-desc { margin: 0; max-width: 42ch; color: #333; }
+.merch-card .btn { justify-self: start; align-self: end; margin-top: 4px; }
+.merch-store { margin-top: 28px; }
+@media (hover: hover) and (pointer: fine) {
+  .merch-card:hover img, .merch-card-media:focus-visible img { transform: scale(1.03); }
+}
 @media (min-width: 860px) {
-  .merch-stage-grid { grid-template-columns: 1fr 1fr; align-items: center; }
+  .merch-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 18px; }
+  .merch-card h2 { font-size: clamp(1.5rem, 1.8vw, 2rem); }
 }
 
 /* Contact */

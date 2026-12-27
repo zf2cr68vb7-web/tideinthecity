@@ -65,7 +65,7 @@
   }
 
   prepareAll(document.querySelectorAll("[data-reveal]"));
-  prepareAll(document.querySelectorAll(".chapter, .route-step, .rep-card, .social-list > li, .partner-row, .rideout-poster, .gear-showcase, .merch-stage, .contact-form, .video-featured"), { step: 70 });
+  prepareAll(document.querySelectorAll(".chapter, .route-step, .rep-card, .merch-card, .social-list > li, .partner-row, .rideout-poster, .gear-showcase, .contact-form, .video-featured"), { step: 70 });
   prepareAll(document.querySelectorAll(".section-title, .statement-title"));
 
   function scanDynamic(container, selector, opts) {

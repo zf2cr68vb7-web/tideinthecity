@@ -9,7 +9,7 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=20261227e">
+  <link rel="stylesheet" href="css/styles.css?v=20261227f">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="merch">
@@ -47,53 +47,60 @@
       <p class="page-sub">Official TideInTheCity merch for e-bike, e-moto and PEV riders. Every piece is printed when you order it, then shipped straight to you.</p>
     </section>
 
-    <section class="merch-stage" aria-labelledby="merch-heading">
+    <section class="merch-catalog" aria-labelledby="merch-heading">
       <div class="wrap">
         <h2 id="merch-heading" class="visually-hidden">Merch products</h2>
-        <p class="merch-word" id="merch-word" aria-hidden="true">Sticker</p>
-        <div class="merch-stage-grid">
-          <div class="merch-feature" id="merch-feature">
-            <a href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker" rel="noopener">
+        <div class="merch-grid">
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker" rel="noopener">
               <picture>
                 <source srcset="images/merch-badge-sticker.webp" type="image/webp">
-                <img id="merch-image" src="images/merch-badge-sticker.jpg" alt="Round TideInTheCity badge sticker in black, white and orange with an orange e-bike" width="800" height="800">
+                <img src="images/merch-badge-sticker.jpg" alt="Round TideInTheCity badge sticker in black, white and orange with an orange e-bike" width="800" height="800">
               </picture>
             </a>
-            <h2 id="merch-name">TST R002 Badge Sticker</h2>
-            <p class="merch-price" id="merch-price">$5.29</p>
-            <p class="merch-desc" id="merch-desc">The round TideInTheCity badge in black, white and orange. Slap it on your laptop, toolbox or water bottle.</p>
-            <a class="btn btn-primary" id="merch-buy" href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
-          </div>
-          <div>
-            <div class="merch-thumbs" role="tablist" aria-label="Choose a product">
-              <button class="merch-thumb" type="button" role="tab" aria-selected="true" data-index="0" aria-label="Badge sticker">
-                <img src="images/merch-badge-sticker.webp" alt="" width="84" height="84">
-              </button>
-              <button class="merch-thumb" type="button" role="tab" aria-selected="false" data-index="1" aria-label="Wordmark tee">
-                <img src="images/merch-wordmark-tee.webp" alt="" width="84" height="84">
-              </button>
-              <button class="merch-thumb" type="button" role="tab" aria-selected="false" data-index="2" aria-label="Ride Safe hoodie">
-                <img src="images/merch-ride-safe-hoodie.webp" alt="" width="84" height="84">
-              </button>
-              <button class="merch-thumb" type="button" role="tab" aria-selected="false" data-index="3" aria-label="Badge beanie">
-                <img src="images/merch-badge-beanie.webp" alt="" width="84" height="84">
-              </button>
-            </div>
-            <div class="merch-nav">
-              <button type="button" id="merch-prev" aria-label="Previous product">‹</button>
-              <button type="button" id="merch-next" aria-label="Next product">›</button>
-            </div>
-            <p class="merch-store"><a class="btn btn-ghost" href="https://tideinthecity-shop.fourthwall.com" rel="noopener">Shop the full store <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
-            <noscript>
-              <ul>
-                <li><a href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker">TST R002 Badge Sticker — $5.29</a></li>
-                <li><a href="https://tideinthecity-shop.fourthwall.com/products/tide-in-the-city-wordmark-tee">Tide in the City Wordmark Tee — $28</a></li>
-                <li><a href="https://tideinthecity-shop.fourthwall.com/products/ride-safe-hoodie">Ride Safe Hoodie — $55</a></li>
-                <li><a href="https://tideinthecity-shop.fourthwall.com/products/badge-beanie">Badge Beanie — $25</a></li>
-              </ul>
-            </noscript>
-          </div>
+            <h2>TST R002 Badge Sticker</h2>
+            <p class="merch-price">$5.29</p>
+            <p class="merch-desc">The round TideInTheCity badge in black, white and orange. Slap it on your laptop, toolbox or water bottle.</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/tide-in-the-city-wordmark-tee" rel="noopener">
+              <picture>
+                <source srcset="images/merch-wordmark-tee.webp" type="image/webp">
+                <img src="images/merch-wordmark-tee.jpg" alt="Black tee with the brush Tide in the City wordmark across the chest" width="800" height="800">
+              </picture>
+            </a>
+            <h2>Tide in the City Wordmark Tee</h2>
+            <p class="merch-price">$28</p>
+            <p class="merch-desc">Soft, lightweight black tee with the brush Tide in the City wordmark across the chest. Made for long rides and late streams.</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/tide-in-the-city-wordmark-tee" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/ride-safe-hoodie" rel="noopener">
+              <picture>
+                <source srcset="images/merch-ride-safe-hoodie.webp" type="image/webp">
+                <img src="images/merch-ride-safe-hoodie.jpg" alt="Black Ride Safe Hoodie with the TideInTheCity badge on the chest" width="800" height="800">
+              </picture>
+            </a>
+            <h2>Ride Safe Hoodie</h2>
+            <p class="merch-price">$55</p>
+            <p class="merch-desc">Heavyweight black hoodie with the badge on the chest and a big wordmark plus #RIDESAFE on the back. For cold Portland nights and rideout meetups.</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/ride-safe-hoodie" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/badge-beanie" rel="noopener">
+              <picture>
+                <source srcset="images/merch-badge-beanie.webp" type="image/webp">
+                <img src="images/merch-badge-beanie.jpg" alt="Cuffed black Badge Beanie with the embroidered TideInTheCity badge" width="800" height="800">
+              </picture>
+            </a>
+            <h2>Badge Beanie</h2>
+            <p class="merch-price">$25</p>
+            <p class="merch-desc">Cuffed black beanie with the embroidered TideInTheCity badge. Fits under a hood, not under a helmet.</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/badge-beanie" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
         </div>
+        <p class="merch-store"><a class="btn btn-ghost" href="https://tideinthecity-shop.fourthwall.com" rel="noopener">Shop the full store <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
       </div>
     </section>
   </main>
@@ -140,8 +147,7 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261227e" defer></script>
-  <script src="js/motion.js?v=20261227e" defer></script>
-  <script src="js/merch.js?v=20261227e" defer></script>
+  <script src="js/main.js?v=20261227f" defer></script>
+  <script src="js/motion.js?v=20261227f" defer></script>
 </body>
 </html>
