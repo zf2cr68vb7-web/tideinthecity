@@ -22,7 +22,7 @@
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/kago/cover-4x5-810.webp" type="image/webp" media="(min-width: 700px)">
   <link rel="preload" as="image" href="assets/kago/cover-9x16-540.webp" type="image/webp" media="(max-width: 699px)">
-  <link rel="stylesheet" href="css/styles.css?v=20261227h">
+  <link rel="stylesheet" href="css/styles.css?v=20261228c">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="kago">
@@ -64,6 +64,12 @@
           <a class="btn btn-primary" href="#rideout">Join the Jan 16 rideout <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
           <a class="btn btn-ghost" href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer" data-kago-discord>Join Discord <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
         </div>
+        <figure class="kago-tide">
+          <picture>
+            <source type="image/webp" srcset="assets/img/tide-tst-talking-800.webp 800w, assets/img/tide-tst-talking-1600.webp 1600w" sizes="(min-width: 800px) 42vw, 92vw">
+            <img src="assets/img/tide-tst-talking.jpg" srcset="assets/img/tide-tst-talking.jpg" alt="Tide in riding gear beside his orange TST e-bike in the sunshine" width="1600" height="900" loading="lazy">
+          </picture>
+        </figure>
       </div>
       <figure class="kago-art kago-hero-art">
         <picture>
@@ -111,26 +117,59 @@
       </div>
     </section>
 
-    <section class="kago-mood wrap" aria-labelledby="mood-heading">
-      <h2 id="mood-heading" class="kago-block-title">From the rides</h2>
-      <p class="kago-mood-note">Ride photos from Tide's archive. These are not photos of the Kago or of the rideout stops.</p>
-      <div class="kago-mood-strip">
+    <section class="kago-crew wrap" id="ride-with-us" aria-labelledby="crew-heading">
+      <p class="eyebrow">The crew</p>
+      <h2 id="crew-heading" class="section-title">Ride with us</h2>
+      <p class="kago-crew-note">Past TideInTheCity rideouts: this is the crew you'll roll with.</p>
+      <div class="kago-crew-loops">
+        <figure class="kago-loop">
+          <div class="loop-frame">
+            <video class="group-loop" muted loop playsinline preload="none" poster="assets/img/loop-group-street-pack-poster.jpg" width="1080" height="1920" aria-label="Group of e-bike and e-moto riders riding together down a city street">
+              <source src="assets/video/loop-group-street-pack.mp4" type="video/mp4">
+            </video>
+            <button class="loop-toggle" type="button" aria-pressed="true">Play</button>
+          </div>
+          <picture class="group-loop-still">
+            <source srcset="assets/img/group-street-pack-800.webp 800w, assets/img/group-street-pack-1600.webp 1600w" sizes="(min-width: 800px) 44vw, 92vw" type="image/webp">
+            <img src="assets/img/group-street-pack.jpg" alt="Group of e-bike and e-moto riders spreading across a city street" width="1600" height="2844" loading="lazy">
+          </picture>
+        </figure>
+        <figure class="kago-loop">
+          <div class="loop-frame">
+            <video class="group-loop" muted loop playsinline preload="none" poster="assets/img/loop-group-red-bridge-poster.jpg" width="1080" height="1920" aria-label="Group of riders crossing a red steel truss bridge together">
+              <source src="assets/video/loop-group-red-bridge.mp4" type="video/mp4">
+            </video>
+            <button class="loop-toggle" type="button" aria-pressed="true">Play</button>
+          </div>
+          <picture class="group-loop-still">
+            <source srcset="assets/img/group-red-bridge-800.webp 800w, assets/img/group-red-bridge-1600.webp 1600w" sizes="(min-width: 800px) 44vw, 92vw" type="image/webp">
+            <img src="assets/img/group-red-bridge.jpg" alt="Group of riders crossing a red steel truss bridge" width="1600" height="2844" loading="lazy">
+          </picture>
+        </figure>
+      </div>
+      <div class="kago-crew-stills">
         <figure>
           <picture>
-            <source type="image/webp" srcset="assets/img/photo-orange-ebike-field-sunset-800.webp">
-            <img src="assets/img/photo-orange-ebike-field-sunset.jpg" alt="Orange e-bike parked on a path beside a field at sunset" width="800" height="1067" loading="lazy">
+            <source type="image/webp" srcset="assets/img/group-field-meetup-800.webp 800w, assets/img/group-field-meetup-1600.webp 1600w" sizes="(min-width: 800px) 30vw, 92vw">
+            <img src="assets/img/group-field-meetup.jpg" alt="Riders gathered together with their bikes in a grassy field" width="1600" height="1564" loading="lazy">
           </picture>
         </figure>
         <figure>
           <picture>
-            <source type="image/webp" srcset="assets/img/photo-waterfront-sunset-800.webp">
-            <img src="assets/img/photo-waterfront-sunset.jpg" alt="E-moto parked by a waterfront railing at sunset, with the Portland skyline behind it" width="800" height="1067" loading="lazy">
+            <source type="image/webp" srcset="assets/img/group-meetup-lineup-800.webp 800w, assets/img/group-meetup-lineup-1600.webp 1600w" sizes="(min-width: 800px) 30vw, 92vw">
+            <img src="assets/img/group-meetup-lineup.jpg" alt="Large group of helmeted riders gathered with their bikes at a rideout stop" width="1600" height="2844" loading="lazy">
           </picture>
         </figure>
         <figure>
           <picture>
-            <source type="image/webp" srcset="assets/img/photo-orange-ebike-downtown-night-800.webp">
-            <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="800" height="1067" loading="lazy">
+            <source type="image/webp" srcset="assets/img/group-intersection-pack-800.webp 800w, assets/img/group-intersection-pack-1600.webp 1600w" sizes="(min-width: 800px) 30vw, 92vw">
+            <img src="assets/img/group-intersection-pack.jpg" alt="Large pack of riders riding together toward a city intersection" width="1600" height="2844" loading="lazy">
+          </picture>
+        </figure>
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="assets/img/group-downtown-crossing-800.webp 800w, assets/img/group-downtown-crossing-1600.webp 1600w" sizes="(min-width: 800px) 30vw, 92vw">
+            <img src="assets/img/group-downtown-crossing.jpg" alt="Large group of riders moving together through a downtown street" width="1600" height="2844" loading="lazy">
           </picture>
         </figure>
       </div>
@@ -153,12 +192,15 @@
       <div class="kago-glance-layout">
       <figure class="kago-art kago-flyer">
         <picture>
-          <source media="(max-width: 699px)" type="image/webp" srcset="assets/kago/flyer-9x16-540.webp 540w, assets/kago/flyer-9x16-810.webp 810w, assets/kago/flyer-9x16-1080.webp 1080w" sizes="92vw">
-          <source media="(max-width: 699px)" srcset="assets/kago/flyer-9x16-540.jpg 540w, assets/kago/flyer-9x16-810.jpg 810w, assets/kago/flyer-9x16-1080.jpg 1080w" sizes="92vw">
+          <source media="(max-width: 699px)" type="image/webp" srcset="assets/kago/story-540.webp 540w, assets/kago/story-810.webp 810w, assets/kago/story-1080.webp 1080w" sizes="92vw">
+          <source media="(max-width: 699px)" srcset="assets/kago/story-540.jpg 540w, assets/kago/story-810.jpg 810w, assets/kago/story-1080.jpg 1080w" sizes="92vw">
           <source type="image/webp" srcset="assets/kago/flyer-4x5-540.webp 540w, assets/kago/flyer-4x5-810.webp 810w, assets/kago/flyer-4x5-1080.webp 1080w" sizes="(min-width: 900px) 36vw, 92vw">
           <img src="assets/kago/flyer-4x5-810.jpg" srcset="assets/kago/flyer-4x5-540.jpg 540w, assets/kago/flyer-4x5-810.jpg 810w, assets/kago/flyer-4x5-1080.jpg 1080w" sizes="(min-width: 900px) 36vw, 92vw" alt="Rideout flyer for the Jasion Kago first rideout on Saturday, January 16, 2027, meeting at Bethany Lake Park at 12:30 PM PT." width="1080" height="1350" loading="lazy">
         </picture>
-        <figcaption><a href="assets/kago/flyer-4x5-1080.jpg" download="jasion-kago-rideout-flyer.jpg">Save the flyer</a></figcaption>
+        <figcaption>
+          <a href="assets/kago/flyer-4x5-1080.jpg" download="jasion-kago-rideout-flyer.jpg">Save the flyer</a>
+          <a href="assets/kago/story-1080.jpg" download="jasion-kago-rideout-story.jpg">Save for your story</a>
+        </figcaption>
       </figure>
       <dl class="kago-glance">
         <div><dt>Date</dt><dd data-kago-date>Saturday, January 16, 2027</dd></div>
@@ -340,6 +382,7 @@
 
   <script src="js/main.js?v=20261227e" defer></script>
   <script src="js/motion.js?v=20261227e" defer></script>
+  <script src="js/rideout-loops.js?v=20261228a" defer></script>
   <script src="js/kago-rideout.js?v=20261227h" defer></script>
 </body>
 </html>
