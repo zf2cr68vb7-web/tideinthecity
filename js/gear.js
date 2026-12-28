@@ -1,17 +1,64 @@
-/* Gear page tabs and TIDE discount copy button. */
+/* Gear page tabs, photo swap, and TIDE discount copy button. */
 (function () {
   "use strict";
-  var tabs = document.querySelectorAll(".gear-tab");
-  tabs.forEach(function (tab) {
-    tab.addEventListener("click", function () {
-      tabs.forEach(function (t) {
-        var on = t === tab;
-        t.setAttribute("aria-selected", on ? "true" : "false");
-        var panel = document.getElementById(t.getAttribute("aria-controls"));
-        if (panel) panel.hidden = !on;
-      });
+
+  var tablist = document.querySelector(".gear-tabs");
+  var tabs = tablist ? Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]')) : [];
+  var eyebrow = document.getElementById("gear-eyebrow");
+  var title = document.getElementById("gear-heading");
+  var photos = document.querySelectorAll("[data-gear-photo]");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  var meta = {
+    bike: { eyebrow: "TST R002", title: "The ride" },
+    lights: { eyebrow: "UNTRXR", title: "Night visibility" },
+    parts: { eyebrow: "Maintebike", title: "Parts & maintenance" }
+  };
+
+  function activate(tab, focus) {
+    if (!tab) return;
+    var key = tab.getAttribute("data-gear");
+    tabs.forEach(function (item) {
+      var on = item === tab;
+      item.setAttribute("aria-selected", on ? "true" : "false");
+      item.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(item.getAttribute("aria-controls"));
+      if (!panel) return;
+      panel.hidden = !on;
+      panel.classList.toggle("is-active", on);
     });
-  });
+    Array.prototype.forEach.call(photos, function (photo) {
+      var on = photo.getAttribute("data-gear-photo") === key;
+      photo.classList.toggle("is-active", on);
+      photo.setAttribute("aria-hidden", on ? "false" : "true");
+    });
+    if (meta[key]) {
+      if (eyebrow) eyebrow.textContent = meta[key].eyebrow;
+      if (title) title.textContent = meta[key].title;
+    }
+    if (tab.scrollIntoView) tab.scrollIntoView({ inline: "nearest", block: "nearest" });
+    if (focus) tab.focus();
+  }
+
+  if (tablist && tabs.length) {
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () { activate(tab, false); });
+    });
+    tablist.addEventListener("keydown", function (e) {
+      var index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      var next = index;
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") next = (index + 1) % tabs.length;
+      else if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = (index - 1 + tabs.length) % tabs.length;
+      else if (e.key === "Home") next = 0;
+      else if (e.key === "End") next = tabs.length - 1;
+      else return;
+      e.preventDefault();
+      activate(tabs[next], true);
+    });
+    if (reduce && reduce.matches) {
+      document.documentElement.classList.add("gear-reduce");
+    }
+  }
 
   var copyBtn = document.querySelector("[data-copy]");
   var status = document.getElementById("copy-status");
