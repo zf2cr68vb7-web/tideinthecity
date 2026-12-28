@@ -11,7 +11,7 @@
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/img/tide-lakeside-emoto-800.webp" type="image/webp" media="(max-width: 899px)">
   <link rel="preload" as="image" href="assets/img/tide-lakeside-emoto-1600.webp" type="image/webp" media="(min-width: 900px)">
-  <link rel="stylesheet" href="css/styles.css?v=20261228a">
+  <link rel="stylesheet" href="css/styles.css?v=20261228b">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="gear">
@@ -50,36 +50,48 @@
     </section>
 
     <section class="wrap gear-showcase" aria-labelledby="gear-heading">
-      <div class="gear-photo-stage">
-        <picture>
+      <div class="gear-photo-stage" id="gear-photo-stage">
+        <picture class="gear-photo is-active" data-gear-photo="bike">
           <source srcset="assets/img/tide-lakeside-emoto-800.webp 800w, assets/img/tide-lakeside-emoto-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
           <img src="assets/img/tide-lakeside-emoto.jpg" alt="Tide wearing a helmet and standing beside his bike on a lakeside boardwalk" width="1600" height="2844" fetchpriority="high">
         </picture>
+        <picture class="gear-photo" data-gear-photo="lights" aria-hidden="true">
+          <source srcset="assets/img/photo-waterfront-sunset-800.webp 800w, assets/img/photo-waterfront-sunset.webp 1200w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
+          <img src="assets/img/photo-waterfront-sunset.jpg" alt="Black e-moto parked by the waterfront railing at sunset, with the Portland skyline behind it" width="1200" height="1600" loading="lazy">
+        </picture>
+        <picture class="gear-photo" data-gear-photo="parts" aria-hidden="true">
+          <source srcset="assets/img/bike-tst-rocks-800.webp 800w, assets/img/bike-tst-rocks-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
+          <img src="assets/img/bike-tst-rocks.jpg" alt="Orange TST e-bike parked on rocks, showing the wheels, brakes, and frame" width="1600" height="900" loading="lazy">
+        </picture>
       </div>
-      <div>
-        <p class="eyebrow">TST R002</p>
+      <div class="gear-copy">
+        <p class="eyebrow" id="gear-eyebrow">TST R002</p>
         <h2 id="gear-heading" class="gear-display">The ride</h2>
         <div class="gear-tabs" role="tablist" aria-label="Gear categories">
-          <button class="gear-tab" type="button" role="tab" id="tab-bike" aria-controls="panel-bike" aria-selected="true">The bike</button>
-          <button class="gear-tab" type="button" role="tab" id="tab-lights" aria-controls="panel-lights" aria-selected="false">Night visibility</button>
-          <button class="gear-tab" type="button" role="tab" id="tab-parts" aria-controls="panel-parts" aria-selected="false">Parts &amp; maintenance</button>
+          <button class="gear-tab" type="button" role="tab" id="tab-bike" data-gear="bike" aria-controls="panel-bike" aria-selected="true" tabindex="0">The bike</button>
+          <button class="gear-tab" type="button" role="tab" id="tab-lights" data-gear="lights" aria-controls="panel-lights" aria-selected="false" tabindex="-1">Night visibility</button>
+          <button class="gear-tab" type="button" role="tab" id="tab-parts" data-gear="parts" aria-controls="panel-parts" aria-selected="false" tabindex="-1">Parts &amp; maintenance</button>
         </div>
-        <div class="gear-panel" id="panel-bike" role="tabpanel" aria-labelledby="tab-bike">
+        <div class="gear-panel is-active" id="panel-bike" role="tabpanel" aria-labelledby="tab-bike" tabindex="0">
           <p>Tide rides a TST R002, the moped-style e-bike he takes out around Portland.</p>
-          <div class="gear-code-row">
+          <div class="gear-cta-row">
             <p class="gear-code" id="tide-code">TIDE = $100 off</p>
             <button class="copy-btn" type="button" data-copy="TIDE">Copy code</button>
+            <a class="btn btn-primary" href="https://tstebike.com/ipejjzgq" rel="sponsored noopener">Shop TST <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
             <span class="visually-hidden" id="copy-status" role="status" aria-live="polite"></span>
           </div>
-          <a class="btn btn-primary" href="https://tstebike.com/ipejjzgq" rel="sponsored noopener">Shop TST <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
         </div>
-        <div class="gear-panel" id="panel-lights" role="tabpanel" aria-labelledby="tab-lights" hidden>
+        <div class="gear-panel" id="panel-lights" role="tabpanel" aria-labelledby="tab-lights" tabindex="0" hidden>
           <p>LED bike lights and turn signals so you stay visible on night rides.</p>
-          <p><a class="btn btn-primary" href="https://untrxr.com/?ref=tide" rel="sponsored noopener">Shop UNTRXR <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
+          <div class="gear-cta-row">
+            <a class="btn btn-primary" href="https://untrxr.com/?ref=tide" rel="sponsored noopener">Shop UNTRXR <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
         </div>
-        <div class="gear-panel" id="panel-parts" role="tabpanel" aria-labelledby="tab-parts" hidden>
+        <div class="gear-panel" id="panel-parts" role="tabpanel" aria-labelledby="tab-parts" tabindex="0" hidden>
           <p>E-bike parts, brakes, and kits for keeping a ride on the road.</p>
-          <p><a class="btn btn-primary" href="https://maintebike.com/?ref=tide" rel="sponsored noopener">Shop Maintebike <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
+          <div class="gear-cta-row">
+            <a class="btn btn-primary" href="https://maintebike.com/?ref=tide" rel="sponsored noopener">Shop Maintebike <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -110,21 +122,57 @@
       </div>
     </section>
 
-    <section class="wrap" aria-labelledby="gear-merch-heading" style="padding-bottom:48px">
-      <h2 id="gear-merch-heading" class="section-title">Official merch</h2>
-      <article class="gear-merch-row">
-        <a href="merch.html">
-          <picture>
-            <source srcset="images/merch-ride-safe-hoodie.webp" type="image/webp">
-            <img src="images/merch-ride-safe-hoodie.jpg" alt="Black Ride Safe Hoodie with the TideInTheCity badge on the chest" width="800" height="800">
-          </picture>
-        </a>
-        <div>
-          <h3 class="chapter-name">Tide in the City Merch</h3>
-          <p>Tees, hoodies, stickers, and beanies printed to order for the rides.</p>
-          <a class="btn btn-primary" href="merch.html">Shop merch <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+    <section class="gear-merch" aria-labelledby="gear-merch-heading">
+      <div class="wrap">
+        <h2 id="gear-merch-heading" class="section-title">Official merch</h2>
+        <div class="merch-grid">
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker" rel="noopener">
+              <picture>
+                <source srcset="images/merch-badge-sticker.webp" type="image/webp">
+                <img src="images/merch-badge-sticker.jpg" alt="Round TideInTheCity badge sticker in black, white and orange with an orange e-bike" width="800" height="800" loading="lazy">
+              </picture>
+            </a>
+            <h3>TST R002 Badge Sticker</h3>
+            <p class="merch-price">$5.29</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/tst-r002-badge-sticker" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/tide-in-the-city-wordmark-tee" rel="noopener">
+              <picture>
+                <source srcset="images/merch-wordmark-tee.webp" type="image/webp">
+                <img src="images/merch-wordmark-tee.jpg" alt="Black tee with the brush Tide in the City wordmark across the chest" width="800" height="800" loading="lazy">
+              </picture>
+            </a>
+            <h3>Wordmark Tee</h3>
+            <p class="merch-price">$28</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/tide-in-the-city-wordmark-tee" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/ride-safe-hoodie" rel="noopener">
+              <picture>
+                <source srcset="images/merch-ride-safe-hoodie.webp" type="image/webp">
+                <img src="images/merch-ride-safe-hoodie.jpg" alt="Black Ride Safe Hoodie with the TideInTheCity badge on the chest" width="800" height="800" loading="lazy">
+              </picture>
+            </a>
+            <h3>Ride Safe Hoodie</h3>
+            <p class="merch-price">$55</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/ride-safe-hoodie" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
+          <article class="merch-card">
+            <a class="merch-card-media" href="https://tideinthecity-shop.fourthwall.com/products/badge-beanie" rel="noopener">
+              <picture>
+                <source srcset="images/merch-badge-beanie.webp" type="image/webp">
+                <img src="images/merch-badge-beanie.jpg" alt="Cuffed black Badge Beanie with the embroidered TideInTheCity badge" width="800" height="800" loading="lazy">
+              </picture>
+            </a>
+            <h3>Badge Beanie</h3>
+            <p class="merch-price">$25</p>
+            <a class="btn btn-primary" href="https://tideinthecity-shop.fourthwall.com/products/badge-beanie" rel="noopener">Buy <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </article>
         </div>
-      </article>
+        <p class="gear-merch-shop"><a class="btn btn-primary" href="merch.html">Shop merch <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
+      </div>
     </section>
   </main>
 
@@ -170,8 +218,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261227f" defer></script>
+  <script src="js/main.js?v=20261228b" defer></script>
   <script src="js/motion.js?v=20261227f" defer></script>
-  <script src="js/gear.js?v=20261227f" defer></script>
+  <script src="js/gear.js?v=20261228b" defer></script>
 </body>
 </html>
