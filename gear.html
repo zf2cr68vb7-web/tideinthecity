@@ -9,7 +9,9 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=20261227f">
+  <link rel="preload" as="image" href="assets/img/tide-lakeside-emoto-800.webp" type="image/webp" media="(max-width: 899px)">
+  <link rel="preload" as="image" href="assets/img/tide-lakeside-emoto-1600.webp" type="image/webp" media="(min-width: 900px)">
+  <link rel="stylesheet" href="css/styles.css?v=20261228a">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="gear">
@@ -50,8 +52,8 @@
     <section class="wrap gear-showcase" aria-labelledby="gear-heading">
       <div class="gear-photo-stage">
         <picture>
-          <source srcset="assets/img/photo-orange-ebike-downtown-night-800.webp 800w, assets/img/photo-orange-ebike-downtown-night.webp 1200w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
-          <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="1200" height="1600">
+          <source srcset="assets/img/tide-lakeside-emoto-800.webp 800w, assets/img/tide-lakeside-emoto-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
+          <img src="assets/img/tide-lakeside-emoto.jpg" alt="Tide wearing a helmet and standing beside his bike on a lakeside boardwalk" width="1600" height="2844" fetchpriority="high">
         </picture>
       </div>
       <div>
@@ -79,6 +81,32 @@
           <p>E-bike parts, brakes, and kits for keeping a ride on the road.</p>
           <p><a class="btn btn-primary" href="https://maintebike.com/?ref=tide" rel="sponsored noopener">Shop Maintebike <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a></p>
         </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="gear-bikes-heading">
+      <h2 id="gear-bikes-heading" class="section-title">Bikes from the rides</h2>
+      <div class="gear-strip">
+        <picture>
+          <source srcset="assets/img/bike-tst-sunny-path-800.webp 800w, assets/img/bike-tst-sunny-path-1600.webp 1600w" sizes="(max-width: 859px) 46vw, 23vw" type="image/webp">
+          <img src="assets/img/bike-tst-sunny-path.jpg" alt="Orange TST e-bike parked on a sunny paved path" width="1600" height="900" loading="lazy">
+        </picture>
+        <picture>
+          <source srcset="assets/img/bike-tst-rocks-800.webp 800w, assets/img/bike-tst-rocks-1600.webp 1600w" sizes="(max-width: 859px) 46vw, 23vw" type="image/webp">
+          <img src="assets/img/bike-tst-rocks.jpg" alt="Orange TST e-bike parked on rocks beside dry grass" width="1600" height="900" loading="lazy">
+        </picture>
+        <picture>
+          <source srcset="assets/img/bike-icloud-emoto-fence-800.webp 800w, assets/img/bike-icloud-emoto-fence-1600.webp 1600w" sizes="(max-width: 859px) 46vw, 23vw" type="image/webp">
+          <img src="assets/img/bike-icloud-emoto-fence.jpg" alt="Black electric dirt bike parked outdoors in front of a wooden fence" width="1600" height="2844" loading="lazy">
+        </picture>
+        <picture>
+          <source srcset="assets/img/bike-emoto-riding-800.webp 800w, assets/img/bike-emoto-riding-1600.webp 1600w" sizes="(max-width: 859px) 46vw, 23vw" type="image/webp">
+          <img src="assets/img/bike-emoto-riding.jpg" alt="Black e-moto being ridden along a wide sidewalk" width="1600" height="2844" loading="lazy">
+        </picture>
+        <picture>
+          <source srcset="assets/img/bike-icloud-emoto-showroom-800.webp 800w, assets/img/bike-icloud-emoto-showroom-1600.webp 1600w" sizes="(max-width: 859px) 46vw, 23vw" type="image/webp">
+          <img src="assets/img/bike-icloud-emoto-showroom.jpg" alt="Black electric dirt bike parked indoors in a brightly lit showroom" width="1600" height="2844" loading="lazy">
+        </picture>
       </div>
     </section>
 
