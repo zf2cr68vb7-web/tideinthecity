@@ -9,9 +9,9 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/img/photo-tide-standing-orange-ebike-bridge-800.webp" type="image/webp" media="(max-width: 899px)">
-  <link rel="preload" as="image" href="assets/img/photo-tide-standing-orange-ebike-bridge.webp" type="image/webp" media="(min-width: 900px)">
-  <link rel="stylesheet" href="css/styles.css?v=20261227g">
+  <link rel="preload" as="image" href="assets/img/tide-lakeside-emoto-800.webp" type="image/webp" media="(max-width: 899px)">
+  <link rel="preload" as="image" href="assets/img/tide-lakeside-emoto-1600.webp" type="image/webp" media="(min-width: 900px)">
+  <link rel="stylesheet" href="css/styles.css?v=20261228a">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){var d=document.documentElement;d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
 </head>
 <body data-page="home">
@@ -61,8 +61,8 @@
         <div class="hero-media">
           <div class="hero-frame">
             <picture>
-              <source srcset="assets/img/photo-tide-standing-orange-ebike-bridge-800.webp 800w, assets/img/photo-tide-standing-orange-ebike-bridge.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" type="image/webp">
-              <img src="assets/img/photo-tide-standing-orange-ebike-bridge.jpg" alt="Tide standing next to his orange e-bike on a bridge under a cloudy sky" width="1200" height="1600" fetchpriority="high">
+              <source srcset="assets/img/tide-lakeside-emoto-800.webp 800w, assets/img/tide-lakeside-emoto-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 46vw" type="image/webp">
+              <img src="assets/img/tide-lakeside-emoto.jpg" alt="Tide wearing a helmet and standing beside his bike on a lakeside boardwalk" width="1600" height="2844" fetchpriority="high">
             </picture>
             <div class="hero-wipe" aria-hidden="true"></div>
           </div>
@@ -93,25 +93,42 @@
       </div>
     </section>
 
+    <section class="about-home" aria-labelledby="about-heading">
+      <div class="wrap about-split">
+        <picture>
+          <source srcset="assets/img/tide-tst-talking-800.webp 800w, assets/img/tide-tst-talking-1600.webp 1600w" sizes="(max-width: 859px) 92vw, 52vw" type="image/webp">
+          <img src="assets/img/tide-tst-talking.jpg" alt="Tide in riding gear beside his orange TST e-bike in the sunshine" width="1600" height="900" loading="lazy">
+        </picture>
+        <div>
+          <p class="eyebrow">About Tide</p>
+          <h2 id="about-heading" class="section-title">Rides first, then the rest of the city</h2>
+          <p>Tide films the bikes he actually rides around Portland, then brings the crew out for group rideouts. Helmets on, lights on, all PEVs welcome.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="chapters" aria-labelledby="chapters-heading">
       <div class="wrap">
         <p class="eyebrow">02 / Variety</p>
         <h2 id="chapters-heading" class="section-title" data-reveal="mask">On the road, on stream, around town</h2>
         <div class="chapter-board">
-          <a class="chapter" href="rideouts.html" data-reveal>
-            <video class="group-loop" autoplay muted loop playsinline preload="metadata" poster="assets/img/group-meetup-loop-poster.jpg" width="720" height="1280" aria-hidden="true">
-              <source src="assets/video/group-meetup-loop.mp4" type="video/mp4">
-            </video>
+          <div class="chapter" data-reveal>
+            <div class="loop-frame">
+              <video class="group-loop" muted loop playsinline preload="none" poster="assets/img/loop-group-red-bridge-poster.jpg" width="1080" height="1920" aria-label="Group of riders crossing a red steel truss bridge together">
+                <source src="assets/video/loop-group-red-bridge.mp4" type="video/mp4">
+              </video>
+              <button class="loop-toggle" type="button" aria-pressed="true">Play</button>
+            </div>
             <picture class="group-loop-still">
-              <source srcset="assets/img/photo-group-meetup-crowd-800.webp 800w, assets/img/photo-group-meetup-crowd-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 33vw" type="image/webp">
-              <img src="assets/img/photo-group-meetup-crowd.jpg" alt="Riders gathered with e-bikes and e-motos on a dry field before a Portland rideout" width="1080" height="1920" loading="lazy">
+              <source srcset="assets/img/group-red-bridge-800.webp 800w, assets/img/group-red-bridge-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 33vw" type="image/webp">
+              <img src="assets/img/group-red-bridge.jpg" alt="Group of riders crossing a red steel truss bridge" width="1600" height="2844" loading="lazy">
             </picture>
-            <span class="chapter-copy">
+            <a class="chapter-copy" href="rideouts.html">
               <span class="chapter-kicker">01 / On the road</span>
               <span class="chapter-name">Rides</span>
               <span class="chapter-desc">Group rideouts through Portland. E-bikes, e-motos, and every PEV that wants to roll with the crew.</span>
-            </span>
-          </a>
+            </a>
+          </div>
           <a class="chapter" href="videos.html" data-reveal>
             <img src="https://i.ytimg.com/vi/Ms85jWszpig/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
             <span class="chapter-copy">
@@ -131,6 +148,41 @@
               <span class="chapter-desc">Sunsets, city lights, food stops, and the people who make the rides worth it.</span>
             </span>
           </a>
+        </div>
+
+        <div class="home-group">
+          <p class="eyebrow">Rideout crew</p>
+          <h3 class="section-title">People who pull up together</h3>
+          <div class="group-strip">
+            <figure>
+              <picture>
+                <source srcset="assets/img/group-meetup-lineup-800.webp 800w, assets/img/group-meetup-lineup-1600.webp 1600w" sizes="(max-width: 699px) 72vw, (max-width: 1099px) 30vw, 23vw" type="image/webp">
+                <img src="assets/img/group-meetup-lineup.jpg" alt="Large group of helmeted riders gathered with their bikes at a rideout stop" width="1600" height="2844" loading="lazy">
+              </picture>
+              <figcaption>Meetup stop</figcaption>
+            </figure>
+            <figure>
+              <picture>
+                <source srcset="assets/img/group-intersection-pack-800.webp 800w, assets/img/group-intersection-pack-1600.webp 1600w" sizes="(max-width: 699px) 72vw, (max-width: 1099px) 30vw, 23vw" type="image/webp">
+                <img src="assets/img/group-intersection-pack.jpg" alt="Large pack of riders riding together toward a city intersection" width="1600" height="2844" loading="lazy">
+              </picture>
+              <figcaption>Pack at the light</figcaption>
+            </figure>
+            <figure>
+              <picture>
+                <source srcset="assets/img/group-street-pack-800.webp 800w, assets/img/group-street-pack-1600.webp 1600w" sizes="(max-width: 699px) 72vw, (max-width: 1099px) 30vw, 23vw" type="image/webp">
+                <img src="assets/img/group-street-pack.jpg" alt="Group of e-bike and e-moto riders spreading across a city street" width="1600" height="2844" loading="lazy">
+              </picture>
+              <figcaption>Street pack</figcaption>
+            </figure>
+            <figure>
+              <picture>
+                <source srcset="assets/img/group-downtown-crossing-800.webp 800w, assets/img/group-downtown-crossing-1600.webp 1600w" sizes="(max-width: 699px) 72vw, (max-width: 1099px) 30vw, 23vw" type="image/webp">
+                <img src="assets/img/group-downtown-crossing.jpg" alt="Large group of riders moving together through a downtown street" width="1600" height="2844" loading="lazy">
+              </picture>
+              <figcaption>Downtown roll</figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="home-videos">
@@ -197,8 +249,8 @@
     <section class="gear-home" aria-labelledby="gear-home-heading">
       <div class="wrap gear-split">
         <picture>
-          <source srcset="assets/img/photo-orange-ebike-downtown-night-800.webp" type="image/webp">
-          <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange TST-style fat-tire e-bike on a downtown sidewalk at night" width="800" height="1067" loading="lazy" data-reveal="wipe">
+          <source srcset="assets/img/bike-tst-sunny-path-800.webp 800w, assets/img/bike-tst-sunny-path-1600.webp 1600w" sizes="(max-width: 859px) 92vw, 46vw" type="image/webp">
+          <img src="assets/img/bike-tst-sunny-path.jpg" alt="Orange TST e-bike parked on a sunny paved path" width="1600" height="900" loading="lazy" data-reveal="wipe">
         </picture>
         <div class="gear-home-copy">
           <p class="eyebrow">04 / The bike</p>
@@ -308,6 +360,6 @@
   <script src="js/main.js?v=20261227f" defer></script>
   <script src="js/motion.js?v=20261227f" defer></script>
   <script src="js/videos.js?v=20261227f" defer></script>
-  <script src="js/rideout-loops.js?v=20261227g" defer></script>
+  <script src="js/rideout-loops.js?v=20261228a" defer></script>
 </body>
 </html>
