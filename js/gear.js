@@ -8,10 +8,11 @@
   var title = document.getElementById("gear-heading");
   var photos = document.querySelectorAll("[data-gear-photo]");
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  var credit = document.getElementById("gear-photo-credit");
   var meta = {
-    bike: { eyebrow: "TST R002", title: "The ride" },
-    lights: { eyebrow: "UNTRXR", title: "Night visibility" },
-    parts: { eyebrow: "Maintebike", title: "Parts & maintenance" }
+    bike: { eyebrow: "TST R002", title: "The ride", credit: "" },
+    lights: { eyebrow: "UNTRXR", title: "Night visibility", credit: "Photo: Erik Mclean / Pexels" },
+    parts: { eyebrow: "Maintebike", title: "Parts & maintenance", credit: "Photo: Thomas K / Pexels" }
   };
 
   function activate(tab, focus) {
@@ -34,6 +35,7 @@
     if (meta[key]) {
       if (eyebrow) eyebrow.textContent = meta[key].eyebrow;
       if (title) title.textContent = meta[key].title;
+      if (credit) credit.textContent = meta[key].credit;
     }
     if (tab.scrollIntoView) tab.scrollIntoView({ inline: "nearest", block: "nearest" });
     if (focus) tab.focus();
