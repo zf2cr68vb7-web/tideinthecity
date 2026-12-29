@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-29T19:21:45Z",
+  "updated": "2026-12-29T21:58:56Z",
   "videos": [
+    {
+      "id": "trv__O5aUgw",
+      "title": "PC vs. PS5: I Only Bought a PS5 for GTA 6 #shorts",
+      "published": "2026-12-29T20:00:13+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/trv__O5aUgw"
+    },
     {
       "id": "zuIvn4A2dOE",
       "title": "Otomi Ceramics Café on SE Belmont: Coffee, Matcha, and Pottery in One Spot #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-25T06:41:31+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/Q2-M3V9R0ug"
-    },
-    {
-      "id": "RGRJM6r2oEs",
-      "title": "Christmas Eve Lights: Ride the Beaverton Winter Lights With Me 🎄✨",
-      "published": "2026-12-25T02:30:07+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/RGRJM6r2oEs"
     },
     {
       "id": "3IfcPjfekqA",
