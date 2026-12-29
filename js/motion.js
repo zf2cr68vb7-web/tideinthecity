@@ -65,8 +65,8 @@
   }
 
   prepareAll(document.querySelectorAll("[data-reveal]"));
-  prepareAll(document.querySelectorAll(".chapter, .route-step, .rep-card, .merch-card, .social-list > li, .partner-row, .rideout-poster, .gear-showcase, .contact-form, .video-featured"), { step: 70 });
-  prepareAll(document.querySelectorAll(".section-title, .statement-title"));
+  prepareAll(document.querySelectorAll(".chapter, .route-step, .rep-card, .merch-card, .social-list > li, .partner-row, .rideout-poster, .gear-showcase, .contact-form, .video-featured, .about-hero, .about-copy, .about-faq details, .page-banner, .group-hero, .gear-strip picture"), { step: 70 });
+  prepareAll(document.querySelectorAll(".section-title, .statement-title, .page-title"));
 
   function scanDynamic(container, selector, opts) {
     if (!container) return;

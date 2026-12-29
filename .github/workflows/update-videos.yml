@@ -10,6 +10,8 @@ on:
     paths:
       - scripts/update_videos.py
       - .github/workflows/update-videos.yml
+      - videos.html
+      - index.html
 
 permissions:
   contents: write
@@ -27,12 +29,12 @@ jobs:
         run: python3 scripts/update_videos.py
       - name: Commit if the list changed
         run: |
-          if git diff --quiet -- data/videos.json; then
+          if git diff --quiet -- data/videos.json videos.html index.html; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/videos.json
+          git add data/videos.json videos.html index.html
           git commit -m "Update Recent Videos from YouTube"
           git push

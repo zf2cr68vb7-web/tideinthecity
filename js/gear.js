@@ -15,7 +15,7 @@
     parts: { eyebrow: "Maintebike", title: "Parts & maintenance", credit: "Photo: Thomas K / Pexels" }
   };
 
-  function activate(tab, focus) {
+  function activate(tab, focus, scrollTab) {
     if (!tab) return;
     var key = tab.getAttribute("data-gear");
     tabs.forEach(function (item) {
@@ -37,7 +37,7 @@
       if (title) title.textContent = meta[key].title;
       if (credit) credit.textContent = meta[key].credit;
     }
-    if (tab.scrollIntoView) tab.scrollIntoView({ inline: "nearest", block: "nearest" });
+    if (scrollTab !== false && tab.scrollIntoView) tab.scrollIntoView({ inline: "nearest", block: "nearest" });
     if (focus) tab.focus();
   }
 
@@ -60,6 +60,8 @@
     if (reduce && reduce.matches) {
       document.documentElement.classList.add("gear-reduce");
     }
+    var selected = tabs.filter(function (tab) { return tab.getAttribute("aria-selected") === "true"; })[0] || tabs[0];
+    activate(selected, false, false);
   }
 
   var copyBtn = document.querySelector("[data-copy]");

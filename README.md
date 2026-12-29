@@ -26,11 +26,11 @@ Save the file and the poster updates on the next page load. Delete any field you
 
 ## Videos
 
-`data/videos.json` is refreshed automatically by `.github/workflows/update-videos.yml`. Do not edit that file by hand.
+`data/videos.json` is refreshed automatically by `.github/workflows/update-videos.yml`. That same job also writes the crawlable video titles and links into `videos.html` and the homepage. Do not edit those lists by hand.
 
 ## Cache
 
-CSS and JS links use `?v=20261227f`, `?v=20261227g`, `?v=20261228a`, `?v=20261228b`, `?v=20261228c`, or `?v=20261228d`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
+CSS and JS links use `?v=20261229a`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
 
 ## Rideout gallery
 
