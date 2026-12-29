@@ -140,7 +140,7 @@ def video_json_ld(videos):
         "name": "Recent TideInTheCity videos",
         "itemListElement": items,
     }
-    return json.dumps(payload, ensure_ascii=False, indent=2)
+    return json.dumps(payload, ensure_ascii=False, indent=2).replace("<", "\\u003c")
 
 
 def replace_marked(html, start, end, inner):
