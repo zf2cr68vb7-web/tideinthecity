@@ -70,7 +70,7 @@
 
   prepareAll(document.querySelectorAll("[data-reveal]"));
   prepareAll(document.querySelectorAll(".chapter, .route-step, .rep-card, .merch-card, .social-list > li, .partner-row, .rideout-poster, .gear-showcase, .contact-form, .video-featured, .about-faq details"), { step: 70 });
-  prepareAll(document.querySelectorAll(".page-banner, .group-hero, .about-hero, .about-copy, .gear-strip picture, .gear-split picture"), { kind: "clip", step: 70 });
+  prepareAll(document.querySelectorAll(".page-banner picture, .group-hero-media, .about-hero picture, .about-copy picture, .gear-strip picture, .gear-split picture"), { kind: "clip", step: 70 });
   prepareAll(document.querySelectorAll(".section-title, .statement-title, .page-title"), { kind: "mask" });
 
   function scanDynamic(container, selector, opts) {
