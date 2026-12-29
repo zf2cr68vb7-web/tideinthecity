@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-29T10:14:22Z",
+  "updated": "2026-12-29T16:10:00Z",
   "videos": [
+    {
+      "id": "Ms85jWszpig",
+      "title": "New Stream Schedule Starts NOW | GTA 6 Chaos + Chat Picks the Challenge",
+      "published": "2026-12-29T14:37:36+00:00",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Ms85jWszpig"
+    },
     {
       "id": "26ETagrpTro",
       "title": "Bikes Parked at the Portland Waterfront #shorts",
@@ -72,13 +79,6 @@
       "published": "2026-12-26T21:00:38+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/PF6XmQ7Z4Xg"
-    },
-    {
-      "id": "Ms85jWszpig",
-      "title": "New Stream Schedule Starts NOW | GTA 6 Chaos + Chat Picks the Challenge",
-      "published": "2026-12-26T06:08:35+00:00",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=Ms85jWszpig"
     },
     {
       "id": "NyDqfgH2ufY",
