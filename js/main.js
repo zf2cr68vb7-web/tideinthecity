@@ -1,5 +1,6 @@
 // Shared helpers: year, mobile menu, scroll progress, marquee pause, footer egg.
 (function () {
+  document.documentElement.classList.add("js");
   var y = document.getElementById("year");
   if (y) y.textContent = String(new Date().getFullYear());
 

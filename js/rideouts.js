@@ -133,7 +133,12 @@
       document.querySelectorAll("[data-gallery-filter]").forEach(function (b) {
         b.setAttribute("aria-pressed", String(b === btn));
       });
-      renderGallery();
+      var apply = function () { renderGallery(); };
+      if (document.startViewTransition && !(reduce && reduce.matches)) {
+        document.startViewTransition(apply);
+      } else {
+        apply();
+      }
     });
   });
 
