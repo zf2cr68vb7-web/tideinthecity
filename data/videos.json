@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-29T16:10:00Z",
+  "updated": "2026-12-29T19:21:45Z",
   "videos": [
+    {
+      "id": "zuIvn4A2dOE",
+      "title": "Otomi Ceramics Café on SE Belmont: Coffee, Matcha, and Pottery in One Spot #shorts",
+      "published": "2026-12-29T17:30:18+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/zuIvn4A2dOE"
+    },
     {
       "id": "Ms85jWszpig",
       "title": "New Stream Schedule Starts NOW | GTA 6 Chaos + Chat Picks the Challenge",
@@ -107,13 +114,6 @@
       "published": "2026-12-25T02:30:07+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/RGRJM6r2oEs"
-    },
-    {
-      "id": "njEQafT3W6E",
-      "title": "I DON'T Know How I Just Did Any Of That 😳 GTA 6 Night Drive",
-      "published": "2026-12-25T02:00:06+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/njEQafT3W6E"
     },
     {
       "id": "3IfcPjfekqA",
