@@ -42,20 +42,20 @@ PACIFIC = ZoneInfo("America/Los_Angeles")
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "TideInTheCity-site-updater"})
     last_error = None
-    for attempt in range(3):
+    for attempt in range(6):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read()
         except urllib.error.HTTPError as ex:
             last_error = ex
-            if ex.code not in (429, 500, 502, 503, 504) or attempt == 2:
+            if ex.code not in (429, 500, 502, 503, 504) or attempt == 5:
                 raise
-            time.sleep(2 * (attempt + 1))
+            time.sleep(3 * (attempt + 1))
         except urllib.error.URLError as ex:
             last_error = ex
-            if attempt == 2:
+            if attempt == 5:
                 raise
-            time.sleep(2 * (attempt + 1))
+            time.sleep(3 * (attempt + 1))
     raise last_error
 
 
