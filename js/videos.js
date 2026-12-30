@@ -37,7 +37,7 @@
       : "https://i.ytimg.com/vi/" + id + "/mqdefault.jpg";
     var fallback = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
     return '<a class="video-card ' + (short ? "is-short" : "is-video") + '" href="' + esc(videoUrl(v)) + '" target="_blank" rel="noopener noreferrer">' +
-      '<span class="video-thumb"><img src="' + thumb + '" data-fallback="' + fallback + '" alt="' + esc(v.title) + '" loading="lazy" decoding="async" width="' + (short ? 268 : 480) + '" height="' + (short ? 480 : 360) + '">'
+      '<span class="video-thumb"><img src="' + thumb + '" data-fallback="' + fallback + '" alt="' + esc(v.title) + '" loading="lazy" decoding="async" width="' + (short ? 268 : 480) + '" height="' + (short ? 480 : 360) + '">' +
       '<span class="video-play" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>' +
       '<span class="video-kind">' + (short ? "Short" : "Video") + "</span></span>" +
       '<span class="video-info"><span class="video-title">' + esc(v.title) + "</span>" +
