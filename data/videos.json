@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-30T03:19:36Z",
+  "updated": "2026-12-30T19:18:37Z",
   "videos": [
+    {
+      "id": "mbTdcHtKEz4",
+      "title": "Portland's Record-Breaking E-Bike Ride: 1,060 Riders Beat Seattle #shorts",
+      "published": "2026-12-30T17:30:23+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/mbTdcHtKEz4"
+    },
     {
       "id": "mQ-OkSkpzGc",
       "title": "Peaceful Stop With the Bikes Parked Under Streetlights #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-26T21:00:38+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/PF6XmQ7Z4Xg"
-    },
-    {
-      "id": "NyDqfgH2ufY",
-      "title": "Christmas Ride With My Dad, Part 1",
-      "published": "2026-12-25T22:00:59+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/NyDqfgH2ufY"
     },
     {
       "id": "3IfcPjfekqA",
