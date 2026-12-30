@@ -110,10 +110,10 @@ def video_card(video):
     short = video.get("type") == "short"
     vid = html_escape(video["id"])
     title = html_escape(video.get("title"))
-    thumb = f"https://i.ytimg.com/vi/{vid}/frame0.jpg" if short else f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg"
+    thumb = f"https://i.ytimg.com/vi/{vid}/oar2.jpg" if short else f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg"
     fallback = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
     kind = "short" if short else "video"
-    width, height = (268, 480) if short else (480, 360)
+    width, height = (1080, 1920) if short else (480, 360)
     return (
         f'<a class="video-card is-{kind}" href="{html_escape(video_url(video))}" target="_blank" rel="noopener noreferrer">'
         f'<span class="video-thumb"><img src="{thumb}" data-fallback="{fallback}" alt="{title}" loading="lazy" decoding="async" width="{width}" height="{height}">'
