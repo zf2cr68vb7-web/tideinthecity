@@ -226,11 +226,13 @@ def main():
             errors.append(f"{source}: {ex}")
 
     videos = sorted(merged.values(), key=lambda v: v["published"], reverse=True)
-    if not videos:
-        print("No videos fetched; leaving data/videos.json unchanged.", *errors, sep="\n", file=sys.stderr)
-        return 1
     if errors:
-        print("Some feeds failed:", *errors, sep="\n", file=sys.stderr)
+        # A partial fetch would drop Shorts or long videos from the saved list.
+        print("Some feeds failed; leaving data/videos.json unchanged.", *errors, sep="\n", file=sys.stderr)
+        return 1
+    if not videos:
+        print("No videos fetched; leaving data/videos.json unchanged.", file=sys.stderr)
+        return 1
 
     # Do not rewrite the file (and trigger a deploy) when nothing changed.
     updated = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
