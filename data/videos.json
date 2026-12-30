@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-30T19:18:37Z",
+  "updated": "2026-12-30T22:01:37Z",
   "videos": [
+    {
+      "id": "PA3CltI8cA8",
+      "title": "Cruising a Boat Through Fotheringham Inlet in GTA 6 #shorts",
+      "published": "2026-12-30T20:00:05+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/PA3CltI8cA8"
+    },
     {
       "id": "mbTdcHtKEz4",
       "title": "Portland's Record-Breaking E-Bike Ride: 1,060 Riders Beat Seattle #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-27T00:30:17+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/CR6xqh88Jpw"
-    },
-    {
-      "id": "PF6XmQ7Z4Xg",
-      "title": "Christmas Ride With My Dad, Part 2",
-      "published": "2026-12-26T21:00:38+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/PF6XmQ7Z4Xg"
     },
     {
       "id": "3IfcPjfekqA",
