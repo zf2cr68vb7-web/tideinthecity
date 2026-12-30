@@ -963,7 +963,9 @@ html.motion [data-reveal].is-done {
 }
 
 .gallery-noscript { columns: 2; column-gap: 10px; }
-.gallery-noscript img, .gallery-noscript video { width: 100%; height: auto; margin: 0 0 10px; border-radius: 6px; break-inside: avoid; background: #000; }
+.gallery-noscript figure { margin: 0 0 10px; break-inside: avoid; }
+.gallery-noscript img, .gallery-noscript video { width: 100%; height: auto; margin: 0; border-radius: 6px; background: #000; }
+.gallery-noscript figcaption { color: var(--muted); font-size: .82rem; margin-top: 4px; }
 @media (min-width: 640px) { .gallery-noscript { columns: 3; } }
 @media (min-width: 960px) { .gallery-noscript { columns: 4; } }
 

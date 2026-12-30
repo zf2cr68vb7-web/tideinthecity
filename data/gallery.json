@@ -19,8 +19,8 @@
       "posterWebp": "assets/img/loop-group-street-pack-poster.webp",
       "alt": "Group of e-bike and e-moto riders riding together down a city street",
       "caption": "Street pack loop",
-      "width": 1080,
-      "height": 1920
+      "width": 720,
+      "height": 1280
     },
     {
       "type": "photo",
@@ -51,8 +51,8 @@
       "posterWebp": "assets/img/loop-group-red-bridge-poster.webp",
       "alt": "Group of riders crossing a red steel truss bridge together",
       "caption": "Bridge loop",
-      "width": 1080,
-      "height": 1920
+      "width": 720,
+      "height": 1280
     },
     {
       "type": "photo",
@@ -110,83 +110,6 @@
     },
     {
       "type": "photo",
-      "src": "assets/img/tide-lakeside-emoto.jpg",
-      "webp": "assets/img/tide-lakeside-emoto-1600.webp",
-      "thumb": "assets/img/tide-lakeside-emoto-800.webp",
-      "srcset": "assets/img/tide-lakeside-emoto-800.webp 800w, assets/img/tide-lakeside-emoto-1600.webp 1600w",
-      "alt": "Tide wearing a helmet and standing beside his bike on a lakeside boardwalk",
-      "caption": "Lakeside stop",
-      "width": 1600,
-      "height": 2844
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/tide-tst-talking.jpg",
-      "webp": "assets/img/tide-tst-talking-1600.webp",
-      "thumb": "assets/img/tide-tst-talking-800.webp",
-      "srcset": "assets/img/tide-tst-talking-800.webp 800w, assets/img/tide-tst-talking-1600.webp 1600w",
-      "alt": "Tide in riding gear beside his orange TST e-bike in the sunshine",
-      "caption": "With the TST",
-      "width": 1600,
-      "height": 900
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/bike-tst-sunny-path.jpg",
-      "webp": "assets/img/bike-tst-sunny-path-1600.webp",
-      "thumb": "assets/img/bike-tst-sunny-path-800.webp",
-      "srcset": "assets/img/bike-tst-sunny-path-800.webp 800w, assets/img/bike-tst-sunny-path-1600.webp 1600w",
-      "alt": "Orange TST e-bike parked on a sunny paved path",
-      "caption": "TST on the path",
-      "width": 1600,
-      "height": 900
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/bike-tst-rocks.jpg",
-      "webp": "assets/img/bike-tst-rocks-1600.webp",
-      "thumb": "assets/img/bike-tst-rocks-800.webp",
-      "srcset": "assets/img/bike-tst-rocks-800.webp 800w, assets/img/bike-tst-rocks-1600.webp 1600w",
-      "alt": "Orange TST e-bike parked on rocks beside dry grass",
-      "caption": "TST on the rocks",
-      "width": 1600,
-      "height": 900
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/bike-icloud-emoto-fence.jpg",
-      "webp": "assets/img/bike-icloud-emoto-fence-1600.webp",
-      "thumb": "assets/img/bike-icloud-emoto-fence-800.webp",
-      "srcset": "assets/img/bike-icloud-emoto-fence-800.webp 800w, assets/img/bike-icloud-emoto-fence-1600.webp 1600w",
-      "alt": "Black electric dirt bike parked outdoors in front of a wooden fence",
-      "caption": "Dirt bike by the fence",
-      "width": 1600,
-      "height": 2844
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/bike-icloud-emoto-showroom.jpg",
-      "webp": "assets/img/bike-icloud-emoto-showroom-1600.webp",
-      "thumb": "assets/img/bike-icloud-emoto-showroom-800.webp",
-      "srcset": "assets/img/bike-icloud-emoto-showroom-800.webp 800w, assets/img/bike-icloud-emoto-showroom-1600.webp 1600w",
-      "alt": "Black electric dirt bike parked indoors in a brightly lit showroom",
-      "caption": "Showroom bike",
-      "width": 1600,
-      "height": 2844
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/bike-emoto-riding.jpg",
-      "webp": "assets/img/bike-emoto-riding-1600.webp",
-      "thumb": "assets/img/bike-emoto-riding-800.webp",
-      "srcset": "assets/img/bike-emoto-riding-800.webp 800w, assets/img/bike-emoto-riding-1600.webp 1600w",
-      "alt": "Black e-moto being ridden along a wide sidewalk",
-      "caption": "E-moto on the sidewalk",
-      "width": 1600,
-      "height": 2844
-    },
-    {
-      "type": "photo",
       "src": "assets/img/photo-group-street-pack.jpg",
       "webp": "assets/img/photo-group-street-pack-1600.webp",
       "thumb": "assets/img/photo-group-street-pack-800.webp",
@@ -214,8 +137,8 @@
       "posterWebp": "assets/img/video-1-poster.webp",
       "alt": "Riders gathered with e-bikes and fat-tire bikes on a field before rolling out",
       "caption": "Meetup clip",
-      "width": 506,
-      "height": 900
+      "width": 720,
+      "height": 1280
     },
     {
       "type": "photo",
@@ -235,8 +158,8 @@
       "posterWebp": "assets/img/video-3-poster.webp",
       "alt": "Group of riders taking a tree-lined Portland street together",
       "caption": "Street clip",
-      "width": 506,
-      "height": 900
+      "width": 720,
+      "height": 1280
     },
     {
       "type": "photo",
@@ -256,8 +179,8 @@
       "posterWebp": "assets/img/video-2-poster.webp",
       "alt": "Pack of riders on a paved park path, including a wheelie",
       "caption": "Path clip",
-      "width": 673,
-      "height": 900
+      "width": 720,
+      "height": 962
     },
     {
       "type": "photo",
@@ -304,114 +227,24 @@
       "height": 1920
     },
     {
-      "type": "photo",
-      "src": "assets/img/photo-orange-ebike-downtown-night.jpg",
-      "webp": "assets/img/photo-orange-ebike-downtown-night.webp",
-      "thumb": "assets/img/photo-orange-ebike-downtown-night-800.webp",
-      "alt": "Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights",
-      "caption": "Downtown at night",
-      "width": 1200,
-      "height": 1600
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/photo-waterfront-sunset.jpg",
-      "webp": "assets/img/photo-waterfront-sunset.webp",
-      "thumb": "assets/img/photo-waterfront-sunset-800.webp",
-      "alt": "Black e-moto parked by the waterfront railing at sunset, with the Portland skyline behind it",
-      "caption": "Waterfront sunset",
-      "width": 1200,
-      "height": 1600
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/photo-orange-ebike-trees-day.jpg",
-      "webp": "assets/img/photo-orange-ebike-trees-day.webp",
-      "thumb": "assets/img/photo-orange-ebike-trees-day-800.webp",
-      "alt": "Orange e-bike parked on a sidewalk beside trees during the day",
-      "caption": "Parked by the trees",
-      "width": 1600,
-      "height": 1200
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/photo-tide-standing-orange-ebike-bridge.jpg",
-      "webp": "assets/img/photo-tide-standing-orange-ebike-bridge.webp",
-      "thumb": "assets/img/photo-tide-standing-orange-ebike-bridge-800.webp",
-      "alt": "Tide standing next to his orange e-bike on a bridge under a cloudy sky",
-      "caption": "On the bridge",
-      "width": 1200,
-      "height": 1600
-    },
-    {
       "type": "video",
       "src": "assets/video/video-5.mp4",
       "poster": "assets/img/video-5-poster.jpg",
       "posterWebp": "assets/img/video-5-poster.webp",
-      "alt": "Ride clip 5",
-      "caption": "Clip 5",
-      "width": 506,
-      "height": 900
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/photo-orange-ebike-field-sunset.jpg",
-      "webp": "assets/img/photo-orange-ebike-field-sunset.webp",
-      "thumb": "assets/img/photo-orange-ebike-field-sunset-800.webp",
-      "alt": "Orange e-bike on a path beside a field at sunset",
-      "caption": "Field at sunset",
-      "width": 1200,
-      "height": 1600
-    },
-    {
-      "type": "video",
-      "src": "assets/video/video-6.mp4",
-      "poster": "assets/img/video-6-poster.jpg",
-      "posterWebp": "assets/img/video-6-poster.webp",
-      "alt": "Ride clip 6",
-      "caption": "Clip 6",
-      "width": 506,
-      "height": 900
+      "alt": "Several e-bikes parked together on a path during a rideout stop",
+      "caption": "Bikes lined up on the path",
+      "width": 720,
+      "height": 1280
     },
     {
       "type": "video",
       "src": "assets/video/video-4.mp4",
       "poster": "assets/img/video-4-poster.jpg",
       "posterWebp": "assets/img/video-4-poster.webp",
-      "alt": "Ride clip 4",
-      "caption": "Clip 4",
-      "width": 506,
-      "height": 900
-    },
-    {
-      "type": "photo",
-      "src": "assets/img/photo-orange-ebike-concrete-park.jpg",
-      "webp": "assets/img/photo-orange-ebike-concrete-park.webp",
-      "thumb": "assets/img/photo-orange-ebike-concrete-park-800.webp",
-      "alt": "Orange e-bike parked beside a concrete sculpture in a park",
-      "caption": "Park stop",
-      "width": 1200,
-      "height": 1600
-    },
-    {
-      "type": "video",
-      "src": "assets/video/video-8.mp4",
-      "poster": "assets/img/video-8-poster.jpg",
-      "posterWebp": "assets/img/video-8-poster.webp",
-      "alt": "Ride clip 8",
-      "caption": "Clip 8",
-      "width": 506,
-      "height": 900
-    },
-    {
-      "type": "video",
-      "src": "assets/video/video-7.mp4",
-      "poster": "assets/img/video-7-poster.jpg",
-      "posterWebp": "assets/img/video-7-poster.webp",
-      "alt": "Ride clip 7",
-      "caption": "Clip 7",
-      "width": 506,
-      "height": 900
+      "alt": "Bikes parked in a tunnel with riders gathered at the exit",
+      "caption": "Tunnel stop",
+      "width": 720,
+      "height": 1280
     }
   ]
 }

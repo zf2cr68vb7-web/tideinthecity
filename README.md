@@ -15,7 +15,7 @@ Static site for [tideinthecity.com](https://tideinthecity.com). GitHub Pages ser
     "title": "Rideout #3",
     "date": "First Snow Day",
     "time": "Meet-up time goes here",
-    "location": "Bethany Lake Park",
+    "location": "Meeting spot goes here",
     "details": "All PEVs welcome. Ride safe, wear a helmet, and follow local laws.",
     "link": ""
   }
@@ -30,7 +30,7 @@ Save the file and the poster updates on the next page load. Delete any field you
 
 ## Cache
 
-CSS and JS links use `?v=20261229c`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
+CSS and JS links use `?v=20261230a`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
 
 ## Rideout gallery
 

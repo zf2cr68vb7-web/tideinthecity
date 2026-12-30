@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/img/loop-group-street-pack-poster.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/styles.css?v=20261229c">
+  <link rel="stylesheet" href="css/styles.css?v=20261230a">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var d=document.documentElement;d.classList.add("js");var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
   <script type="application/ld+json">
 {
@@ -141,7 +141,7 @@
     <section class="group-hero wrap" aria-labelledby="group-hero-heading">
       <div class="group-hero-media">
         <div class="loop-frame">
-          <video class="group-loop" muted loop playsinline preload="none" poster="assets/img/loop-group-street-pack-poster.jpg" width="1080" height="1920" aria-label="Group of e-bike and e-moto riders riding together down a city street">
+          <video class="group-loop" muted loop playsinline preload="none" poster="assets/img/loop-group-street-pack-poster.jpg" width="720" height="1280" aria-label="Group of e-bike and e-moto riders riding together down a city street">
             <source src="assets/video/loop-group-street-pack.mp4" type="video/mp4">
           </video>
           <button class="loop-toggle" type="button" aria-pressed="true">Play</button>
@@ -303,27 +303,98 @@
       <div id="gallery" class="gallery">
         <noscript>
           <div class="gallery-noscript">
-            <img src="assets/img/group-meetup-lineup.jpg" alt="Large group of helmeted riders gathered with their bikes at a rideout stop" width="1600" height="2844" loading="lazy">
-            <img src="assets/img/group-red-bridge.jpg" alt="Group of riders crossing a red steel truss bridge" width="1600" height="2844" loading="lazy">
-            <img src="assets/img/photo-group-street-pack.jpg" alt="Group of riders on e-bikes and e-motos taking a tree-lined Portland street" width="1080" height="1920" loading="lazy">
-            <img src="assets/img/photo-group-meetup-crowd.jpg" alt="Riders gathered with e-bikes and e-motos on a dry field before a Portland rideout" width="1080" height="1920" loading="lazy">
-            <video src="assets/video/video-1.mp4" poster="assets/img/video-1-poster.jpg" controls muted playsinline preload="metadata" width="506" height="900" aria-label="Riders gathered with e-bikes and fat-tire bikes on a field before rolling out"></video>
-            <img src="assets/img/photo-group-path-pack.jpg" alt="Pack of riders on e-bikes and PEVs rolling down a paved park path" width="1080" height="1444" loading="lazy">
-            <video src="assets/video/video-3.mp4" poster="assets/img/video-3-poster.jpg" controls muted playsinline preload="metadata" width="506" height="900" aria-label="Group of riders taking a tree-lined Portland street together"></video>
-            <img src="assets/img/photo-group-street-roll.jpg" alt="Crew of riders rolling together down a shaded neighborhood street" width="1080" height="1920" loading="lazy">
-            <video src="assets/video/video-2.mp4" poster="assets/img/video-2-poster.jpg" controls muted playsinline preload="metadata" width="673" height="900" aria-label="Pack of riders on a paved park path, including a wheelie"></video>
-            <img src="assets/img/photo-group-tunnel-crew.jpg" alt="Group of riders and bikes gathered at the mouth of a graffiti-lined underpass" width="1080" height="1920" loading="lazy">
-            <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="1200" height="1600" loading="lazy">
-            <img src="assets/img/photo-waterfront-sunset.jpg" alt="Black e-moto parked by the waterfront railing at sunset, with the Portland skyline behind it" width="1200" height="1600" loading="lazy">
-            <img src="assets/img/photo-orange-ebike-trees-day.jpg" alt="Orange e-bike parked on a sidewalk beside trees during the day" width="1600" height="1200" loading="lazy">
-            <img src="assets/img/photo-tide-standing-orange-ebike-bridge.jpg" alt="Tide standing next to his orange e-bike on a bridge under a cloudy sky" width="1200" height="1600" loading="lazy">
-            <video src="assets/video/video-5.mp4" poster="assets/img/video-5-poster.jpg" controls muted playsinline preload="metadata" width="506" height="900" aria-label="Ride clip 5"></video>
-            <img src="assets/img/photo-orange-ebike-field-sunset.jpg" alt="Orange e-bike on a path beside a field at sunset" width="1200" height="1600" loading="lazy">
-            <video src="assets/video/video-6.mp4" poster="assets/img/video-6-poster.jpg" controls muted playsinline preload="metadata" width="506" height="900" aria-label="Ride clip 6"></video>
-            <video src="assets/video/video-4.mp4" poster="assets/img/video-4-poster.jpg" controls muted playsinline preload="metadata" width="506" height="900" aria-label="Ride clip 4"></video>
-            <img src="assets/img/photo-orange-ebike-concrete-park.jpg" alt="Orange e-bike parked beside a concrete sculpture in a park" width="1200" height="1600" loading="lazy">
-            <video src="assets/video/video-8.mp4" poster="assets/img/video-8-poster.jpg" controls muted playsinline preload="metadata" width="506" height="900" aria-label="Ride clip 8"></video>
-            <video src="assets/video/video-7.mp4" poster="assets/img/video-7-poster.jpg" controls muted playsinline preload="metadata" width="506" height="900" aria-label="Ride clip 7"></video>
+            <figure>
+              <img src="assets/img/group-meetup-lineup.jpg" alt="Large group of helmeted riders gathered with their bikes at a rideout stop" width="1600" height="2844" loading="lazy">
+              <figcaption>Rideout stop</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/loop-group-street-pack.mp4" poster="assets/img/loop-group-street-pack-poster.jpg" controls muted playsinline preload="metadata" width="720" height="1280" aria-label="Group of e-bike and e-moto riders riding together down a city street"></video>
+              <figcaption>Street pack loop</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/group-intersection-pack.jpg" alt="Large pack of riders riding together toward a city intersection" width="1600" height="2844" loading="lazy">
+              <figcaption>Intersection pack</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/group-red-bridge.jpg" alt="Group of riders crossing a red steel truss bridge" width="1600" height="2844" loading="lazy">
+              <figcaption>Red bridge</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/loop-group-red-bridge.mp4" poster="assets/img/loop-group-red-bridge-poster.jpg" controls muted playsinline preload="metadata" width="720" height="1280" aria-label="Group of riders crossing a red steel truss bridge together"></video>
+              <figcaption>Bridge loop</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/group-downtown-crossing.jpg" alt="Large group of riders moving together through a downtown street" width="1600" height="2844" loading="lazy">
+              <figcaption>Downtown crossing</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/group-street-pack.jpg" alt="Group of e-bike and e-moto riders spreading across a city street" width="1600" height="2844" loading="lazy">
+              <figcaption>City street pack</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/group-icloud-park-path.jpg" alt="Riders riding together along a grassy park path" width="1600" height="2844" loading="lazy">
+              <figcaption>Park path</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/loop-group-icloud-park.mp4" poster="assets/img/loop-group-icloud-park-poster.jpg" controls muted playsinline preload="metadata" width="720" height="1280" aria-label="Tide following other riders along a park path"></video>
+              <figcaption>Park path loop</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/group-icloud-two-riders.jpg" alt="Two riders riding together along a tree-lined path" width="1600" height="2844" loading="lazy">
+              <figcaption>Two riders</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-street-pack.jpg" alt="Group of riders on e-bikes and e-motos taking a tree-lined Portland street" width="1080" height="1920" loading="lazy">
+              <figcaption>Street pack</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-meetup-crowd.jpg" alt="Riders gathered with e-bikes and e-motos on a dry field before a Portland rideout" width="1080" height="1920" loading="lazy">
+              <figcaption>Meetup on the field</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/video-1.mp4" poster="assets/img/video-1-poster.jpg" controls muted playsinline preload="metadata" width="720" height="1280" aria-label="Riders gathered with e-bikes and fat-tire bikes on a field before rolling out"></video>
+              <figcaption>Meetup clip</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-path-pack.jpg" alt="Pack of riders on e-bikes and PEVs rolling down a paved park path" width="1080" height="1444" loading="lazy">
+              <figcaption>Pack on the path</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/video-3.mp4" poster="assets/img/video-3-poster.jpg" controls muted playsinline preload="metadata" width="720" height="1280" aria-label="Group of riders taking a tree-lined Portland street together"></video>
+              <figcaption>Street clip</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-street-roll.jpg" alt="Crew of riders rolling together down a shaded neighborhood street" width="1080" height="1920" loading="lazy">
+              <figcaption>Street roll</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/video-2.mp4" poster="assets/img/video-2-poster.jpg" controls muted playsinline preload="metadata" width="720" height="962" aria-label="Pack of riders on a paved park path, including a wheelie"></video>
+              <figcaption>Path clip</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-meetup-rollout.jpg" alt="Group of riders on e-bikes and fat-tire bikes lining up on a field" width="1080" height="1920" loading="lazy">
+              <figcaption>Lining up to roll</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-path-wheelie.jpg" alt="Riders on a park path, one popping a wheelie, with the group following behind" width="1080" height="1444" loading="lazy">
+              <figcaption>The group follows</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-tunnel-crew.jpg" alt="Group of riders and bikes gathered at the mouth of a graffiti-lined underpass" width="1080" height="1920" loading="lazy">
+              <figcaption>Underpass stop</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photo-group-tunnel-silhouettes.jpg" alt="Helmeted riders standing together in silhouette at a tunnel exit" width="1080" height="1920" loading="lazy">
+              <figcaption>Tunnel exit</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/video-5.mp4" poster="assets/img/video-5-poster.jpg" controls muted playsinline preload="metadata" width="720" height="1280" aria-label="Several e-bikes parked together on a path during a rideout stop"></video>
+              <figcaption>Bikes lined up on the path</figcaption>
+            </figure>
+            <figure>
+              <video src="assets/video/video-4.mp4" poster="assets/img/video-4-poster.jpg" controls muted playsinline preload="metadata" width="720" height="1280" aria-label="Bikes parked in a tunnel with riders gathered at the exit"></video>
+              <figcaption>Tunnel stop</figcaption>
+            </figure>
           </div>
         </noscript>
       </div>
@@ -379,9 +450,9 @@
     <button class="lb-nav lb-next" type="button" aria-label="Next">&rsaquo;</button>
     <p class="lb-caption" id="lb-caption"></p>
   </dialog>
-  <script src="js/main.js?v=20261229c" defer></script>
-  <script src="js/motion.js?v=20261229c" defer></script>
-  <script src="js/rideouts.js?v=20261229c" defer></script>
-  <script src="js/rideout-loops.js?v=20261229c" defer></script>
+  <script src="js/main.js?v=20261230a" defer></script>
+  <script src="js/motion.js?v=20261230a" defer></script>
+  <script src="js/rideouts.js?v=20261230a" defer></script>
+  <script src="js/rideout-loops.js?v=20261230a" defer></script>
 </body>
 </html>

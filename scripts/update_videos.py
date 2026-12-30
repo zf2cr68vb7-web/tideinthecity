@@ -16,6 +16,7 @@ import sys
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 CHANNEL_ID = "UCd2qEd9GRcTz-HHorfVQ0Jw"
 REST = CHANNEL_ID[2:]
@@ -33,6 +34,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "data", "videos.json")
 VIDEOS_HTML = os.path.join(ROOT, "videos.html")
 INDEX_HTML = os.path.join(ROOT, "index.html")
+PACIFIC = ZoneInfo("America/Los_Angeles")
 
 
 def fetch(url):
@@ -74,6 +76,9 @@ def format_date(iso):
         stamp = datetime.fromisoformat(iso.replace("Z", "+00:00"))
     except ValueError:
         return ""
+    if stamp.tzinfo is None:
+        stamp = stamp.replace(tzinfo=timezone.utc)
+    stamp = stamp.astimezone(PACIFIC)
     return f"{stamp.strftime('%b')} {stamp.day}, {stamp.year}"
 
 
@@ -89,10 +94,10 @@ def video_card(video):
     short = video.get("type") == "short"
     vid = html_escape(video["id"])
     title = html_escape(video.get("title"))
-    thumb = f"https://i.ytimg.com/vi/{vid}/oar2.jpg" if short else f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg"
+    thumb = f"https://i.ytimg.com/vi/{vid}/frame0.jpg" if short else f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg"
     fallback = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
     kind = "short" if short else "video"
-    width, height = (1080, 1920) if short else (480, 360)
+    width, height = (268, 480) if short else (480, 360)
     return (
         f'<a class="video-card is-{kind}" href="{html_escape(video_url(video))}" target="_blank" rel="noopener noreferrer">'
         f'<span class="video-thumb"><img src="{thumb}" data-fallback="{fallback}" alt="{title}" loading="lazy" decoding="async" width="{width}" height="{height}">'
