@@ -13,9 +13,12 @@ Sources (public RSS feeds):
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 CHANNEL_ID = "UCd2qEd9GRcTz-HHorfVQ0Jw"
 REST = CHANNEL_ID[2:]
@@ -33,12 +36,27 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "data", "videos.json")
 VIDEOS_HTML = os.path.join(ROOT, "videos.html")
 INDEX_HTML = os.path.join(ROOT, "index.html")
+PACIFIC = ZoneInfo("America/Los_Angeles")
 
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "TideInTheCity-site-updater"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    last_error = None
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as ex:
+            last_error = ex
+            if ex.code not in (429, 500, 502, 503, 504) or attempt == 5:
+                raise
+            time.sleep(3 * (attempt + 1))
+        except urllib.error.URLError as ex:
+            last_error = ex
+            if attempt == 5:
+                raise
+            time.sleep(3 * (attempt + 1))
+    raise last_error
 
 
 def parse(xml_bytes, source):
@@ -74,6 +92,9 @@ def format_date(iso):
         stamp = datetime.fromisoformat(iso.replace("Z", "+00:00"))
     except ValueError:
         return ""
+    if stamp.tzinfo is None:
+        stamp = stamp.replace(tzinfo=timezone.utc)
+    stamp = stamp.astimezone(PACIFIC)
     return f"{stamp.strftime('%b')} {stamp.day}, {stamp.year}"
 
 
@@ -205,11 +226,13 @@ def main():
             errors.append(f"{source}: {ex}")
 
     videos = sorted(merged.values(), key=lambda v: v["published"], reverse=True)
-    if not videos:
-        print("No videos fetched; leaving data/videos.json unchanged.", *errors, sep="\n", file=sys.stderr)
-        return 1
     if errors:
-        print("Some feeds failed:", *errors, sep="\n", file=sys.stderr)
+        # A partial fetch would drop Shorts or long videos from the saved list.
+        print("Some feeds failed; leaving data/videos.json unchanged.", *errors, sep="\n", file=sys.stderr)
+        return 1
+    if not videos:
+        print("No videos fetched; leaving data/videos.json unchanged.", file=sys.stderr)
+        return 1
 
     # Do not rewrite the file (and trigger a deploy) when nothing changed.
     updated = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
