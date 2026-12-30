@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-29T21:58:56Z",
+  "updated": "2026-12-30T01:29:58Z",
   "videos": [
+    {
+      "id": "eSaelm6l4iw",
+      "title": "3 Portland Group Rides to Meet Other Riders #shorts",
+      "published": "2026-12-29T23:30:22+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/eSaelm6l4iw"
+    },
     {
       "id": "trv__O5aUgw",
       "title": "PC vs. PS5: I Only Bought a PS5 for GTA 6 #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-25T07:02:05+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/clqFjFJqYw0"
-    },
-    {
-      "id": "Q2-M3V9R0ug",
-      "title": "TideInTheCity Merch Drop: Ride Safe Hoodie, Tee, Beanie and Sticker 💜",
-      "published": "2026-12-25T06:41:31+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/Q2-M3V9R0ug"
     },
     {
       "id": "3IfcPjfekqA",
