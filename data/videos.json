@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-31T01:27:04Z",
+  "updated": "2026-12-31T10:09:40Z",
   "videos": [
+    {
+      "id": "S02_etd6b5M",
+      "title": "Quiet Park Stop With the Bikes by a Waterfall #shorts",
+      "published": "2026-12-31T02:30:31+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/S02_etd6b5M"
+    },
     {
       "id": "CQ7xqeEaMrE",
       "title": "Fanno Creek Trail: What to Know Before You Ride #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-27T04:45:54+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/6msCQdUQbRM"
-    },
-    {
-      "id": "YByeFgmzS5o",
-      "title": "Our New TideInTheCity Website Is Live (Shoutout Milo) #shorts",
-      "published": "2026-12-27T04:19:27+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/YByeFgmzS5o"
     },
     {
       "id": "3IfcPjfekqA",
