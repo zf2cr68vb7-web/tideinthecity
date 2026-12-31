@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/gear/tst-r002-rocks.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/styles.css?v=20261230e">
+  <link rel="stylesheet" href="css/styles.css?v=20261230f">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var d=document.documentElement;d.classList.add("js");var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
   <script type="application/ld+json">
 {
@@ -156,10 +156,12 @@
       <div class="gear-copy">
         <p class="eyebrow" id="gear-eyebrow">TST R002</p>
         <h2 id="gear-heading" class="gear-display">The ride</h2>
-        <div class="gear-tabs" role="tablist" aria-label="Gear categories">
-          <button class="gear-tab" type="button" role="tab" id="tab-bike" data-gear="bike" aria-controls="panel-bike" aria-selected="true" tabindex="0">The bike</button>
-          <button class="gear-tab" type="button" role="tab" id="tab-lights" data-gear="lights" aria-controls="panel-lights" aria-selected="false" tabindex="-1">Night visibility</button>
-          <button class="gear-tab" type="button" role="tab" id="tab-parts" data-gear="parts" aria-controls="panel-parts" aria-selected="false" tabindex="-1">Parts &amp; maintenance</button>
+        <div class="gear-tabs-wrap">
+          <div class="gear-tabs" role="tablist" aria-label="Gear categories">
+            <button class="gear-tab" type="button" role="tab" id="tab-bike" data-gear="bike" aria-controls="panel-bike" aria-selected="true" tabindex="0">The bike</button>
+            <button class="gear-tab" type="button" role="tab" id="tab-lights" data-gear="lights" aria-controls="panel-lights" aria-selected="false" tabindex="-1">Night visibility</button>
+            <button class="gear-tab" type="button" role="tab" id="tab-parts" data-gear="parts" aria-controls="panel-parts" aria-selected="false" tabindex="-1">Parts &amp; maintenance</button>
+          </div>
         </div>
         <div class="gear-panel is-active" id="panel-bike" role="tabpanel" aria-labelledby="tab-bike" tabindex="0">
           <p>Tide rides a TST R002, the moped-style e-bike he takes out around Portland.</p>
@@ -192,24 +194,6 @@
       <h2 id="gear-brands-heading" class="section-title">More gear shops</h2>
       <p class="gear-affiliate-note">Some links are affiliate links; I may earn a commission at no extra cost to you.</p>
       <div class="gear-card-grid">
-        <article class="gear-card">
-          <img src="assets/gear/maintebike-hero-rear.webp" alt="Rear wheel, chain, and disc brake on an electric bike parked against a brick wall" width="1200" height="900" loading="lazy">
-          <p class="eyebrow">E-bikes</p>
-          <h3>Maintebike</h3>
-          <p>Maintebike is an e-bike parts shop with conversion kits, brakes, and repair help.</p>
-          <div class="affiliate-block">
-            <a class="btn btn-primary affiliate-btn" href="https://maintebike.com/?ref=tide" target="_blank" rel="sponsored noopener">Shop Maintebike <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
-          </div>
-        </article>
-        <article class="gear-card">
-          <img src="assets/gear/untrxr-b2-saddle.webp" alt="UNTRXR LED tail light glowing under a bike saddle at dusk" width="1200" height="900" loading="lazy">
-          <p class="eyebrow">E-bikes / PEV</p>
-          <h3>UNTRXR</h3>
-          <p>UNTRXR makes LED bike lights, turn signals, and packs for night rides.</p>
-          <div class="affiliate-block">
-            <a class="btn btn-primary affiliate-btn" href="https://untrxr.com/?ref=tide" target="_blank" rel="sponsored noopener">Shop UNTRXR <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
-          </div>
-        </article>
         <article class="gear-card">
           <img src="assets/gear/kingbull-discover-st.webp" alt="White Kingbull fat-tire electric bike with a rear rack on a white background" width="1200" height="900" loading="lazy">
           <p class="eyebrow">E-bikes</p>
