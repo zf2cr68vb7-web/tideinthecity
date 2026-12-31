@@ -714,7 +714,7 @@ a.chapter-copy { color: inherit; text-decoration: none; display: block; }
 }
 .copy-btn.is-copied { background: var(--orange); color: var(--ink); border-color: var(--orange); }
 /* Unused hidden-code copy button variant, kept for future brand cards. */
-.copy-btn-hidden { letter-spacing: .04em; text-transform: uppercase; }
+.copy-btn-hidden { letter-spacing: .04em; }
 .affiliate-btn { width: 100%; min-height: 48px; }
 .gear-affiliate-note { margin: 14px 0 0; color: var(--muted); font-size: .92rem; max-width: 52ch; }
 .gear-brands { margin: 8px 0 40px; }
