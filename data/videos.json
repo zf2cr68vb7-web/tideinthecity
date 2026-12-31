@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-30T22:01:37Z",
+  "updated": "2026-12-31T01:27:04Z",
   "videos": [
+    {
+      "id": "CQ7xqeEaMrE",
+      "title": "Fanno Creek Trail: What to Know Before You Ride #shorts",
+      "published": "2026-12-30T23:30:29+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/CQ7xqeEaMrE"
+    },
     {
       "id": "PA3CltI8cA8",
       "title": "Cruising a Boat Through Fotheringham Inlet in GTA 6 #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-27T04:19:27+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/YByeFgmzS5o"
-    },
-    {
-      "id": "CR6xqh88Jpw",
-      "title": "Why 30 FPS on PS5 Doesn't Bother Me in GTA 6 #shorts",
-      "published": "2026-12-27T00:30:17+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/CR6xqh88Jpw"
     },
     {
       "id": "3IfcPjfekqA",
