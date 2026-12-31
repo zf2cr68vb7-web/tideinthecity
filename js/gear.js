@@ -1,4 +1,4 @@
-/* Gear page tabs, photo swap, and TIDE discount copy button. */
+/* Gear page tabs, photo swap, and discount copy buttons. */
 (function () {
   "use strict";
 
@@ -11,8 +11,8 @@
   var credit = document.getElementById("gear-photo-credit");
   var meta = {
     bike: { eyebrow: "TST R002", title: "The ride", credit: "" },
-    lights: { eyebrow: "UNTRXR", title: "Night visibility", credit: "Photo: Erik Mclean / Pexels" },
-    parts: { eyebrow: "Maintebike", title: "Parts & maintenance", credit: "Photo: Thomas K / Pexels" }
+    lights: { eyebrow: "UNTRXR", title: "Night visibility", credit: "" },
+    parts: { eyebrow: "Maintebike", title: "Parts & maintenance", credit: "" }
   };
 
   function activate(tab, focus, scrollTab) {
@@ -64,26 +64,68 @@
     activate(selected, false, false);
   }
 
-  var copyBtn = document.querySelector("[data-copy]");
   var status = document.getElementById("copy-status");
-  if (!copyBtn) return;
-  copyBtn.addEventListener("click", function () {
-    var code = copyBtn.getAttribute("data-copy") || "TIDE";
-    function done() {
-      copyBtn.classList.add("is-copied");
-      copyBtn.textContent = "Copied";
-      if (status) status.textContent = "Discount code TIDE copied.";
-      window.setTimeout(function () {
-        copyBtn.classList.remove("is-copied");
-        copyBtn.textContent = "Copy code";
-      }, 1800);
+  var copyButtons = document.querySelectorAll("[data-copy], [data-code-b64]");
+
+  function decodeCode(btn) {
+    var hidden = btn.getAttribute("data-code-b64");
+    if (hidden) {
+      try { return window.atob(hidden); } catch (e) { return ""; }
     }
+    return btn.getAttribute("data-copy") || "";
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.contentEditable = "true";
+    ta.readOnly = false;
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "0";
+    ta.style.width = "1px";
+    ta.style.height = "1px";
+    ta.style.padding = "0";
+    ta.style.border = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    if (ta.setSelectionRange) ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok ? Promise.resolve() : Promise.reject(new Error("copy failed"));
+  }
+
+  function copyText(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(code).then(done).catch(function () {
-        window.prompt("Copy this code:", code);
+      return navigator.clipboard.writeText(text).catch(function () {
+        return fallbackCopy(text);
       });
-    } else {
-      window.prompt("Copy this code:", code);
     }
+    return fallbackCopy(text);
+  }
+
+  Array.prototype.forEach.call(copyButtons, function (copyBtn) {
+    var idleLabel = copyBtn.textContent;
+    copyBtn.addEventListener("click", function () {
+      var code = decodeCode(copyBtn);
+      if (!code) return;
+      var hidden = copyBtn.hasAttribute("data-code-b64");
+      function done() {
+        copyBtn.classList.add("is-copied");
+        copyBtn.textContent = "Copied!";
+        if (status) status.textContent = hidden ? "Discount code copied." : ("Discount code " + code + " copied.");
+        window.setTimeout(function () {
+          copyBtn.classList.remove("is-copied");
+          copyBtn.textContent = idleLabel;
+        }, 2000);
+      }
+      copyText(code).then(done).catch(function () {
+        if (!hidden) window.prompt("Copy this code:", code);
+      });
+    });
   });
 })();

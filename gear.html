@@ -21,13 +21,8 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/img/photo-orange-ebike-downtown-night-800.webp" type="image/webp" media="(max-width: 899px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/img/photo-orange-ebike-downtown-night.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/img/gear-night-tail-light-800.webp" type="image/webp" media="(max-width: 899px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/img/gear-night-tail-light-1600.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/img/gear-chain-service-800.webp" type="image/webp" media="(max-width: 899px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/img/gear-chain-service-1600.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
-  <link rel="stylesheet" href="css/styles.css?v=20261230b">
+  <link rel="preload" as="image" href="assets/gear/tst-r002-rocks.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css?v=20261230e">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var d=document.documentElement;d.classList.add("js");var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
   <script type="application/ld+json">
 {
@@ -147,23 +142,16 @@
       <figure class="gear-photo-figure">
         <div class="gear-photo-stage" id="gear-photo-stage">
           <picture class="gear-photo is-active" data-gear-photo="bike">
-            <source srcset="assets/img/photo-orange-ebike-downtown-night-800.webp 800w, assets/img/photo-orange-ebike-downtown-night.webp 1200w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
-            <img src="assets/img/photo-orange-ebike-downtown-night.jpg" alt="Orange fat-tire e-bike parked on a downtown brick sidewalk at night under string lights" width="1200" height="1600" fetchpriority="high">
+            <img src="assets/gear/tst-r002-rocks.webp" alt="Orange TST R002 e-bike parked on rocks beside dry grass" width="1200" height="900" fetchpriority="high">
           </picture>
           <picture class="gear-photo gear-photo-lights" data-gear-photo="lights" aria-hidden="true">
-            <source srcset="assets/img/gear-night-tail-light-800.webp 800w, assets/img/gear-night-tail-light-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
-            <img src="assets/img/gear-night-tail-light.jpg" alt="Bicycle parked at night with its red tail light and front light glowing" width="1600" height="2400">
+            <img src="assets/gear/untrxr-b2-tail-light.webp" alt="UNTRXR B2 LED tail light with turn signals mounted on a bike seatpost, with the handlebar remote beside it" width="1200" height="900" loading="lazy">
           </picture>
           <picture class="gear-photo" data-gear-photo="parts" aria-hidden="true">
-            <source srcset="assets/img/gear-chain-service-800.webp 800w, assets/img/gear-chain-service-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 48vw" type="image/webp">
-            <img src="assets/img/gear-chain-service.jpg" alt="Mechanic fitting a bicycle chain with a chain tool in a workshop" width="1600" height="1067">
+            <img src="assets/gear/maintebike-mt6-brake.webp" alt="Maintebike MT6 blue six-piston hydraulic disc brake caliper and black brake lever" width="1200" height="900" loading="lazy">
           </picture>
         </div>
         <figcaption class="gear-photo-credit" id="gear-photo-credit"></figcaption>
-        <ul class="gear-photo-credit-list">
-          <li>Night visibility photo: Erik Mclean / Pexels</li>
-          <li>Parts and maintenance photo: Thomas K / Pexels</li>
-        </ul>
       </figure>
       <div class="gear-copy">
         <p class="eyebrow" id="gear-eyebrow">TST R002</p>
@@ -175,25 +163,126 @@
         </div>
         <div class="gear-panel is-active" id="panel-bike" role="tabpanel" aria-labelledby="tab-bike" tabindex="0">
           <p>Tide rides a TST R002, the moped-style e-bike he takes out around Portland.</p>
-          <div class="gear-cta-row">
-            <p class="gear-code" id="tide-code">TIDE = $100 off</p>
-            <button class="copy-btn" type="button" data-copy="TIDE">Copy code</button>
-            <a class="btn btn-primary" href="https://tstebike.com/ipejjzgq" rel="sponsored noopener">Shop TST <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
-            <span class="visually-hidden" id="copy-status" role="status" aria-live="polite"></span>
+          <div class="affiliate-block">
+            <div class="affiliate-code-row">
+              <p class="gear-code" id="tide-code">TIDE = $100 off</p>
+              <button class="copy-btn" type="button" data-copy="TIDE" aria-label="Copy discount code TIDE">Copy code</button>
+            </div>
+            <a class="btn btn-primary affiliate-btn" href="https://tstebike.com/ipejjzgq" target="_blank" rel="sponsored noopener">Shop TST <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
           </div>
         </div>
         <div class="gear-panel" id="panel-lights" role="tabpanel" aria-labelledby="tab-lights" tabindex="0">
           <p>LED bike lights and turn signals so you stay visible on night rides.</p>
-          <div class="gear-cta-row">
-            <a class="btn btn-primary" href="https://untrxr.com/?ref=tide" rel="sponsored noopener">Shop UNTRXR <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          <div class="affiliate-block">
+            <a class="btn btn-primary affiliate-btn" href="https://untrxr.com/?ref=tide" target="_blank" rel="sponsored noopener">Shop UNTRXR <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
           </div>
         </div>
         <div class="gear-panel" id="panel-parts" role="tabpanel" aria-labelledby="tab-parts" tabindex="0">
           <p>E-bike parts, brakes, and kits for keeping a ride on the road.</p>
-          <div class="gear-cta-row">
-            <a class="btn btn-primary" href="https://maintebike.com/?ref=tide" rel="sponsored noopener">Shop Maintebike <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          <div class="affiliate-block">
+            <a class="btn btn-primary affiliate-btn" href="https://maintebike.com/?ref=tide" target="_blank" rel="sponsored noopener">Shop Maintebike <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
           </div>
         </div>
+        <p class="gear-affiliate-note">Some links are affiliate links; I may earn a commission at no extra cost to you.</p>
+        <span class="visually-hidden" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section class="wrap gear-brands" aria-labelledby="gear-brands-heading">
+      <h2 id="gear-brands-heading" class="section-title">More gear shops</h2>
+      <p class="gear-affiliate-note">Some links are affiliate links; I may earn a commission at no extra cost to you.</p>
+      <div class="gear-card-grid">
+        <article class="gear-card">
+          <img src="assets/gear/maintebike-hero-rear.webp" alt="Rear wheel, chain, and disc brake on an electric bike parked against a brick wall" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">E-bikes</p>
+          <h3>Maintebike</h3>
+          <p>Maintebike is an e-bike parts shop with conversion kits, brakes, and repair help.</p>
+          <div class="affiliate-block">
+            <a class="btn btn-primary affiliate-btn" href="https://maintebike.com/?ref=tide" target="_blank" rel="sponsored noopener">Shop Maintebike <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
+        <article class="gear-card">
+          <img src="assets/gear/untrxr-b2-saddle.webp" alt="UNTRXR LED tail light glowing under a bike saddle at dusk" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">E-bikes / PEV</p>
+          <h3>UNTRXR</h3>
+          <p>UNTRXR makes LED bike lights, turn signals, and packs for night rides.</p>
+          <div class="affiliate-block">
+            <a class="btn btn-primary affiliate-btn" href="https://untrxr.com/?ref=tide" target="_blank" rel="sponsored noopener">Shop UNTRXR <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
+        <article class="gear-card">
+          <img src="assets/gear/kingbull-discover-st.webp" alt="White Kingbull fat-tire electric bike with a rear rack on a white background" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">E-bikes</p>
+          <h3>Kingbull</h3>
+          <p>Kingbull builds fat-tire, all-terrain electric bikes.</p>
+          <div class="affiliate-block">
+            <a class="btn btn-primary affiliate-btn" href="https://kingbulltechnologycolimited.pxf.io/2RxY6O" target="_blank" rel="sponsored noopener">Shop Kingbull <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
+        <article class="gear-card">
+          <img src="assets/gear/engwe-o20-folding.webp" alt="Two ENGWE O20 folding electric bikes, one lavender and one blue, on a light studio background" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">E-bikes</p>
+          <h3>ENGWE</h3>
+          <p>ENGWE sells electric bikes, including foldable models for commuting.</p>
+          <div class="affiliate-block">
+            <div class="affiliate-code-row">
+              <p class="gear-code">TIDE = 10% off</p>
+              <button class="copy-btn" type="button" data-copy="TIDE" aria-label="Copy discount code TIDE">Copy code</button>
+            </div>
+            <a class="btn btn-primary affiliate-btn" href="https://engwe.com" target="_blank" rel="sponsored noopener">Shop ENGWE <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
+        <article class="gear-card">
+          <img src="assets/gear/happyrun-g300-pro.webp" alt="Black HappyRun G300 Pro electric dirt bike on a white background" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">E-bikes</p>
+          <h3>HappyRun</h3>
+          <p>HappyRun sells electric dirt bikes, cargo e-bikes, and electric motorcycles.</p>
+          <div class="affiliate-block">
+            <div class="affiliate-code-row">
+              <p class="gear-code">TIDE = $50 off</p>
+              <button class="copy-btn" type="button" data-copy="TIDE" aria-label="Copy discount code TIDE">Copy code</button>
+            </div>
+            <a class="btn btn-primary affiliate-btn" href="https://goaff.pro/pmixzw" target="_blank" rel="sponsored noopener">Shop HappyRun <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
+        <article class="gear-card">
+          <img src="assets/gear/coasta-ct8-fat-tire.webp" alt="Black COASTA CT8 fat-tire electric bike with yellow rims on a white background" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">E-bikes</p>
+          <h3>COASTA</h3>
+          <p>COASTA sells fat-tire and dual-motor electric bikes for adults.</p>
+          <div class="affiliate-block">
+            <div class="affiliate-code-row">
+              <p class="gear-code">$100 off with code</p>
+              <button class="copy-btn copy-btn-hidden" type="button" data-code-b64="Sk9TSFdBUkQ=" aria-label="Copy COASTA discount code">Copy code</button>
+            </div>
+            <a class="btn btn-primary affiliate-btn" href="https://coastaebike.com/?ref=tide" target="_blank" rel="sponsored noopener">Shop COASTA <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap gear-brands" aria-labelledby="gear-filming-heading">
+      <h2 id="gear-filming-heading" class="section-title">Filming gear</h2>
+      <p class="gear-affiliate-note">Some links are affiliate links; I may earn a commission at no extra cost to you.</p>
+      <div class="gear-card-grid">
+        <article class="gear-card">
+          <img src="assets/gear/insta360-ace-pro-2.webp" alt="Insta360 Ace Pro 2 action camera with a flip-up screen showing a dirt-bike rider" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">Action cameras</p>
+          <h3>Insta360</h3>
+          <p>Insta360 makes action cameras and 360 cameras for filming rides and adventures.</p>
+          <div class="affiliate-block">
+            <a class="btn btn-primary affiliate-btn" href="https://istoneinnovationlimited.sjv.io/enVB6g" target="_blank" rel="sponsored noopener">Shop Insta360 <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
+        <article class="gear-card">
+          <img src="assets/gear/ulanzi-st-27-phone-mount.webp" alt="Black ULANZI ST-27 metal phone tripod mount clip with a cold shoe on top" width="1200" height="900" loading="lazy">
+          <p class="eyebrow">Camera and phone mounts and accessories</p>
+          <h3>ULANZI</h3>
+          <p>ULANZI makes camera cages, tripods, lights, and phone mounts.</p>
+          <div class="affiliate-block">
+            <a class="btn btn-primary affiliate-btn" href="https://vijimlimited.sjv.io/GbzqvE" target="_blank" rel="sponsored noopener">Shop ULANZI <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -322,6 +411,6 @@
 
   <script src="js/main.js?v=20261230b" defer></script>
   <script src="js/motion.js?v=20261230b" defer></script>
-  <script src="js/gear.js?v=20261230b" defer></script>
+  <script src="js/gear.js?v=20261230d" defer></script>
 </body>
 </html>
