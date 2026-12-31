@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-31T10:09:40Z",
+  "updated": "2026-12-31T19:11:23Z",
   "videos": [
+    {
+      "id": "QXphbecJOJQ",
+      "title": "Portland NYE Community Rides: Paradox Junction, Cherry Drop & TNR #shorts",
+      "published": "2026-12-31T17:30:19+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/QXphbecJOJQ"
+    },
     {
       "id": "S02_etd6b5M",
       "title": "Quiet Park Stop With the Bikes by a Waterfall #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-27T17:30:19+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/fKU1JRmlOrE"
-    },
-    {
-      "id": "6msCQdUQbRM",
-      "title": "Next Rideout Secret? Wait Till After Jan 5th #shorts",
-      "published": "2026-12-27T04:45:54+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/6msCQdUQbRM"
     },
     {
       "id": "3IfcPjfekqA",
