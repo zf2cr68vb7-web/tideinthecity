@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2027-01-01T01:36:28Z",
+  "updated": "2027-01-01T10:09:45Z",
   "videos": [
+    {
+      "id": "u9pniA3q9aM",
+      "title": "Checking Out Everyone's Bike Setups Before a Group Ride #shorts",
+      "published": "2027-01-01T02:30:10+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/u9pniA3q9aM"
+    },
     {
       "id": "MpTcdi4kMyc",
       "title": "Pioneer Courthouse Square Heated Dome & Winter Square in Portland #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-28T20:00:05+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/Es2HO8Jt4Zk"
-    },
-    {
-      "id": "nA0NGYBa80M",
-      "title": "2 Monday Group Rides: Mellow Mondays Bridges Ride & Ride Westside Loop #shorts",
-      "published": "2026-12-28T17:30:24+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/nA0NGYBa80M"
     },
     {
       "id": "3IfcPjfekqA",
