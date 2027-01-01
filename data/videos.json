@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2027-01-01T20:11:30Z",
+  "updated": "2027-01-01T21:55:02Z",
   "videos": [
+    {
+      "id": "v_FevSpkBxg",
+      "title": "Lumos Sent Me a Helmet With Turn Signals #shorts",
+      "published": "2027-01-01T21:45:34+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/v_FevSpkBxg"
+    },
     {
       "id": "Flkg8gAwb9M",
       "title": "I Was Playing Battle Royale Back When It Was an Arma 2 Mod #shorts",
@@ -100,13 +107,6 @@
       "published": "2026-12-29T20:00:13+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/trv__O5aUgw"
-    },
-    {
-      "id": "zuIvn4A2dOE",
-      "title": "Otomi Ceramics Café on SE Belmont: Coffee, Matcha, and Pottery in One Spot #shorts",
-      "published": "2026-12-29T17:30:18+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/zuIvn4A2dOE"
     },
     {
       "id": "3IfcPjfekqA",
