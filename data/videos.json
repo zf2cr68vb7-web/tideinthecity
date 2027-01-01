@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2027-01-01T10:09:45Z",
+  "updated": "2027-01-01T19:14:30Z",
   "videos": [
+    {
+      "id": "hXcJiN_X-NQ",
+      "title": "Bake on the Run: Milwaukie's Guyanese Food Cart on My Ride Home #shorts",
+      "published": "2027-01-01T17:30:06+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/hXcJiN_X-NQ"
+    },
     {
       "id": "u9pniA3q9aM",
       "title": "Checking Out Everyone's Bike Setups Before a Group Ride #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-29T02:30:34+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/26ETagrpTro"
-    },
-    {
-      "id": "Es2HO8Jt4Zk",
-      "title": "\"Is This Where I Can Dock My Helicopter?\" in GTA 6 #shorts",
-      "published": "2026-12-28T20:00:05+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/Es2HO8Jt4Zk"
     },
     {
       "id": "3IfcPjfekqA",
