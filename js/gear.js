@@ -11,6 +11,7 @@
   var credit = document.getElementById("gear-photo-credit");
   var meta = {
     bike: { eyebrow: "TST R002", title: "The ride", credit: "" },
+    helmet: { eyebrow: "Lumos Ultra", title: "The helmet", credit: "" },
     lights: { eyebrow: "UNTRXR", title: "Night visibility", credit: "" },
     parts: { eyebrow: "Maintebike", title: "Parts & maintenance", credit: "" }
   };
