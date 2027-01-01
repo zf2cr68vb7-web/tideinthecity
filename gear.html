@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/gear/tst-r002-rocks.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/styles.css?v=20270101b">
+  <link rel="stylesheet" href="css/styles.css?v=20270101c">
   <script>/* Enables entrance animations before first paint; undone if motion.js never loads */(function(){try{var d=document.documentElement;d.classList.add("js");var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver" in window&&!(m&&m.matches)){d.classList.add("motion");setTimeout(function(){if(!window.__tideMotionReady)d.classList.remove("motion");},3000);}}catch(e){}})();</script>
   <script type="application/ld+json">
 {
@@ -144,6 +144,9 @@
           <picture class="gear-photo is-active" data-gear-photo="bike">
             <img src="assets/gear/tst-r002-rocks.webp" alt="Orange TST R002 e-bike parked on rocks beside dry grass" width="1200" height="900" fetchpriority="high">
           </picture>
+          <picture class="gear-photo" data-gear-photo="helmet" aria-hidden="true">
+            <img src="assets/gear/lumos-ultra-tide.webp" alt="Tide wearing the white Lumos Ultra smart helmet" width="1200" height="900" loading="lazy">
+          </picture>
           <picture class="gear-photo gear-photo-lights" data-gear-photo="lights" aria-hidden="true">
             <img src="assets/gear/untrxr-b2-tail-light.webp" alt="UNTRXR B2 LED tail light with turn signals mounted on a bike seatpost, with the handlebar remote beside it" width="1200" height="900" loading="lazy">
           </picture>
@@ -159,6 +162,7 @@
         <div class="gear-tabs-wrap">
           <div class="gear-tabs" role="tablist" aria-label="Gear categories">
             <button class="gear-tab" type="button" role="tab" id="tab-bike" data-gear="bike" aria-controls="panel-bike" aria-selected="true" tabindex="0">The bike</button>
+            <button class="gear-tab" type="button" role="tab" id="tab-helmet" data-gear="helmet" aria-controls="panel-helmet" aria-selected="false" tabindex="-1">The helmet</button>
             <button class="gear-tab" type="button" role="tab" id="tab-lights" data-gear="lights" aria-controls="panel-lights" aria-selected="false" tabindex="-1">Night visibility</button>
             <button class="gear-tab" type="button" role="tab" id="tab-parts" data-gear="parts" aria-controls="panel-parts" aria-selected="false" tabindex="-1">Parts &amp; maintenance</button>
           </div>
@@ -171,6 +175,17 @@
               <button class="copy-btn" type="button" data-copy="TIDE" aria-label="Copy discount code TIDE">Copy code</button>
             </div>
             <a class="btn btn-primary affiliate-btn" href="https://tstebike.com/ipejjzgq" target="_blank" rel="sponsored noopener">Shop TST <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+          </div>
+        </div>
+        <div class="gear-panel" id="panel-helmet" role="tabpanel" aria-labelledby="tab-helmet" tabindex="0">
+          <p>Tide rides in the Lumos Ultra, a smart helmet with built-in lights and turn signals.</p>
+          <div class="affiliate-block">
+            <div class="affiliate-code-row">
+              <p class="gear-code">TIDE</p>
+              <button class="copy-btn" type="button" data-copy="TIDE" aria-label="Copy discount code TIDE">Copy code</button>
+            </div>
+            <a class="btn btn-primary affiliate-btn" href="https://ridelumos.com" target="_blank" rel="sponsored noopener">Shop Lumos <span class="btn-arrow" aria-hidden="true"><span>→</span><span>→</span></span></a>
+            <p class="gear-card-note">Gifted by Lumos.</p>
           </div>
         </div>
         <div class="gear-panel" id="panel-lights" role="tabpanel" aria-labelledby="tab-lights" tabindex="0">
@@ -432,6 +447,6 @@
 
   <script src="js/main.js?v=20261230b" defer></script>
   <script src="js/motion.js?v=20261230b" defer></script>
-  <script src="js/gear.js?v=20261230d" defer></script>
+  <script src="js/gear.js?v=20270101c" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@ Save the file and the poster updates on the next page load. Delete any field you
 
 ## Cache
 
-CSS and JS links use a `?v=` query string (`css/styles.css?v=20270101b`). Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
+CSS and JS links use a `?v=` query string (`css/styles.css?v=20270101c`). Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
 
 ## Home toast
 
