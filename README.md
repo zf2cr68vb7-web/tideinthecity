@@ -30,7 +30,11 @@ Save the file and the poster updates on the next page load. Delete any field you
 
 ## Cache
 
-CSS and JS links use `?v=20261230b`. Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
+CSS and JS links use a `?v=` query string (`css/styles.css?v=20270101b`). Bump that query string when you ship a visual change so GitHub Pages does not mix old and new assets.
+
+## Home toast
+
+The homepage toast is configured in `js/toast.js`. Edit the `TIDE_TOAST` object to change the copy or link, set `enabled` to `false` to hide it, and bump `storageKey` when a new campaign should appear again.
 
 ## Rideout gallery
 

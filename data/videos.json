@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2027-01-01T19:14:30Z",
+  "updated": "2027-01-01T20:11:30Z",
   "videos": [
+    {
+      "id": "Flkg8gAwb9M",
+      "title": "I Was Playing Battle Royale Back When It Was an Arma 2 Mod #shorts",
+      "published": "2027-01-01T20:00:07+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/Flkg8gAwb9M"
+    },
     {
       "id": "hXcJiN_X-NQ",
       "title": "Bake on the Run: Milwaukie's Guyanese Food Cart on My Ride Home #shorts",
@@ -100,20 +107,6 @@
       "published": "2026-12-29T17:30:18+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/zuIvn4A2dOE"
-    },
-    {
-      "id": "Ms85jWszpig",
-      "title": "New Stream Schedule Starts NOW | GTA 6 Chaos + Chat Picks the Challenge",
-      "published": "2026-12-29T14:37:36+00:00",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=Ms85jWszpig"
-    },
-    {
-      "id": "26ETagrpTro",
-      "title": "Bikes Parked at the Portland Waterfront #shorts",
-      "published": "2026-12-29T02:30:34+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/26ETagrpTro"
     },
     {
       "id": "3IfcPjfekqA",
