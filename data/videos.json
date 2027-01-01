@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2026-12-31T21:57:28Z",
+  "updated": "2027-01-01T01:36:28Z",
   "videos": [
+    {
+      "id": "MpTcdi4kMyc",
+      "title": "Pioneer Courthouse Square Heated Dome & Winter Square in Portland #shorts",
+      "published": "2026-12-31T23:30:00+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/MpTcdi4kMyc"
+    },
     {
       "id": "2_q13cZVrvc",
       "title": "Chill Store Counter Moment in GTA 6 #shorts",
@@ -107,13 +114,6 @@
       "published": "2026-12-28T17:30:24+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/nA0NGYBa80M"
-    },
-    {
-      "id": "_dZRTtiJyew",
-      "title": "Group Ride With the Crew #shorts",
-      "published": "2026-12-28T02:30:12+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/_dZRTtiJyew"
     },
     {
       "id": "3IfcPjfekqA",
