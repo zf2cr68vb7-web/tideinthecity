@@ -1,8 +1,15 @@
 {
   "_comment": "Generated automatically by scripts/update_videos.py from the YouTube channel feeds. Do not edit by hand.",
   "channel": "https://www.youtube.com/@TideInTheCity",
-  "updated": "2027-01-01T21:55:02Z",
+  "updated": "2027-01-02T01:27:32Z",
   "videos": [
+    {
+      "id": "eysQqztSW8Q",
+      "title": "Springwater Corridor: 21 Paved Miles to Boring #shorts",
+      "published": "2027-01-01T23:30:26+00:00",
+      "type": "short",
+      "url": "https://www.youtube.com/shorts/eysQqztSW8Q"
+    },
     {
       "id": "v_FevSpkBxg",
       "title": "Lumos Sent Me a Helmet With Turn Signals #shorts",
@@ -100,13 +107,6 @@
       "published": "2026-12-29T23:30:22+00:00",
       "type": "short",
       "url": "https://www.youtube.com/shorts/eSaelm6l4iw"
-    },
-    {
-      "id": "trv__O5aUgw",
-      "title": "PC vs. PS5: I Only Bought a PS5 for GTA 6 #shorts",
-      "published": "2026-12-29T20:00:13+00:00",
-      "type": "short",
-      "url": "https://www.youtube.com/shorts/trv__O5aUgw"
     },
     {
       "id": "3IfcPjfekqA",
