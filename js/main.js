@@ -52,17 +52,18 @@
       '<button class="socials-toggle" type="button" aria-expanded="false" aria-controls="header-socials-menu" aria-haspopup="true" aria-label="Socials">' +
       socialIcon("socials") + "<span>Socials</span></button>" +
       '<div class="socials-menu" id="header-socials-menu" hidden>' +
-      '<a href="https://www.tiktok.com/@tideinthecity" target="_blank" rel="noopener noreferrer">' + socialIcon("tiktok") + "TikTok</a>" +
-      '<a href="https://www.youtube.com/@TideInTheCity" target="_blank" rel="noopener noreferrer">' + socialIcon("youtube") + "YouTube</a>" +
-      '<a href="https://www.instagram.com/tideinthecity/" target="_blank" rel="noopener noreferrer">' + socialIcon("instagram") + "Instagram</a>" +
-      '<a href="https://www.facebook.com/1282443738291692" target="_blank" rel="noopener noreferrer">' + socialIcon("facebook") + "Facebook</a>" +
-      '<a href="https://x.com/tideinthecityOR" target="_blank" rel="noopener noreferrer">' + socialIcon("x") + "X</a>" +
-      '<a href="https://kick.com/tideinthecity" target="_blank" rel="noopener noreferrer">' + socialIcon("kick") + "Kick</a>" +
-      '<a href="https://www.twitch.tv/tideinthecity" target="_blank" rel="noopener noreferrer">' + socialIcon("twitch") + "Twitch</a>" +
-      '<a href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer">' + socialIcon("discord") + "Discord</a>" +
-      '<a href="https://streamlabs.com/tideinthecity1/tip" target="_blank" rel="noopener noreferrer">' + socialIcon("tip") + "Tip</a>" +
+      '<a href="https://www.tiktok.com/@tideinthecity" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-tiktok" data-goatcounter-title="TikTok">' + socialIcon("tiktok") + "TikTok</a>" +
+      '<a href="https://www.youtube.com/@TideInTheCity" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-youtube" data-goatcounter-title="YouTube">' + socialIcon("youtube") + "YouTube</a>" +
+      '<a href="https://www.instagram.com/tideinthecity/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-instagram" data-goatcounter-title="Instagram">' + socialIcon("instagram") + "Instagram</a>" +
+      '<a href="https://www.facebook.com/1282443738291692" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-facebook" data-goatcounter-title="Facebook">' + socialIcon("facebook") + "Facebook</a>" +
+      '<a href="https://x.com/tideinthecityOR" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-x" data-goatcounter-title="X">' + socialIcon("x") + "X</a>" +
+      '<a href="https://kick.com/tideinthecity" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-kick" data-goatcounter-title="Kick">' + socialIcon("kick") + "Kick</a>" +
+      '<a href="https://www.twitch.tv/tideinthecity" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-twitch" data-goatcounter-title="Twitch">' + socialIcon("twitch") + "Twitch</a>" +
+      '<a href="https://discord.gg/GndEv7JguU" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-discord" data-goatcounter-title="Discord">' + socialIcon("discord") + "Discord</a>" +
+      '<a href="https://streamlabs.com/tideinthecity1/tip" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-streamlabs" data-goatcounter-title="Streamlabs tip">' + socialIcon("tip") + "Tip</a>" +
       "</div>";
     start.appendChild(socialsRoot);
+    if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events();
     socialsBtn = socialsRoot.querySelector(".socials-toggle");
     socialsMenu = socialsRoot.querySelector(".socials-menu");
     socialsBtn.addEventListener("click", function () {

@@ -16,6 +16,30 @@
     parts: { eyebrow: "Maintebike", title: "Parts & maintenance", credit: "" }
   };
 
+  function trackEvent(path, title) {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: path, title: title, event: true });
+    }
+  }
+
+  var tabEvents = {
+    bike: { path: "gear-tab-bike", title: "Gear tab bike" },
+    helmet: { path: "gear-tab-helmet", title: "Gear tab helmet" },
+    lights: { path: "gear-tab-night-visibility", title: "Gear tab night visibility" },
+    parts: { path: "gear-tab-parts", title: "Gear tab parts" }
+  };
+
+  function copyEvent(btn) {
+    if (btn.closest("#panel-bike")) return { path: "gear-copy-code-tst", title: "Copy TST code" };
+    if (btn.closest("#panel-helmet")) return { path: "gear-copy-code-lumos", title: "Copy Lumos code" };
+    var card = btn.closest(".gear-card");
+    var heading = card && card.querySelector("h3") ? card.querySelector("h3").textContent : "";
+    var brand = heading.toLowerCase().replace(/[^a-z0-9]+/g, "");
+    if (brand.indexOf("lumos") === 0) brand = "lumos";
+    if (!brand) return null;
+    return { path: "gear-copy-code-" + brand, title: "Copy " + heading.replace(/\s+Ultra$/i, "") + " code" };
+  }
+
   function activate(tab, focus, scrollTab) {
     if (!tab) return;
     var key = tab.getAttribute("data-gear");
@@ -40,6 +64,7 @@
     }
     if (scrollTab !== false && tab.scrollIntoView) tab.scrollIntoView({ inline: "nearest", block: "nearest" });
     if (focus) tab.focus();
+    if (scrollTab !== false && tabEvents[key]) trackEvent(tabEvents[key].path, tabEvents[key].title);
   }
 
   if (tablist && tabs.length) {
@@ -112,6 +137,8 @@
   Array.prototype.forEach.call(copyButtons, function (copyBtn) {
     var idleLabel = copyBtn.textContent;
     copyBtn.addEventListener("click", function () {
+      var ev = copyEvent(copyBtn);
+      if (ev) trackEvent(ev.path, ev.title);
       var code = decodeCode(copyBtn);
       if (!code) return;
       var hidden = copyBtn.hasAttribute("data-code-b64");

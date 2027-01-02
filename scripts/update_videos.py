@@ -115,7 +115,7 @@ def video_card(video):
     kind = "short" if short else "video"
     width, height = (1080, 1920) if short else (480, 360)
     return (
-        f'<a class="video-card is-{kind}" href="{html_escape(video_url(video))}" target="_blank" rel="noopener noreferrer">'
+        f'<a class="video-card is-{kind}" href="{html_escape(video_url(video))}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-youtube" data-goatcounter-title="YouTube">'
         f'<span class="video-thumb"><img src="{thumb}" data-fallback="{fallback}" alt="{title}" loading="lazy" decoding="async" width="{width}" height="{height}">'
         '<span class="video-play" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>'
         f'<span class="video-kind">{"Short" if short else "Video"}</span></span>'
@@ -132,7 +132,7 @@ def featured_card(video):
     width, height = (720, 1280) if short else (480, 270)
     klass = "video-featured is-short" if short else "video-featured"
     return (
-        f'<a class="{klass}" href="{html_escape(video_url(video))}" target="_blank" rel="noopener noreferrer">'
+        f'<a class="{klass}" href="{html_escape(video_url(video))}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="out-youtube" data-goatcounter-title="YouTube">'
         f'<img src="{thumb}" alt="{title}" width="{width}" height="{height}">'
         f'<div><p class="eyebrow">Newest upload</p><h2>{title}</h2>'
         f'<p class="video-date">{html_escape(format_date(video.get("published") or ""))}</p></div></a>'

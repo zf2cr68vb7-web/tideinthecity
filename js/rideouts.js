@@ -26,12 +26,20 @@
         if (r.date) meta += "<li><strong>When:</strong> " + esc(r.date) + "</li>";
         if (r.time) meta += "<li><strong>Time:</strong> " + esc(r.time) + "</li>";
         if (r.location) meta += "<li><strong>Meet-up:</strong> " + esc(r.location) + "</li>";
-        var link = r.link ? '<p><a href="' + esc(r.link) + '" target="_blank" rel="noopener noreferrer">More info</a></p>' : "";
+        var link = "";
+        if (r.link) {
+          var href = String(r.link);
+          var host = "";
+          try { host = new URL(href, location.href).hostname.replace(/^www\./, ""); } catch (e) { host = ""; }
+          var click = host ? ' data-goatcounter-click="out-' + esc(host) + '" data-goatcounter-title="Outbound ' + esc(host) + '"' : "";
+          link = '<p><a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer"' + click + ">More info</a></p>";
+        }
         return '<article class="rideout-poster"><p class="eyebrow">Upcoming rideout</p>' +
           '<h2 class="poster-title">' + esc(r.title || "Rideout") + "</h2>" +
           (meta ? '<ul class="poster-meta">' + meta + "</ul>" : "") +
           (r.details ? '<p class="poster-copy">' + esc(r.details) + "</p>" : "") + link + "</article>";
       }).join("");
+      if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events();
     }).catch(function () { /* keep the HTML fallback */ });
   }
 

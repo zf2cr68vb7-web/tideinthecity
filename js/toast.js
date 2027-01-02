@@ -66,9 +66,17 @@
     var cta = toast.querySelector(".tide-toast-cta");
     cta.href = TIDE_TOAST.ctaHref;
     cta.textContent = TIDE_TOAST.ctaLabel;
-    toast.querySelector(".tide-toast-close").addEventListener("click", dismiss);
+    cta.setAttribute("data-goatcounter-click", "home-toast-lumos-cta");
+    cta.setAttribute("data-goatcounter-title", "Home toast Lumos CTA");
+    toast.querySelector(".tide-toast-close").addEventListener("click", function () {
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: "home-toast-lumos-dismiss", title: "Home toast Lumos dismiss", event: true });
+      }
+      dismiss();
+    });
     cta.addEventListener("click", function () { remember(); dismiss(); });
     document.body.appendChild(toast);
+    if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events();
     window.requestAnimationFrame(function () {
       if (toast) toast.classList.add("is-visible");
     });
